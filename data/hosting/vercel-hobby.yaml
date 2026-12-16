@@ -2,15 +2,17 @@ id: vercel-hobby
 name: Vercel Hobby
 category: hosting
 url: https://vercel.com/pricing
-summary: Free plan for personal, non-commercial projects.
+summary: Free Hobby plan for personal projects with monthly included transfer, requests and compute.
 free_type: permanent
 access:
 - web
+limits: 'Hobby: 100 GB fast data transfer, 1M CDN requests, 1M function invocations, 4 CPU-hrs per month'
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://vercel.com/pricing
-  note: Maintainer lead; read the provider's own page before setting status
+- url: https://vercel.com/docs/plans/hobby
+  quote: "The Hobby plan is free and includes a generous set of features on a per month basis:"
+  checked: '2026-12-16'

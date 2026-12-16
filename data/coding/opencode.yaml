@@ -2,8 +2,10 @@ id: opencode
 name: OpenCode
 category: coding
 url: https://opencode.ai
-summary: Open-source terminal coding agent; free models via OpenCode Zen or bring your own key.
+signup_url: https://opencode.ai
+summary: Open-source terminal, desktop and web coding agent; bring your own model provider.
 free_type: open-source
+limits: null
 access:
 - cli
 ninerouterx_id: opencode
@@ -12,9 +14,14 @@ open_source:
   repo: https://github.com/sst/opencode
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/ShaikhWarsi/free-ai-tools
-  note: free-ai-tools (MIT), 2026 edition
+- url: https://opencode.ai/docs
+  quote: OpenCode is an open source coding agent.
+  checked: '2026-12-16'
+- url: https://opencode.ai/zen
+  note: Zen inference is priced per token; no free tier listed.
+  checked: '2026-12-16'

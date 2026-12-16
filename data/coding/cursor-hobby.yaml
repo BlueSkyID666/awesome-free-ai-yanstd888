@@ -1,16 +1,20 @@
 id: cursor-hobby
 name: Cursor Hobby
 category: coding
-url: https://cursor.com/pricing
-summary: Free Hobby plan of the Cursor AI editor with limited agent requests.
+url: https://cursor.com
+summary: Cursor's former Hobby plan; the product is now Grok Build.
 free_type: permanent
+limits: null
 access:
 - ide
+notes: Cursor Hobby retired; Cursor is now Grok Build and pricing moved to grok.com/pricing.
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: dead
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/ShaikhWarsi/free-ai-tools
-  note: free-ai-tools (MIT), 2026 edition
+- url: https://cursor.com
+  quote: Cursor is now Grok Build.
+  checked: '2026-12-16'

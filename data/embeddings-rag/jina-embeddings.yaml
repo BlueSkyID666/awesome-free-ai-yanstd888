@@ -6,11 +6,13 @@ summary: Free token grant for new API keys across embeddings, reranker and reade
 free_type: trial
 access:
 - api
+limits: 10M free tokens per new API key; non-commercial use only (CC-BY-NC)
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://jina.ai
-  note: Maintainer lead; read the provider's own page before setting status
+- url: https://jina.ai/embeddings/
+  quote: "10 Million tokens\nTokens valid for:\nNon-commercial use only (CC-BY-NC).\nFree\nEnjoy your new API key with free tokens."
+  checked: '2026-12-16'

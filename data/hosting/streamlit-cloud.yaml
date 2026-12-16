@@ -6,11 +6,16 @@ summary: Free hosting for public Streamlit apps.
 free_type: permanent
 access:
 - web
+limits: Memory 690MB-2.7GB, up to 2 CPU cores, 50GB storage; apps sleep after 12h without traffic
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
 - url: https://streamlit.io/cloud
-  note: Maintainer lead; read the provider's own page before setting status
+  quote: "Explore and fork community apps. Craft your profile. Totally free."
+  checked: '2026-12-16'
+- url: https://docs.streamlit.io/deploy/streamlit-community-cloud/manage-your-app
+  quote: "All Community Cloud users have access to the same resources and are subject to the same limits."
+  checked: '2026-12-16'

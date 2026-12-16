@@ -2,7 +2,7 @@ id: meta-ai
 name: Meta AI
 category: chat
 url: https://www.meta.ai
-summary: Free assistant on web and Meta apps, including image generation.
+summary: Assistant on web and Meta apps, including image generation.
 free_type: permanent
 access:
 - web
@@ -11,11 +11,13 @@ requires:
   account: true
   credit_card: null
   phone: null
+limits: null
 tos: ok
 affiliation: none
 status: unverified
 last_verified: null
 added: '2026-12-16'
 evidence:
-- url: https://www.meta.ai
-  note: Maintainer lead; read the provider's own page before setting status
+- url: https://www.meta.ai/
+  note: Retry 2026-12-16 returned HTTP 403 and no free terms; meta.ai/learn has no pricing or free statement
+  checked: '2026-12-16'

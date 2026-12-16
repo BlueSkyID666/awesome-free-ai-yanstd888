@@ -2,7 +2,7 @@ id: chatgpt
 name: ChatGPT
 category: chat
 url: https://chatgpt.com
-summary: Free plan with a capped number of messages on OpenAI's default model.
+summary: Free plan with unlimited text chats on GPT-6 and limited uploads, image creation, voice and deep research.
 free_type: permanent
 access:
 - web
@@ -11,11 +11,20 @@ requires:
   account: true
   credit_card: null
   phone: null
+limits: Unlimited text chats with GPT-6; limited uploads, image creation, voice and deep research
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/ShaikhWarsi/free-ai-tools
-  note: free-ai-tools (MIT), 2026 edition
+- url: https://chatgpt.com/pricing/
+  quote: "The free version of ChatGPT is available to everyone."
+  checked: '2026-12-16'
+- url: https://openai.com/chatgpt/pricing/
+  quote: "The free version of ChatGPT is available to everyone."
+  checked: '2026-12-16'
+- url: https://openai.com/chatgpt/pricing/
+  quote: "Unlimited text chats with GPT-6"
+  checked: '2026-12-16'

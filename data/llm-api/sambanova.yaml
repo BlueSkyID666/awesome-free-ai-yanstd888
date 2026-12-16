@@ -2,11 +2,15 @@ id: sambanova
 name: SambaNova Cloud
 category: llm-api
 url: https://cloud.sambanova.ai
-summary: Signup credit for fast inference on Llama, Qwen and DeepSeek models.
-free_type: trial
-limits: $5 credit, 3 months
+summary: Free-tier API access to open models with daily rate limits.
+free_type: permanent
+limits: 20 RPM, 20 RPD, 200K TPD per model (Free Tier)
 access:
 - api
+requires:
+  account: true
+  credit_card: false
+  phone: null
 api:
   openai_compatible: true
   base_url: https://api.sambanova.ai/v1
@@ -14,9 +18,15 @@ api:
 ninerouterx_id: sambanova
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+notes: Free Tier applies when no payment method is linked; limits are per model. No $5 signup credit is stated.
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/ShaikhWarsi/free-ai-tools
-  note: free-ai-tools (MIT), 2026 edition
+- url: https://docs.sambanova.ai/docs/en/api-reference/using-the-api/rate-limits
+  quote: 'Free Tier: Applied when there is no payment method linked with your account'
+  checked: '2026-12-16'
+- url: https://docs.sambanova.ai/docs/en/api-reference/using-the-api/rate-limits
+  quote: 'TPD: Tokens per day (Free tier only)'
+  note: Free Tier table lists 20 RPM, 20 RPD and 200000 TPD for gpt-oss-120b and gemma-4-31B-it
+  checked: '2026-12-16'

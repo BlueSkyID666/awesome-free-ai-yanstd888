@@ -4,13 +4,23 @@ category: image
 url: https://gemini.google.com
 summary: Image generation and editing in the free Gemini app.
 free_type: permanent
+limits: Up to four images with a single prompt
 access:
 - web
+requires:
+  account: true
+  credit_card: null
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://www.masaischool.com/resources/tools/free-ai-image-generators
-  note: Masai free AI image generators, 2026-11-04
+- url: https://support.google.com/gemini/answer/14286560
+  quote: You can ask Gemini to generate up to four images with a single prompt, or up to 10 with a Google AI Pro or Ultra plan.
+  checked: '2026-12-16'
+- url: https://gemini.google/subscriptions/
+  quote: Pembuatan dan pengeditan gambar
+  note: Listed among the Free plan features (page served in Indonesian)
+  checked: '2026-12-16'

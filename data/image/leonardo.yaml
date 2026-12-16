@@ -2,7 +2,7 @@ id: leonardo
 name: Leonardo.Ai
 category: image
 url: https://leonardo.ai
-summary: Daily free tokens for image generation and editing.
+summary: Image generation and editing platform; free tier could not be confirmed.
 free_type: permanent
 access:
 - web
@@ -11,6 +11,8 @@ affiliation: none
 status: unverified
 last_verified: null
 added: '2026-12-16'
+notes: leonardo.ai was blocked by Cloudflare on 2026-12-16; docs mention free or web app subscriptions but publish no free limits.
 evidence:
-- url: https://axeetech.com/15-best-free-ai-bot-image-generators/
-  note: AxeeTech free AI image generators 2026
+- url: https://docs.leonardo.ai/docs/getting-started
+  note: Official docs; no free-tier limits published.
+  checked: '2026-12-16'

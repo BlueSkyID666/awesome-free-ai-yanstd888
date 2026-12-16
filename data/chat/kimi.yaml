@@ -2,7 +2,7 @@ id: kimi
 name: Kimi
 category: chat
 url: https://www.kimi.com
-summary: Free chat with Moonshot's Kimi models and long-context reading.
+summary: Chat with Moonshot's Kimi models and long-context document reading.
 free_type: permanent
 access:
 - web
@@ -11,11 +11,13 @@ requires:
   account: true
   credit_card: null
   phone: null
+limits: null
 tos: caution
 affiliation: none
 status: unverified
 last_verified: null
 added: '2026-12-16'
 evidence:
-- url: https://www.kimi.com
-  note: Maintainer lead; read the provider's own page before setting status
+- url: https://www.kimi.com/membership/pricing
+  note: Retry 2026-12-16 lists only paid membership plans; no free plan or free limits stated
+  checked: '2026-12-16'

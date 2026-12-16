@@ -2,20 +2,30 @@ id: chutes
 name: Chutes AI
 category: llm-api
 url: https://chutes.ai
-summary: Community GPU-powered inference with free access on some models.
+summary: Prepaid-credit inference; the Early Access free request quota was retired in 2026.
 free_type: permanent
+limits: null
 access:
 - api
 api:
   openai_compatible: true
   base_url: https://llm.chutes.ai/v1
   keyless: false
+requires:
+  account: true
+  credit_card: null
+  phone: null
 tos: caution
 ninerouterx_id: chutes
+notes: Early Access free quota of 200 requests/day was retired on March 15, 2026; pricing is prepaid credits only.
 affiliation: none
-status: unverified
+status: dead
+status_since: '2026-12-16'
 last_verified: null
 added: '2026-12-16'
 evidence:
+- url: https://chutes.ai/news/community-announcement-february/
+  quote: The 200 daily request quota will remain available for all non-TEE models until March 15, at which point the plan will be fully retired.
+  checked: '2026-12-16'
 - url: https://github.com/ShaikhWarsi/free-ai-tools
   note: free-ai-tools (MIT), 2026 edition

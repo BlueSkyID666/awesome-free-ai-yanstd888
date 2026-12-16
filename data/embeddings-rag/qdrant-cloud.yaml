@@ -6,11 +6,13 @@ summary: Free managed vector database cluster.
 free_type: permanent
 access:
 - api
+limits: 'Free tier: 0.5 vCPU, 1 GB RAM, 4 GB disk, single node'
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://qdrant.tech
-  note: Maintainer lead; read the provider's own page before setting status
+- url: https://qdrant.tech/pricing/
+  quote: "Free forever"
+  checked: '2026-12-16'

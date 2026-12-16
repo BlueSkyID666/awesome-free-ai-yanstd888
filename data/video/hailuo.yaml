@@ -2,15 +2,20 @@ id: hailuo
 name: Hailuo AI
 category: video
 url: https://hailuoai.video
-summary: One-time welcome credits for new users.
+summary: AI video generator with a free plan and paid credit packs.
 free_type: trial
+limits: null
 access:
 - web
+requires:
+  account: true
+  credit_card: null
 tos: ok
 affiliation: none
 status: unverified
 last_verified: null
 added: '2026-12-16'
 evidence:
-- url: https://dreamina.capcut.com/ai-video/free-ai-video-generators-recurring-credits-vs-trials-2026
-  note: Dreamina comparison, checked 2026-08-27
+- url: https://hailuoai.video/pricing
+  note: Pricing URL redirected to the homepage on 2026-12-16; no free-plan terms to quote
+  checked: '2026-12-16'

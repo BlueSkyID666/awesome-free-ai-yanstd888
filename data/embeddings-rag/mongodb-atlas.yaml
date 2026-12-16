@@ -6,11 +6,16 @@ summary: Free cluster tier that includes vector search.
 free_type: permanent
 access:
 - api
+limits: 'Free M0: 512 MB storage, 3 search or vector indexes'
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://www.mongodb.com/atlas
-  note: Maintainer lead; read the provider's own page before setting status
+- url: https://www.mongodb.com/pricing
+  quote: "Free forever"
+  checked: '2026-12-16'
+- url: https://www.mongodb.com/docs/vector-search/deployment/compatibility-limitations
+  quote: "3 indexes (regardless of the type, search or vector) on Free clusters."
+  checked: '2026-12-16'

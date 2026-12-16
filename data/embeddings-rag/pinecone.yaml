@@ -6,11 +6,13 @@ summary: Free Starter plan for a serverless vector index.
 free_type: permanent
 access:
 - api
+limits: 'Starter: 2 GB storage, 2M write units, 1M read units, 1 GB egress per month'
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://www.pinecone.io
-  note: Maintainer lead; read the provider's own page before setting status
+- url: https://www.pinecone.io/pricing/
+  quote: "Start for free"
+  checked: '2026-12-16'

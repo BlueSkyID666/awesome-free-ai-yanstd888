@@ -2,16 +2,16 @@ id: runcrate
 name: Runcrate
 category: llm-api
 url: https://www.runcrate.ai
-summary: Free usage on five open models with a GitHub sign-in.
+summary: Open-model inference API with a CLI and dashboard; no free tier is documented.
 free_type: permanent
+limits: null
 signup_url: https://www.runcrate.ai/dashboard/api-keys
 access:
 - api
 requires:
   account: true
-  credit_card: false
+  credit_card: null
   phone: null
-  other: GitHub sign-in for the no-card free usage
 api:
   openai_compatible: true
   base_url: https://api.runcrate.ai/v1
@@ -19,9 +19,11 @@ api:
 ninerouterx_id: runcrate
 tos: ok
 affiliation: none
+notes: No free usage or trial found on runcrate.ai/inference or its docs on 2026-12-16; free-tier claim unconfirmed.
 status: unverified
 last_verified: null
 added: '2026-12-16'
 evidence:
-- url: https://github.com/mnfst/awesome-free-llm-apis
-  note: awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15
+- url: https://www.runcrate.ai
+  note: Site lists per-token and storage pricing; no free tier or trial found (checked 2026-12-16)
+  checked: '2026-12-16'

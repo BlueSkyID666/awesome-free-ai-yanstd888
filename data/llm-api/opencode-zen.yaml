@@ -2,25 +2,29 @@ id: opencode-zen
 name: OpenCode Zen
 category: llm-api
 url: https://opencode.ai/docs/zen/
-summary: Curated coding models with a set of free models for OpenCode users.
+summary: Coding-model API with a rotating free tier, usable only through the OpenCode client.
 free_type: permanent
 access:
 - api
 - cli
 requires:
   account: true
-  credit_card: false
+  credit_card: null
   phone: null
 api:
   openai_compatible: true
-  base_url: https://opencode.ai/zen/v1
+  base_url: https://opencode.ai/inference/openai/v1
   keyless: false
 ninerouterx_id: opencode-zen
-tos: ok
+tos: caution
 affiliation: none
-status: unverified
-last_verified: null
+notes: Free models are limited-time and require the OpenCode client; paid models or Go are for other clients.
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
+- url: https://opencode.ai/docs/console/models/
+  quote: Free-tier chat models require OpenCode; use paid models or Go from other clients.
+  checked: '2026-12-16'
 - url: https://github.com/ShaikhWarsi/free-ai-tools
   note: free-ai-tools (MIT), 2026 edition

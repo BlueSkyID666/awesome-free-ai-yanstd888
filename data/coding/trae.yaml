@@ -1,16 +1,26 @@
 id: trae
 name: Trae
 category: coding
-url: https://trae.ai
-summary: AI IDE with a free plan; available models depend on region.
+url: https://www.trae.ai
+signup_url: https://www.trae.ai
+summary: AI IDE with a free plan (one-time usage allowance); paid plans start at $8/month.
 free_type: permanent
+limits: 'Free: one-time usage allowance that does not reset monthly'
 access:
 - ide
+requires:
+  account: true
+  credit_card: null
 tos: caution
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/ShaikhWarsi/free-ai-tools
-  note: free-ai-tools (MIT), 2026 edition
+- url: https://www.trae.ai/pricing
+  quote: Try it for Free
+  checked: '2026-12-16'
+- url: https://www.trae.ai/pricing
+  quote: For free users, it's a one-time allowance and doesn't reset monthly.
+  checked: '2026-12-16'

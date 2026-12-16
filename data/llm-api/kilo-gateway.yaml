@@ -2,25 +2,33 @@ id: kilo-gateway
 name: Kilo Gateway
 category: llm-api
 url: https://kilo.ai
-summary: Free model pool with no API key, including an auto-router across free models.
+summary: Free model pool through Kilo Gateway, with an Auto Free router across free models.
 free_type: permanent
 signup_url: https://app.kilo.ai/profile
+limits: null
 access:
 - api
 requires:
-  account: false
+  account: true
   credit_card: false
   phone: null
 api:
   openai_compatible: true
-  base_url: https://api.kilo.ai/api/gateway
-  keyless: true
+  base_url: https://ai-gateway.kilo.ai/api/v1
+  keyless: false
+  models_endpoint_public: true
 ninerouterx_id: kilo-gateway
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
+- url: https://kilo.ai/pricing
+  quote: "Auto Free routes to free models through Kilo Gateway where available"
+  checked: '2026-12-16'
+- url: https://kilo.ai/docs/gateway
+  quote: "All gateway API requests use the following base URL:"
+  checked: '2026-12-16'
 - url: https://github.com/mnfst/awesome-free-llm-apis
   note: awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15

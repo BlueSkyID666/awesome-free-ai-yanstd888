@@ -20,3 +20,23 @@
   ended: "2026-07-15"
   what: Hosted product shut down after acquisition; the open-source repo continues under the community.
   source: https://github.com/12britz/awesome-free-models
+- name: Chutes AI
+  ended: "2026-03-15"
+  what: Early Access free quota (200 requests/day) retired; pricing is prepaid credits only.
+  source: https://chutes.ai/news/community-announcement-february/
+- name: GitHub Models
+  ended: "2026-07-30"
+  what: Fully retired; the playground and inference API are no longer available.
+  source: https://docs.github.com/en/github-models
+- name: Hugging Face Inference Providers (free monthly credits)
+  ended: null
+  what: Free accounts no longer get monthly inference credits; credits must be purchased or upgrade to PRO.
+  source: https://huggingface.co/docs/inference-providers/pricing
+- name: Hyperbolic free tier
+  ended: "2026-11-25"
+  what: Free inference removed; the $1 phone-verification credit is only usable after funding $5.
+  source: https://hyperbolic.ai/docs/changelog
+- name: Mistral La Plateforme Experiment plan
+  ended: null
+  what: No free API tokens; Free mode covers Vibe and Studio only and API requests fail with HTTP 402.
+  source: https://docs.mistral.ai/admin/billing-usage/usage-limits

@@ -2,21 +2,31 @@ id: supertoken
 name: SuperToken
 category: llm-api
 url: https://std.ai.id
-summary: AI token marketplace with a set of free models.
+summary: AI token marketplace with a free tier of shared daily tokens and a public API key.
 free_type: permanent
+limits: 1B tokens/day shared across all users
 access:
 - api
 - web
+requires:
+  account: false
+  credit_card: false
+  phone: null
 api:
   openai_compatible: true
-  base_url: null
+  base_url: https://std.ai.id/v1
   keyless: false
+  models_endpoint_public: false
 affiliation: maintainer
-notes: Maintainer's project. Fill base_url, free models and limits from the SuperToken dashboard.
+notes: Free tier needs no signup and uses one shared public API key; 1B tokens/day shared across all users, reset 00:00 UTC.
 tos: ok
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://std.ai.id
-  note: Maintainer lead; read the provider's own page before setting status
+- url: https://std.ai.id/free
+  quote: Kuota Free Tier dibatasi 1 miliar token per hari untuk seluruh pengguna, lalu diatur ulang setiap pukul 00.00 UTC (07.00 WIB).
+  checked: '2026-12-16'
+- url: https://std.ai.id/docs
+  quote: BASE URL https://std.ai.id/v1
+  checked: '2026-12-16'

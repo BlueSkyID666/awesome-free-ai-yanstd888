@@ -2,10 +2,10 @@ id: vaaya
 name: Vaaya
 category: llm-api
 url: https://vaaya.ai
-summary: Daily free token allowance on open-weight models.
+summary: Free OpenAI-compatible API for four open models, 200,000 tokens a day, no card.
 free_type: permanent
 signup_url: https://vaaya.ai/free-llm-api/key
-limits: 200,000 tokens/day, 30 RPM
+limits: 200,000 tokens/day, 30 requests/minute
 access:
 - api
 requires:
@@ -18,10 +18,14 @@ api:
   base_url: https://vaaya.ai/api/llm/v1
   keyless: false
 tos: ok
+data_use: Free-tier prompts are not used for training.
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
+- url: https://vaaya.ai/free-llm-api
+  quote: 200,000 tokens a day and 30 requests a minute.
+  checked: '2026-12-16'
 - url: https://github.com/mnfst/awesome-free-llm-apis
   note: awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15

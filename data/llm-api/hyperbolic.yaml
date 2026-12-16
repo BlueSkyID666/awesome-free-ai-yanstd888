@@ -2,21 +2,26 @@ id: hyperbolic
 name: Hyperbolic
 category: llm-api
 url: https://app.hyperbolic.ai
-summary: Small signup credit for open models.
+summary: No free inference; personal accounts must fund a balance, and phone verification adds a credit.
 free_type: trial
-limits: $1 credit
+limits: $1 phone-verification credit; $5 minimum balance for personal inference
 access:
 - api
 api:
   openai_compatible: true
-  base_url: https://api.hyperbolic.xyz/v1
+  base_url: https://api.hyperbolic.ai/inference/v1
   keyless: false
 ninerouterx_id: hyperbolic
 tos: ok
 affiliation: none
-status: unverified
+status: dead
+status_since: '2026-12-16'
 last_verified: null
 added: '2026-12-16'
+notes: Free Tier inference removed 2026-11-25; $1 phone credit only usable after $5 funding.
 evidence:
+- url: https://hyperbolic.ai/docs/changelog
+  quote: "Inference again requires funding for personal accounts."
+  checked: '2026-12-16'
 - url: https://github.com/ShaikhWarsi/free-ai-tools
   note: free-ai-tools (MIT), 2026 edition

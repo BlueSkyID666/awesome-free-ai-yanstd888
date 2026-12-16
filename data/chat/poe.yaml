@@ -2,7 +2,7 @@ id: poe
 name: Poe
 category: chat
 url: https://poe.com
-summary: Daily free points to chat with many models and bots.
+summary: Daily free points to chat with many models and bots on Poe.
 free_type: permanent
 access:
 - web
@@ -11,11 +11,14 @@ requires:
   account: true
   credit_card: null
   phone: null
+limits: Non-paying users receive points daily, which reset at the end of each 24-hour period.
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://poe.com
-  note: Maintainer lead; read the provider's own page before setting status
+- url: https://help.poe.com/hc/en-us/articles/19944206309524-Poe-FAQs
+  quote: "Non-paying users receive points daily, which reset at the end of each 24-hour period."
+  checked: '2026-12-16'

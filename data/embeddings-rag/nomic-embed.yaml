@@ -11,9 +11,10 @@ open_source:
   repo: https://huggingface.co/nomic-ai
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://huggingface.co/nomic-ai
-  note: Maintainer lead; read the provider's own page before setting status
+- url: https://huggingface.co/nomic-ai/nomic-embed-text-v1.5
+  quote: "apache-2.0"
+  checked: '2026-12-16'

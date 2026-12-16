@@ -2,17 +2,24 @@ id: baseten
 name: Baseten
 category: llm-api
 url: https://app.baseten.co
-summary: Signup credit billed by compute time.
+summary: New workspaces receive testing and deployment credits; no perpetual free plan.
 free_type: trial
-limits: $30 credit
+limits: null
 access:
 - api
+requires:
+  account: true
+  credit_card: null
+  phone: null
 ninerouterx_id: baseten
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
+- url: https://docs.baseten.co/organization/billing
+  quote: New workspaces receive credits for testing and deployment.
+  checked: '2026-12-16'
 - url: https://github.com/ShaikhWarsi/free-ai-tools
   note: free-ai-tools (MIT), 2026 edition

@@ -4,19 +4,30 @@ category: llm-api
 url: https://bailian.console.alibabacloud.com
 summary: Free token quota per Qwen model for new accounts.
 free_type: trial
-limits: 1M tokens per model, 90 days
+limits: 1M tokens per model, valid 90 days
 access:
 - api
+requires:
+  account: true
+  credit_card: null
+  phone: null
 api:
   openai_compatible: true
-  base_url: https://dashscope-intl.aliyuncs.com/compatible-mode/v1
+  base_url: https://WORKSPACE_ID.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1
   keyless: false
+notes: Singapore region only; replace WORKSPACE_ID with your workspace id.
 ninerouterx_id: alibaba
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
+- url: https://www.alibabacloud.com/help/en/model-studio/new-free-quota
+  quote: The free quota is valid for 90 days
+  checked: '2026-12-16'
+- url: https://www.alibabacloud.com/help/en/model-studio/new-free-quota
+  quote: Each model has its own free quota (usually 1 million tokens)
+  checked: '2026-12-16'
 - url: https://github.com/ShaikhWarsi/free-ai-tools
   note: free-ai-tools (MIT), 2026 edition

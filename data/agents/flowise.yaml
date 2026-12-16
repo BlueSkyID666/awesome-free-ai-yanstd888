@@ -12,9 +12,12 @@ open_source:
   repo: https://github.com/FlowiseAI/Flowise
 tos: ok
 affiliation: none
-status: unverified
+status: dead
+status_since: '2026-12-16'
 last_verified: null
+notes: GitHub repository archived on 2026-08-13; npm packages and Docker images deprecated. Code stays readable.
 added: '2026-12-16'
 evidence:
-- url: https://github.com/12britz/awesome-free-models
-  note: awesome-free-models (CC0), last checked 2026-12-02
+- url: https://github.com/FlowiseAI/Flowise/discussions/6727
+  quote: This repository was archived by the owner on Aug 13, 2026. It is now read-only.
+  checked: '2026-12-16'

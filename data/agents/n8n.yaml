@@ -12,9 +12,10 @@ open_source:
   repo: https://github.com/n8n-io/n8n
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/12britz/awesome-free-models
-  note: awesome-free-models (CC0), last checked 2026-12-02
+- url: https://raw.githubusercontent.com/n8n-io/n8n/master/LICENSE.md
+  quote: 'Content outside of the above mentioned files or restrictions is available under the "Sustainable Use License" as defined below.'
+  checked: '2026-12-16'

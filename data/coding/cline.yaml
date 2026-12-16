@@ -2,18 +2,29 @@ id: cline
 name: Cline
 category: coding
 url: https://cline.bot
-summary: Open-source autonomous VS Code agent; bring your own key, including free APIs.
+signup_url: https://cline.bot
+summary: Open-source coding agent for IDE and CLI with rotating free model promotions.
 free_type: open-source
 access:
 - ide
+- cli
 open_source:
   license: Apache-2.0
   repo: https://github.com/cline/cline
+limits: 'Free model promotions: limited usage quota, rotating models'
+requires:
+  account: true
+  credit_card: null
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/12britz/awesome-free-models
-  note: awesome-free-models (CC0), last checked 2026-12-02
+- url: https://docs.cline.bot/getting-started/free-models
+  quote: Cline periodically offers free model promotions that let you try select models at no cost, up to a limited usage quota.
+  checked: '2026-12-16'
+- url: https://github.com/cline/cline
+  quote: Apache-2.0 license
+  checked: '2026-12-16'

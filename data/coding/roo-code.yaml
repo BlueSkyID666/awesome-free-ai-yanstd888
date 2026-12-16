@@ -4,6 +4,7 @@ category: coding
 url: https://github.com/RooCodeInc/Roo-Code
 summary: Open-source VS Code agent with modes; bring your own key.
 free_type: open-source
+limits: null
 access:
 - ide
 open_source:
@@ -11,9 +12,15 @@ open_source:
   repo: https://github.com/RooCodeInc/Roo-Code
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: dead
+status_since: '2026-05-15'
+last_verified: '2026-12-16'
 added: '2026-12-16'
+notes: Extension shut down on 2026-05-15; the GitHub repository is archived and read-only.
 evidence:
-- url: https://github.com/ShaikhWarsi/free-ai-tools
-  note: free-ai-tools (MIT), 2026 edition
+- url: https://docs.roocode.com/
+  quote: The Roo Code Extension was shut down on May 15th.
+  checked: '2026-12-16'
+- url: https://github.com/RooCodeInc/Roo-Code
+  quote: This repository was archived by the owner on May 15, 2026. It is now read-only.
+  checked: '2026-12-16'

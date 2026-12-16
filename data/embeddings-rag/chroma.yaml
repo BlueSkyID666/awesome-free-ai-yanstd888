@@ -11,9 +11,10 @@ open_source:
   repo: https://github.com/chroma-core/chroma
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
 - url: https://github.com/chroma-core/chroma
-  note: Maintainer lead; read the provider's own page before setting status
+  quote: "Apache-2.0 license"
+  checked: '2026-12-16'

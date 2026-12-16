@@ -2,18 +2,29 @@ id: kilo-code
 name: Kilo Code
 category: coding
 url: https://kilo.ai
-summary: Open-source VS Code and JetBrains agent with free models through the Kilo Gateway.
+signup_url: https://kilo.ai
+summary: Open-source VS Code, JetBrains and CLI agent with free models via Kilo Gateway.
 free_type: open-source
+limits: null
 access:
 - ide
+- cli
 open_source:
-  license: Apache-2.0
+  license: MIT
   repo: https://github.com/Kilo-Org/kilocode
+requires:
+  account: true
+  credit_card: false
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/12britz/awesome-free-models
-  note: awesome-free-models (CC0), last checked 2026-12-02
+- url: https://kilo.ai
+  quote: Start With Kilo Auto Free - No Credit Card required
+  checked: '2026-12-16'
+- url: https://kilo.ai
+  quote: MIT-licensed source
+  checked: '2026-12-16'

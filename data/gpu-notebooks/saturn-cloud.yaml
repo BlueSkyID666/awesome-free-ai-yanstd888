@@ -1,8 +1,8 @@
 id: saturn-cloud
-name: Saturn Cloud Hosted Free
+name: Saturn Cloud
 category: gpu-notebooks
 url: https://saturncloud.io
-summary: Hosted free notebook tier.
+summary: Notebook platform; a free hosted tier could not be confirmed.
 free_type: permanent
 access:
 - web
@@ -11,6 +11,8 @@ affiliation: none
 status: unverified
 last_verified: null
 added: '2026-12-16'
+notes: Saturn Cloud's pricing and docs pages listed paid dedicated and serverless offerings only on 2026-12-16; no free-tier statement found.
 evidence:
-- url: https://gpuperhour.com/blog/free-cloud-gpus-and-credits
-  note: gpuperhour free cloud GPUs, 2026-09-21
+- url: https://saturncloud.io/plans/saturn_cloud_plans/
+  note: Official plans page; paid GPU and serverless prices only, no free tier.
+  checked: '2026-12-16'

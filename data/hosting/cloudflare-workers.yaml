@@ -6,11 +6,13 @@ summary: Free serverless tier that pairs with Workers AI.
 free_type: permanent
 access:
 - web
+limits: 100,000 requests/day, 10 ms CPU time per request
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
 - url: https://workers.cloudflare.com
-  note: Maintainer lead; read the provider's own page before setting status
+  quote: "100k / day"
+  checked: '2026-12-16'

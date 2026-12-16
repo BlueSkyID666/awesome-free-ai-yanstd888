@@ -10,7 +10,7 @@ access:
 - api
 requires:
   account: true
-  credit_card: false
+  credit_card: null
   phone: null
 api:
   openai_compatible: false
@@ -20,9 +20,12 @@ commercial_use: false
 tos: ok
 ninerouterx_id: cohere
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
+- url: https://docs.cohere.com/docs/rate-limits
+  quote: Trial keys (and prod keys on newer Chat model variants) are limited to 1,000 API calls a month.
+  checked: '2026-12-16'
 - url: https://github.com/mnfst/awesome-free-llm-apis
   note: awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15

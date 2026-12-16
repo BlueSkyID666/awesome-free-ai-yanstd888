@@ -2,8 +2,9 @@ id: ollama
 name: Ollama
 category: local
 url: https://ollama.com
-summary: Run open models locally with one command; also offers a free cloud plan.
+summary: Run open models locally with one command; the $0 plan allows 3 concurrent requests.
 free_type: open-source
+limits: 3 concurrent requests
 access:
 - self-host
 - app
@@ -16,9 +17,13 @@ open_source:
   repo: https://github.com/ollama/ollama
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/12britz/awesome-free-models
-  note: awesome-free-models (CC0), last checked 2026-12-02
+- url: https://ollama.com/pricing
+  quote: 3 concurrent requests
+  checked: '2026-12-16'
+- url: https://github.com/ollama/ollama
+  quote: MIT license
+  checked: '2026-12-16'

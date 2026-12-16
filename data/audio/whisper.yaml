@@ -12,9 +12,11 @@ open_source:
   repo: https://github.com/openai/whisper
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
 - url: https://github.com/openai/whisper
-  note: Maintainer lead; read the provider's own page before setting status
+  quote: Whisper's code and model weights are released under the MIT License.
+  note: README license section.
+  checked: '2026-12-16'

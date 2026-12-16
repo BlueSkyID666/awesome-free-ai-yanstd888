@@ -4,7 +4,7 @@ category: llm-api
 url: https://fireworks.ai
 summary: Small signup credit for open models.
 free_type: trial
-limits: $1 credit
+limits: null
 access:
 - api
 api:
@@ -17,6 +17,9 @@ affiliation: none
 status: unverified
 last_verified: null
 added: '2026-12-16'
+notes: No free tier or signup credit found on fireworks.ai/pricing or docs.fireworks.ai (checked 2026-12-16); $1 credit unconfirmed.
 evidence:
-- url: https://github.com/ShaikhWarsi/free-ai-tools
-  note: free-ai-tools (MIT), 2026 edition
+- url: https://fireworks.ai/pricing
+  quote: Usage draws down prepaid credits.
+  note: Pay-per-token serverless and reserved capacity; no free tier (checked 2026-12-16)
+  checked: '2026-12-16'

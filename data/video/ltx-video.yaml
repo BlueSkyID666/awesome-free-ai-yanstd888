@@ -2,18 +2,24 @@ id: ltx-video
 name: LTX-Video
 category: video
 url: https://github.com/Lightricks/LTX-Video
-summary: Open-weight real-time video generation model.
+summary: Open-weight real-time video generation model; free to run locally.
 free_type: open-source
 access:
 - self-host
 open_source:
-  license: check repository
+  license: Apache-2.0 (code); model weights separately licensed
   repo: https://github.com/Lightricks/LTX-Video
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
+notes: Repository is now legacy; LTX-2.5 is the recommended successor.
 evidence:
 - url: https://github.com/Lightricks/LTX-Video
-  note: Maintainer lead; read the provider's own page before setting status
+  quote: The code in this repository is licensed under Apache-2.0.
+  checked: '2026-12-16'
+- url: https://github.com/Lightricks/LTX-Video
+  quote: It remains available for anyone who needs the original v0.9.x models
+  checked: '2026-12-16'

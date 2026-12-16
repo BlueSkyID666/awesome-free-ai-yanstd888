@@ -9,11 +9,12 @@ access:
 open_source:
   license: MIT
   repo: https://github.com/BerriAI/litellm
-affiliation: none
 tos: ok
-status: unverified
-last_verified: null
+affiliation: none
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/12britz/awesome-free-models
-  note: awesome-free-models (CC0), last checked 2026-12-02
+- url: https://github.com/BerriAI/litellm/blob/main/LICENSE
+  quote: "MIT License"
+  checked: '2026-12-16'

@@ -2,7 +2,7 @@ id: perplexity
 name: Perplexity
 category: chat
 url: https://www.perplexity.ai
-summary: Free AI search with cited answers and limited Pro searches.
+summary: Free AI search with cited answers; Pro and Max plans add more models and usage.
 free_type: permanent
 access:
 - web
@@ -11,11 +11,17 @@ requires:
   account: true
   credit_card: null
   phone: null
+limits: null
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://www.perplexity.ai
-  note: Maintainer lead; read the provider's own page before setting status
+- url: https://www.perplexity.ai/pro
+  quote: "Login or sign up for free"
+  checked: '2026-12-16'
+- url: https://www.perplexity.ai/pro
+  quote: "Everything in Free and:"
+  checked: '2026-12-16'

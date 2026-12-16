@@ -11,9 +11,14 @@ open_source:
   repo: https://github.com/black-forest-labs/flux2
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/12britz/awesome-free-models
-  note: awesome-free-models (CC0), last checked 2026-12-02
+- url: https://github.com/black-forest-labs/flux2
+  quote: FLUX.2 open-weight models
+  checked: '2026-12-16'
+- url: https://github.com/black-forest-labs/flux2
+  quote: 4B models are Apache 2.0
+  checked: '2026-12-16'

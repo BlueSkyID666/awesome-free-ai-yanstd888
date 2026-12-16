@@ -2,15 +2,19 @@ id: ideogram
 name: Ideogram
 category: image
 url: https://ideogram.ai
-summary: Free plan known for legible text inside images.
+summary: Image generator known for legible text; free credits now limited.
 free_type: permanent
+limits: null
 access:
 - web
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: dead
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
+notes: Free weekly credits now go only to some existing accounts and creator badge holders; new accounts start with zero free credits.
 evidence:
-- url: https://www.masaischool.com/resources/tools/free-ai-image-generators
-  note: Masai free AI image generators, 2026-11-04
+- url: https://docs.ideogram.ai/
+  quote: New accounts without a creator badge start with zero free credits.
+  checked: '2026-12-16'

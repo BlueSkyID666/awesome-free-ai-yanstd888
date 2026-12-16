@@ -4,6 +4,7 @@ category: llm-api
 url: https://siliconflow.cn
 summary: Permanently free models inside a mostly paid catalog of 100+ models.
 free_type: permanent
+limits: Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token
 signup_url: https://cloud.siliconflow.cn/account/ak
 access:
 - api
@@ -19,9 +20,16 @@ api:
 ninerouterx_id: siliconflow
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+notes: Pricing page lists selected models at no charge (checked 2026-12-16).
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/mnfst/awesome-free-llm-apis
-  note: awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15
+- url: https://siliconflow.cn/pricing
+  quote: Hunyuan-MT-7B 免费 免费
+  note: Free model in the pricing table.
+  checked: '2026-12-16'
+- url: https://docs.siliconflow.cn/
+  note: Official docs checked (checked 2026-12-16)
+  checked: '2026-12-16'

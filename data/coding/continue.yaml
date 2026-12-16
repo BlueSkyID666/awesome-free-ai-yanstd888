@@ -2,19 +2,28 @@ id: continue
 name: Continue
 category: coding
 url: https://github.com/continuedev/continue
-summary: Community-maintained open-source code assistant for VS Code and JetBrains.
+summary: Open-source coding agent for VS Code and JetBrains; repo read-only after Cursor acquisition.
 free_type: open-source
+limits: null
 access:
 - ide
 open_source:
   license: Apache-2.0
   repo: https://github.com/continuedev/continue
-notes: Company product shut down in 2026; the repository continues under community maintenance.
+notes: Acquired by Cursor; repository read-only with a final 2.0.0 release and no active maintenance.
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/12britz/awesome-free-models
-  note: awesome-free-models (CC0), last checked 2026-12-02
+- url: https://continue.dev
+  quote: Continue was acquired by Cursor.
+  checked: '2026-12-16'
+- url: https://github.com/continuedev/continue
+  quote: The continuedev/continue repository is no longer actively maintained and is read-only for all users.
+  checked: '2026-12-16'
+- url: https://github.com/continuedev/continue
+  quote: Apache-2.0 license
+  checked: '2026-12-16'

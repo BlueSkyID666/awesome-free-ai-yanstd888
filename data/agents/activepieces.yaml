@@ -12,9 +12,10 @@ open_source:
   repo: https://github.com/activepieces/activepieces
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/12britz/awesome-free-models
-  note: awesome-free-models (CC0), last checked 2026-12-02
+- url: https://raw.githubusercontent.com/activepieces/activepieces/main/LICENSE
+  quote: 'Content outside of the above mentioned directories or restrictions above is available under the "MIT Expat" license as defined below.'
+  checked: '2026-12-16'

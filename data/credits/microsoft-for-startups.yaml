@@ -4,6 +4,7 @@ category: credits
 url: https://www.microsoft.com/startups
 summary: Azure credits and tools for eligible startups.
 free_type: credits
+limits: Up to $150K USD in Startup credits
 access:
 - web
 requires:
@@ -13,9 +14,12 @@ requires:
   other: Eligibility review
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
+notes: Requires a startup application and eligibility review.
 evidence:
-- url: https://www.microsoft.com/startups
-  note: Maintainer lead; read the provider's own page before setting status
+- url: https://www.microsoft.com/en/startups
+  quote: Access up to $150K USD in Startup credits to build, test, and scale on Azure
+  checked: '2026-12-16'

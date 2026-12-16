@@ -4,7 +4,7 @@ category: llm-api
 url: https://www.scaleway.com/en/generative-apis/
 summary: Free token allowance on hosted open models in Europe.
 free_type: trial
-limits: 1M tokens
+limits: 1,000,000 tokens for new customers
 access:
 - api
 api:
@@ -14,9 +14,11 @@ api:
 ninerouterx_id: scaleway
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+notes: 1,000,000 free tokens for every new customer, then pay-as-you-go (checked 2026-12-16).
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/ShaikhWarsi/free-ai-tools
-  note: free-ai-tools (MIT), 2026 edition
+- url: https://www.scaleway.com/en/generative-apis/
+  quote: Enjoy a free tier of 1,000,000 tokens. Every new customer gets 1,000,000 free tokens—start paying only from the 1,000,001st token.
+  checked: '2026-12-16'

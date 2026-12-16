@@ -2,15 +2,21 @@ id: canva-video
 name: Canva AI video
 category: video
 url: https://www.canva.com
-summary: Small free AI video allowance; free output allows commercial use.
+summary: AI video generation requires a paid Canva plan; the free plan is excluded.
 free_type: permanent
 access:
 - web
+requires:
+  account: true
+  credit_card: null
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: dead
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
+notes: Canva's AI video FAQ lists only paid plans for Create a Video Clip; no free allowance.
 evidence:
-- url: https://scrimba.com/articles/free-ai-video-generators-2026/
-  note: Scrimba free AI video generators 2026
+- url: https://www.canva.com/features/ai-video-generator/
+  quote: Pro, Business, Enterprise, and Nonprofit users can use Canva AI’s Create a Video Clip to create a limited number of cinematic video clips per month.
+  checked: '2026-12-16'

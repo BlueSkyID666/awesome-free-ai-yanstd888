@@ -2,8 +2,9 @@ id: together-ai
 name: Together AI
 category: llm-api
 url: https://www.together.ai
-summary: Free-variant models at tight rate limits; the free lineup rotates.
+summary: One model, Ternary Bonsai 27B, is listed free on the pricing page; limits not published.
 free_type: permanent
+limits: null
 access:
 - api
 requires:
@@ -17,9 +18,12 @@ api:
 tos: caution
 ninerouterx_id: together
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
+- url: https://www.together.ai/pricing
+  quote: Ternary Bonsai 27B Free Free
+  checked: '2026-12-16'
 - url: https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md
   note: 9RouterX free-tier catalog, curated 2026-11-30

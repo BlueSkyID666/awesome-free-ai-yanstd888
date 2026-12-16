@@ -4,15 +4,29 @@ category: llm-api
 url: https://inference.net
 summary: Small signup credit for open models.
 free_type: trial
-limits: $1 credit
+limits: null
 access:
 - api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://api.inference.net/v1
+  keyless: false
+  models_endpoint_public: true
 ninerouterx_id: inference-net
 tos: ok
 affiliation: none
 status: unverified
 last_verified: null
 added: '2026-12-16'
+notes: No free signup credit; inference.net/subscription offers $5 welcome credit only on your first eligible payment (checked 2026-12-16).
 evidence:
-- url: https://github.com/ShaikhWarsi/free-ai-tools
-  note: free-ai-tools (MIT), 2026 edition
+- url: https://inference.net/docs/getting-started/
+  note: Docs list pay-as-you-go top-ups from $10 and an optional phone-verification credit; no $1 signup credit (checked 2026-12-16)
+  checked: '2026-12-16'
+- url: https://inference.net/subscription/
+  quote: "Get $5 welcome credit on your first eligible payment."
+  checked: '2026-12-16'

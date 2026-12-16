@@ -2,8 +2,10 @@ id: mimo-code
 name: MiMo Code
 category: coding
 url: https://github.com/XiaomiMiMo/MiMo-Code
-summary: Xiaomi's open-source terminal coding agent.
+signup_url: https://mimo.xiaomi.com/mimocode
+summary: Xiaomi's open-source terminal coding agent, free to install and run.
 free_type: open-source
+limits: null
 access:
 - cli
 ninerouterx_id: mimo-free
@@ -12,9 +14,12 @@ open_source:
   repo: https://github.com/XiaomiMiMo/MiMo-Code
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/12britz/awesome-free-models
-  note: awesome-free-models (CC0), last checked 2026-12-02
+- url: https://github.com/XiaomiMiMo/MiMo-Code
+  quote: 'MiMo Code: Where Models and Agents Co-Evolve'
+  note: Repository resources list MIT license.
+  checked: '2026-12-16'

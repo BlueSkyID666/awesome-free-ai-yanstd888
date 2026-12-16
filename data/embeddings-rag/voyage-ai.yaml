@@ -3,14 +3,16 @@ name: Voyage AI
 category: embeddings-rag
 url: https://www.voyageai.com
 summary: Free token allowance on embedding and rerank models.
-free_type: permanent
+free_type: trial
 access:
 - api
+limits: First 200M tokens free for voyage-4 family; 50M for voyage-finance-2 and voyage-law-2
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://www.voyageai.com
-  note: Maintainer lead; read the provider's own page before setting status
+- url: https://docs.voyageai.com/docs/pricing
+  quote: "The first 200 million tokens for voyage-4-large, voyage-4, voyage-4-lite, voyage-context-4, and voyage-code-4, or the first 50 million tokens for voyage-finance-2, and voyage-law-2are free for every account."
+  checked: '2026-12-16'

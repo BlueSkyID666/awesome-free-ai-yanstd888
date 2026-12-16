@@ -2,8 +2,9 @@ id: grok
 name: Grok
 category: chat
 url: https://grok.com
-summary: Free plan with limited messages and image generation.
+summary: Free plan with limited AI usage and chat requests on Grok.
 free_type: permanent
+signup_url: https://grok.com/
 access:
 - web
 - app
@@ -11,11 +12,20 @@ requires:
   account: true
   credit_card: null
   phone: null
+limits: Limited AI usage and limited chat requests
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/ShaikhWarsi/free-ai-tools
-  note: free-ai-tools (MIT), 2026 edition
+- url: https://grok.com/pricing
+  quote: "Try Grok for free"
+  checked: '2026-12-16'
+- url: https://x.ai/grok
+  quote: "Free to try on the web, iOS and Android."
+  checked: '2026-12-16'
+- url: https://x.ai/grok
+  quote: "Limited Chat requests"
+  checked: '2026-12-16'

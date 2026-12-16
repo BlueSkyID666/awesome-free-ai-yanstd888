@@ -14,9 +14,11 @@ api:
 ninerouterx_id: upstage
 tos: ok
 affiliation: none
+notes: upstage.ai pricing and console docs state no trial credit; only File Search storage/processing is free.
 status: unverified
 last_verified: null
 added: '2026-12-16'
 evidence:
-- url: https://github.com/ShaikhWarsi/free-ai-tools
-  note: free-ai-tools (MIT), 2026 edition
+- url: https://upstage.ai/pricing
+  note: Only File Search storage, processing and search are listed as Free; no trial credit (checked 2026-12-16)
+  checked: '2026-12-16'

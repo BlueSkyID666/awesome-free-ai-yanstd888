@@ -2,15 +2,24 @@ id: pixverse
 name: PixVerse
 category: video
 url: https://pixverse.ai
-summary: Daily credits for effect-driven short videos, reset at 00:00 UTC.
+summary: Free daily video credits of 60 on sign-up and 30 each day.
 free_type: permanent
+limits: 60 sign-up credits; 30 free credits/day; 540p with watermark
 access:
 - web
+requires:
+  account: true
+  credit_card: null
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://dreamina.capcut.com/ai-video/free-ai-video-generators-recurring-credits-vs-trials-2026
-  note: Dreamina comparison, checked 2026-08-27
+- url: https://pixverse.ai/en
+  quote: Free credits each day
+  checked: '2026-12-16'
+- url: https://pixverse.ai/en
+  quote: Basic video output is limited to 540p and includes a PixVerse watermark.
+  checked: '2026-12-16'

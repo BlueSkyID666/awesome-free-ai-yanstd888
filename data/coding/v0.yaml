@@ -1,16 +1,24 @@
 id: v0
 name: v0 by Vercel
 category: coding
-url: https://v0.dev
-summary: AI UI and app generator with monthly free credits.
-free_type: credits
+url: https://v0.app
+signup_url: https://v0.app
+summary: AI UI and app generator with a free plan capped at 7 messages a day.
+free_type: permanent
+limits: 7 messages/day on the Free plan
 access:
 - web
+requires:
+  account: true
+  credit_card: null
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/ShaikhWarsi/free-ai-tools
-  note: free-ai-tools (MIT), 2026 edition
+- url: https://v0.app/pricing
+  quote: 7 message/day limit
+  note: Listed under Free $0/month; new users also get $5 in one-time credits.
+  checked: '2026-12-16'

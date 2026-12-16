@@ -2,15 +2,20 @@ id: adobe-express-video
 name: Adobe Express
 category: video
 url: https://www.adobe.com/express/
-summary: Limited free generative video credits; free output allows commercial use.
+summary: AI video generation in Adobe Express; free-plan credit allowance could not be confirmed.
 free_type: credits
 access:
 - web
+requires:
+  account: true
+  credit_card: null
 tos: ok
 affiliation: none
 status: unverified
 last_verified: null
 added: '2026-12-16'
+notes: adobe.com pricing and help pages returned HTTP 403 from this environment on 2026-12-16; free video credits not confirmed.
 evidence:
-- url: https://scrimba.com/articles/free-ai-video-generators-2026/
-  note: Scrimba free AI video generators 2026
+- url: https://www.adobe.com/express/pricing
+  note: Official pricing page; blocked (HTTP 403) on 2026-12-16, so no quote could be read.
+  checked: '2026-12-16'

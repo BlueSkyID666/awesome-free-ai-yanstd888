@@ -2,20 +2,25 @@ id: kaggle-notebooks
 name: Kaggle Notebooks
 category: gpu-notebooks
 url: https://www.kaggle.com/code
-summary: Predictable weekly free GPU quota, no credit card.
+summary: Weekly free GPU quota for notebooks; a Kaggle account is required.
 free_type: permanent
-limits: About 30 GPU hours/week, 12 hours per session
+limits: 30 GPU hours/week (quota resets weekly); 12 hours per session
 access:
 - web
 requires:
   account: true
-  credit_card: false
-  phone: true
+  credit_card: null
+  phone: null
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://www.spheron.network/blog/google-colab-alternatives-8-gpu-clouds-compared-2026/
-  note: Spheron Colab alternatives 2026
+- url: https://www.kaggle.com/docs/efficient-gpu-usage
+  quote: You can use up to a quota limit per week of GPU. The quota resets weekly and is 30 hours or sometimes higher depending on demand and resources
+  checked: '2026-12-16'
+- url: https://www.kaggle.com/docs/notebooks
+  quote: You can add a single NVIDIA Tesla P100 to your Notebook for free.
+  checked: '2026-12-16'

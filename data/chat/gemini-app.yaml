@@ -2,7 +2,7 @@ id: gemini-app
 name: Gemini app
 category: chat
 url: https://gemini.google.com
-summary: Free Gemini assistant with image generation and limited Deep Research.
+summary: Free Gemini assistant with access to Gemini, limited features and 15 GB of cloud storage.
 free_type: permanent
 access:
 - web
@@ -11,11 +11,17 @@ requires:
   account: true
   credit_card: null
   phone: null
+limits: Your limit refreshes every 5 hours until you reach your weekly limit.
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/ShaikhWarsi/free-ai-tools
-  note: free-ai-tools (MIT), 2026 edition
+- url: https://gemini.google.com/about
+  quote: "Rp 0 IDR/bulan dengan Akun Google"
+  checked: '2026-12-16'
+- url: https://support.google.com/gemini/answer/16275805
+  quote: "Your limit refreshes every 5 hours until you reach your weekly limit."
+  checked: '2026-12-16'

@@ -1,0 +1,33 @@
+id: orcarouter
+name: OrcaRouter
+category: llm-api
+url: https://www.orcarouter.ai
+summary: OpenAI-compatible router with always-free open-weight models.
+free_type: permanent
+limits: "Free models: 10 RPM, 50 requests/day (20 RPM, 800/day after $20 paid)"
+requires:
+  account: true
+  credit_card: false
+  phone: null
+  other: GitHub account with some history, or a paid purchase, for always-free models
+api:
+  openai_compatible: true
+  base_url: https://api.orcarouter.ai/v1
+  keyless: false
+tos: ok
+affiliation: none
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
+added: '2026-12-16'
+evidence:
+- url: https://www.orcarouter.ai/offers
+  quote: no credit required, no trial clock
+  checked: '2026-12-16'
+- url: https://www.orcarouter.ai/offers
+  quote: 10 RPM · 50/day
+  checked: '2026-12-16'
+- url: https://docs.orcarouter.ai/
+  quote: https://api.orcarouter.ai/v1
+  note: OpenAI-compatible base URL.
+  checked: '2026-12-16'

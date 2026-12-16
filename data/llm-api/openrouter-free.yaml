@@ -5,24 +5,28 @@ url: https://openrouter.ai
 summary: Free variants of many models, marked with the :free suffix.
 free_type: permanent
 signup_url: https://openrouter.ai/keys
-limits: 50 requests/day below $10 lifetime credit, 1,000/day above it
+limits: 20 requests/min; 50/day below 10 credits purchased, 1,000/day at 10+
 access:
 - api
 requires:
   account: true
-  credit_card: false
+  credit_card: null
   phone: null
 api:
   openai_compatible: true
   base_url: https://openrouter.ai/api/v1
   keyless: false
 tos: caution
-data_use: Publishers of :free variants may train on prompts.
+data_use: null
 ninerouterx_id: openrouter
 affiliation: none
-status: unverified
-last_verified: null
+notes: Free model lineup and rate limits change; check each model's data policy.
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
+- url: https://openrouter.ai/docs/api_reference/limits
+  quote: Credits purchased (all time) Requests per minute Requests per day Less than 10 20 50 At least 10 20 1000
+  checked: '2026-12-16'
 - url: https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md
   note: 9RouterX free-tier catalog, curated 2026-11-30

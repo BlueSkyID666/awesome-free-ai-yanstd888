@@ -6,11 +6,17 @@ summary: Free tier for edge JavaScript and TypeScript apps.
 free_type: permanent
 access:
 - web
+limits: 'Free: 1M requests, 20 GiB egress, 10 hr Active CPU, 150 GiB-hr memory per month'
+notes: Deno Deploy will be sunset in April 2027.
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
+- url: https://deno.com/pricing
+  quote: "Free\n$0/month\nFor personal use and smaller projects"
+  checked: '2026-12-16'
 - url: https://deno.com/deploy
-  note: Maintainer lead; read the provider's own page before setting status
+  quote: "Deno Deploy will be sunset in April 2027"
+  checked: '2026-12-16'

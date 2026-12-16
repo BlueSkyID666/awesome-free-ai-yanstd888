@@ -12,13 +12,14 @@ requires:
   credit_card: null
   phone: null
 open_source:
-  license: check repository
+  license: Open WebUI License
   repo: https://github.com/open-webui/open-webui
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/12britz/awesome-free-models
-  note: awesome-free-models (CC0), last checked 2026-12-02
+- url: https://raw.githubusercontent.com/open-webui/open-webui/main/LICENSE
+  quote: Open WebUI License
+  checked: '2026-12-16'

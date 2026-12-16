@@ -2,16 +2,26 @@ id: github-copilot-free
 name: GitHub Copilot Free
 category: coding
 url: https://github.com/features/copilot/plans
-summary: Free Copilot plan with monthly chat and completion limits.
+signup_url: https://github.com/features/copilot/plans
+summary: Free Copilot plan with 2,000 completions per month and entry-level models.
 free_type: permanent
 access:
 - ide
 - cli
+limits: 2,000 completions/month; entry-level models
+requires:
+  account: true
+  credit_card: false
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/ShaikhWarsi/free-ai-tools
-  note: free-ai-tools (MIT), 2026 edition
+- url: https://github.com/features/copilot/plans
+  quote: 2,000 completions per month
+  checked: '2026-12-16'
+- url: https://github.com/features/copilot/plans
+  quote: No credit card required.
+  checked: '2026-12-16'

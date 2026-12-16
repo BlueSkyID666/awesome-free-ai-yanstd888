@@ -11,6 +11,8 @@ affiliation: none
 status: unverified
 last_verified: null
 added: '2026-12-16'
+notes: Adobe pricing and help pages returned Access Denied from this environment on 2026-12-16; free credit terms could not be confirmed.
 evidence:
-- url: https://www.masaischool.com/resources/tools/free-ai-image-generators
-  note: Masai free AI image generators, 2026-11-04
+- url: https://firefly.adobe.com
+  note: Official site opened 2026-12-16; no free-tier or credit details shown without an account.
+  checked: '2026-12-16'

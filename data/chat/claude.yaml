@@ -1,9 +1,10 @@
 id: claude
 name: Claude
 category: chat
-url: https://claude.ai
-summary: Free plan with daily usage limits on Anthropic's Claude models.
+url: https://claude.com
+summary: Free plan with limited usage every 5 hours and every week on Claude.
 free_type: permanent
+signup_url: https://claude.ai/login?plan=free
 access:
 - web
 - app
@@ -11,11 +12,17 @@ requires:
   account: true
   credit_card: null
   phone: null
+limits: Limited usage every 5 hours and every week
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/ShaikhWarsi/free-ai-tools
-  note: free-ai-tools (MIT), 2026 edition
+- url: https://claude.com/pricing
+  quote: "Free for everyone"
+  checked: '2026-12-16'
+- url: https://claude.com/pricing
+  quote: "Limited usage every 5 hours and every week"
+  checked: '2026-12-16'

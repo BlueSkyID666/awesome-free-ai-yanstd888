@@ -2,7 +2,7 @@ id: intel-tiber
 name: Intel Tiber AI Cloud
 category: gpu-notebooks
 url: https://ai.cloud.intel.com
-summary: Free access to Intel Gaudi and Max hardware; CUDA-only code needs porting.
+summary: Intel Tiber AI Cloud notebook service; availability could not be confirmed.
 free_type: permanent
 access:
 - web
@@ -11,6 +11,8 @@ affiliation: none
 status: unverified
 last_verified: null
 added: '2026-12-16'
+notes: ai.cloud.intel.com failed DNS resolution on 2026-12-16; cloud.intel.com opened but showed no free-tier or credit terms.
 evidence:
-- url: https://gpuperhour.com/blog/free-cloud-gpus-and-credits
-  note: gpuperhour free cloud GPUs, 2026-09-21
+- url: https://cloud.intel.com
+  note: Official Intel cloud page; no free-tier text found on 2026-12-16.
+  checked: '2026-12-16'

@@ -16,9 +16,10 @@ open_source:
   repo: https://github.com/Mintplex-Labs/anything-llm
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/12britz/awesome-free-models
-  note: awesome-free-models (CC0), last checked 2026-12-02
+- url: https://github.com/Mintplex-Labs/anything-llm
+  quote: MIT license
+  checked: '2026-12-16'

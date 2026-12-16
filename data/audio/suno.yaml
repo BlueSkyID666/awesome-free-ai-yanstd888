@@ -4,15 +4,17 @@ category: audio
 url: https://suno.com
 summary: Daily free credits for full songs with vocals; downloads are capped and non-commercial.
 free_type: permanent
-limits: 50 credits/day, 7 lifetime downloads
+limits: 50 song credits/day
 access:
 - web
 commercial_use: false
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://dupple.com/learn/is-suno-free
-  note: Dupple, Is Suno free, 2026-10-10
+- url: https://suno.com/pricing
+  quote: 50 song credits per day
+  note: Free plan is free forever with 50 song credits per day, no commercial rights, no monthly downloads.
+  checked: '2026-12-16'

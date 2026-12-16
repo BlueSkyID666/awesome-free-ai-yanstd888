@@ -2,7 +2,7 @@ id: duck-ai
 name: Duck.ai
 category: chat
 url: https://duck.ai
-summary: Anonymous free chat with several models from DuckDuckGo.
+summary: Private free chat with several third-party models, anonymized by DuckDuckGo.
 free_type: permanent
 access:
 - web
@@ -11,11 +11,17 @@ requires:
   account: true
   credit_card: null
   phone: null
+limits: null
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
 - url: https://duck.ai
-  note: Maintainer lead; read the provider's own page before setting status
+  quote: "Free"
+  checked: '2026-12-16'
+- url: https://duckduckgo.com/duckduckgo-help-pages/aichat/
+  quote: "Anthropic’s Claude Haiku 5.5, Mistral AI’s Mistral Small 4, OpenAI’s GPT-6 Luna and GPT-5.4 mini, and gpt-oss-120b and Gemma 4 31B, hosted by Tinfoil.sh, are available to use for free in Duck.ai."
+  checked: '2026-12-16'

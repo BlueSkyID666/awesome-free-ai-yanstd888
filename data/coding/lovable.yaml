@@ -2,15 +2,25 @@ id: lovable
 name: Lovable
 category: coding
 url: https://lovable.dev
-summary: AI app builder with daily free credits.
+signup_url: https://lovable.dev
+summary: 'AI app builder with a free plan (free grants, no credit card needed); paid plans add credits.'
 free_type: permanent
+limits: 'Free grants (amount not published)'
 access:
 - web
+requires:
+  account: true
+  credit_card: null
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/ShaikhWarsi/free-ai-tools
-  note: free-ai-tools (MIT), 2026 edition
+- url: https://lovable.dev/pricing
+  quote: Free grants
+  checked: '2026-12-16'
+- url: https://lovable.dev/pricing
+  quote: No credit card needed
+  checked: '2026-12-16'

@@ -2,22 +2,33 @@ id: nebius
 name: Nebius Token Factory
 category: llm-api
 url: https://tokenfactory.nebius.com
-summary: Small signup credit for open models.
+summary: Nebius Token Factory serves open models; AI Cloud credits are available via the AI Builder Program.
 free_type: trial
-limits: $1 credit
+limits: $25 in AI Cloud credits via the AI Builder Program
 access:
 - api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+  other: AI Builder Program enrollment for the $25 credit
 api:
   openai_compatible: true
-  base_url: null
+  base_url: https://api.tokenfactory.nebius.com/v1/
   keyless: false
 ninerouterx_id: nebius
-notes: Base URL changed with the Token Factory rebrand; confirm it in the console.
+notes: $25 AI Cloud credit is offered via the AI Builder Program on nebius.com/prices; program terms and expiry are not stated there.
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
+- url: https://nebius.com/prices
+  quote: Get $25 in AI Cloud credits through the AI Builder Program
+  checked: '2026-12-16'
+- url: https://docs.tokenfactory.nebius.com/quickstart
+  quote: 'base_url="https://api.tokenfactory.nebius.com/v1/"'
+  checked: '2026-12-16'
 - url: https://github.com/ShaikhWarsi/free-ai-tools
   note: free-ai-tools (MIT), 2026 edition

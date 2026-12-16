@@ -2,9 +2,9 @@ id: github-models
 name: GitHub Models
 category: llm-api
 url: https://github.com/marketplace/models
-summary: Free, rate-limited prototyping access to hosted models with a GitHub account.
+summary: GitHub Models retired on July 30, 2026; the playground and inference API are no longer available.
 free_type: permanent
-limits: 15 RPM / 150 requests/day on the low tier
+limits: null
 access:
 - api
 - web
@@ -18,9 +18,13 @@ api:
   keyless: false
 tos: ok
 affiliation: none
-status: unverified
+status: dead
+status_since: '2026-12-16'
 last_verified: null
 added: '2026-12-16'
 evidence:
+- url: https://docs.github.com/en/github-models
+  quote: "As of July 30, 2026, GitHub Models has been fully retired."
+  checked: '2026-12-16'
 - url: https://amitpandeytiktok.github.io/awesome-free-compute-2026/compute.html
   note: Awesome Free Compute 2026

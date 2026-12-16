@@ -9,9 +9,12 @@ access:
 ninerouterx_id: xiaomi-mimo-token-plan
 tos: ok
 affiliation: none
+notes: Token plans are paid; platform.xiaomimimo.com lists Free TTS Models as a limited-time plan benefit, no free LLM credits (checked 2026-12-16).
 status: unverified
 last_verified: null
 added: '2026-12-16'
 evidence:
-- url: https://github.com/ShaikhWarsi/free-ai-tools
-  note: free-ai-tools (MIT), 2026 edition
+- url: https://platform.xiaomimimo.com
+  quote: Free TTS Models
+  note: Limited-time plan benefit; no free LLM credit (checked 2026-12-16)
+  checked: '2026-12-16'

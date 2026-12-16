@@ -2,15 +2,24 @@ id: vidu
 name: Vidu
 category: video
 url: https://www.vidu.com
-summary: Free credits for short AI video clips.
+summary: Free plan plus credit-based AI video generation.
 free_type: permanent
+limits: "Free: $0/month; 10 references/month; Q4 540P uses 2 credits/sec"
 access:
 - web
+requires:
+  account: true
+  credit_card: null
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://dreamina.capcut.com/ai-video/free-ai-video-generators-recurring-credits-vs-trials-2026
-  note: Dreamina comparison, checked 2026-08-27
+- url: https://www.vidu.com/pricing
+  quote: "10 references/month"
+  checked: '2026-12-16'
+- url: https://www.vidu.com/pricing
+  quote: "Q4 model usage: 540P 2 credits/sec"
+  checked: '2026-12-16'

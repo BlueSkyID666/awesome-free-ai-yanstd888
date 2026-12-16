@@ -7,7 +7,7 @@ free_type: permanent
 access:
 - web
 requires:
-  account: false
+  account: null
   credit_card: null
   phone: null
 tos: caution
@@ -15,6 +15,8 @@ affiliation: none
 status: unverified
 last_verified: null
 added: '2026-12-16'
+notes: perchance.org was blocked by Cloudflare on 2026-12-16; free access could not be confirmed.
 evidence:
-- url: https://axeetech.com/15-best-free-ai-bot-image-generators/
-  note: AxeeTech free AI image generators 2026
+- url: https://perchance.org/ai-image-generator
+  note: Official site; blocked by Cloudflare on 2026-12-16.
+  checked: '2026-12-16'

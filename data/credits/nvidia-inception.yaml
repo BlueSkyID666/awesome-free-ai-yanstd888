@@ -4,6 +4,7 @@ category: credits
 url: https://www.nvidia.com/en-us/startups/
 summary: Free startup program with technical and partner benefits.
 free_type: credits
+limits: Not published
 access:
 - web
 requires:
@@ -13,9 +14,12 @@ requires:
   other: Eligibility review
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
+notes: Requires a startup application; program benefits and any credits are subject to approval.
 evidence:
 - url: https://www.nvidia.com/en-us/startups/
-  note: Maintainer lead; read the provider's own page before setting status
+  quote: Inception is a free program that guides AI startups through the NVIDIA platform and ecosystem.
+  checked: '2026-12-16'

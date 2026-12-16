@@ -2,7 +2,7 @@ id: lmarena
 name: LMArena
 category: chat
 url: https://lmarena.ai
-summary: Free side-by-side chat with many frontier and open models.
+summary: Free side-by-side chat with many frontier and open models, no subscription required.
 free_type: permanent
 access:
 - web
@@ -11,11 +11,14 @@ requires:
   account: true
   credit_card: null
   phone: null
+limits: null
 tos: caution
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://lmarena.ai
-  note: Maintainer lead; read the provider's own page before setting status
+- url: https://lmarena.ai/
+  quote: "Yes. Arena is free to start, and you do not need a subscription."
+  checked: '2026-12-16'

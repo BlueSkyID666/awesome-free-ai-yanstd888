@@ -2,7 +2,7 @@ id: z-ai-chat
 name: Z.ai Chat
 category: chat
 url: https://chat.z.ai
-summary: Free chat with GLM models.
+summary: Chat with Z.ai's GLM models on web and app.
 free_type: permanent
 access:
 - web
@@ -11,6 +11,7 @@ requires:
   account: true
   credit_card: null
   phone: null
+limits: null
 tos: caution
 affiliation: none
 status: unverified
@@ -18,4 +19,5 @@ last_verified: null
 added: '2026-12-16'
 evidence:
 - url: https://chat.z.ai
-  note: Maintainer lead; read the provider's own page before setting status
+  note: Retry 2026-12-16 works as Guest but no official page states free terms or limits; z.ai redirects here
+  checked: '2026-12-16'

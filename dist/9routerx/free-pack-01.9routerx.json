@@ -2,6 +2,18 @@
   "version": 1,
   "links": [
     {
+      "prov": "openai-compatible-chat-anyapi",
+      "url": "https://api.anyapi.ai/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "anyapi",
+      "name": "AnyAPI",
+      "note": "Unified API gateway with a free plan of 100K tokens a day. Limits: Free: 100K AnyTokens/day; all free models. Signup: https://anyapi.ai",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
       "prov": "openai-compatible-chat-axforge",
       "url": "https://api.axforge.ai/v1",
       "api": [],
@@ -9,19 +21,19 @@
       "models": "free",
       "prefix": "axforge",
       "name": "AxForge",
-      "note": "Free monthly token allowance on open models hosted in the EU. Limits: 3M tokens every 30 days, shared across models. Signup: https://console.axforge.ai/",
+      "note": "Free monthly token allowance on open chat models hosted in the EU. Limits: 3M free tokens every 30 days, shared across 10 models. Signup: https://console.axforge.ai/",
       "type": "openai-compatible",
       "apiType": "chat"
     },
     {
-      "prov": "openai-compatible-chat-github-models",
-      "url": "https://models.github.ai/inference",
+      "prov": "openai-compatible-chat-free-ai",
+      "url": "https://api.free.ai/v1",
       "api": [],
       "keys": [],
       "models": "free",
-      "prefix": "github-models",
-      "name": "GitHub Models",
-      "note": "Free, rate-limited prototyping access to hosted models with a GitHub account. Limits: 15 RPM / 150 requests/day on the low tier. Signup: https://github.com/marketplace/models",
+      "prefix": "free-ai",
+      "name": "Free.ai",
+      "note": "OpenAI-compatible API with a free daily token pool on self-hosted models. Limits: Free: 30K tokens/day; monthly request cap depends on plan. Signup: https://free.ai",
       "type": "openai-compatible",
       "apiType": "chat"
     },
@@ -33,7 +45,7 @@
       "models": "free",
       "prefix": "gonka-broker",
       "name": "Gonka Broker",
-      "note": "Monthly free token allowance on a rotating set of open models. Limits: About 1M tokens/month, shared. Signup: https://app.gonkabroker.com/signup",
+      "note": "Monthly free tier of at least 1M tokens across open models, renewed each calendar month. Limits: At least 1M tokens/month, renewed monthly. Signup: https://app.gonkabroker.com/signup",
       "type": "openai-compatible",
       "apiType": "chat"
     },
@@ -45,7 +57,31 @@
       "models": "free",
       "prefix": "inpherio",
       "name": "Inpherio",
-      "note": "UK marketplace with free calls on models marked Free. Limits: 100 free calls/day across free models. Signup: https://inpherio.co.uk/register",
+      "note": "UK marketplace with free calls on marketplace models badged Free, under hourly and daily caps. Limits: 25 free calls/day total; up to 20 calls/hour per free model. Signup: https://inpherio.co.uk/regis",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-orcarouter",
+      "url": "https://api.orcarouter.ai/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "orcarouter",
+      "name": "OrcaRouter",
+      "note": "OpenAI-compatible router with always-free open-weight models. Limits: Free models: 10 RPM, 50 requests/day (20 RPM, 800/day after $20 paid). Signup: https://www.orcarouter.ai",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-supertoken",
+      "url": "https://std.ai.id/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "supertoken",
+      "name": "SuperToken",
+      "note": "AI token marketplace with a free tier of shared daily tokens and a public API key. Limits: 1B tokens/day shared across all users. Signup: https://std.ai.id",
       "type": "openai-compatible",
       "apiType": "chat"
     },
@@ -57,7 +93,7 @@
       "models": "free",
       "prefix": "vaaya",
       "name": "Vaaya",
-      "note": "Daily free token allowance on open-weight models. Limits: 200,000 tokens/day, 30 RPM. Signup: https://vaaya.ai/free-llm-api/key",
+      "note": "Free OpenAI-compatible API for four open models, 200,000 tokens a day, no card. Limits: 200,000 tokens/day, 30 requests/minute. Signup: https://vaaya.ai/free-llm-api/key",
       "type": "openai-compatible",
       "apiType": "chat"
     }

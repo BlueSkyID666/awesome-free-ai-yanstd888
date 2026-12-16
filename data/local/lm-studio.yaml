@@ -19,5 +19,6 @@ status: unverified
 last_verified: null
 added: '2026-12-16'
 evidence:
-- url: https://github.com/12britz/awesome-free-models
-  note: awesome-free-models (CC0), last checked 2026-12-02
+- url: https://lmstudio.ai
+  note: Official site only; the app is proprietary (no public license repo) and publishes no free-tier terms, so the open-source claim cannot be verified.
+  checked: '2026-12-16'

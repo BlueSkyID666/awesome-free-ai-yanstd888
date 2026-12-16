@@ -2,21 +2,30 @@ id: novita
 name: Novita AI
 category: llm-api
 url: https://novita.ai
-summary: Small signup credit for open models.
+summary: Open-model API; no free credit amount is documented, only a free-to-start claim on the homepage.
 free_type: trial
-limits: $0.50 credit, 1 year
+limits: null
 access:
 - api
+requires:
+  account: true
+  credit_card: null
+  phone: null
 api:
   openai_compatible: true
-  base_url: https://api.novita.ai/v3/openai
+  base_url: https://api.novita.ai/openai/v1
   keyless: false
 ninerouterx_id: novita
+notes: No free credit or trial is listed on novita.ai/pricing (checked 2026-12-16); docs only publish the API base URL.
 tos: ok
 affiliation: none
 status: unverified
 last_verified: null
 added: '2026-12-16'
 evidence:
-- url: https://github.com/ShaikhWarsi/free-ai-tools
-  note: free-ai-tools (MIT), 2026 edition
+- url: https://docs.novita.ai/guides/quickstart
+  quote: https://api.novita.ai/openai/v1/chat/completions
+  checked: '2026-12-16'
+- url: https://novita.ai/pricing
+  note: Paid per-token pricing only; no free credit or trial listed (checked 2026-12-16)
+  checked: '2026-12-16'

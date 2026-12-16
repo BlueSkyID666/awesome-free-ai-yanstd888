@@ -4,12 +4,13 @@ category: llm-api
 url: https://modelscope.cn
 summary: Free API inference for registered users on selected open models.
 free_type: permanent
+limits: null
 signup_url: https://modelscope.cn/my/myaccesstoken
 access:
 - api
 requires:
   account: true
-  credit_card: false
+  credit_card: null
   phone: null
   other: Alibaba Cloud binding and real-name verification
 api:
@@ -19,9 +20,15 @@ api:
 ninerouterx_id: modelscope
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
+- url: https://modelscope.cn/docs/model-service/API-Inference/intro
+  quote: API-Inference is provided free of charge to registered ModelScope users.
+  checked: '2026-12-16'
+- url: https://modelscope.cn/docs/model-service/API-Inference/intro
+  quote: After account registration, you must bind your Alibaba Cloud account and complete real-name verification before using API-Inference.
+  checked: '2026-12-16'
 - url: https://github.com/mnfst/awesome-free-llm-apis
   note: awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15

@@ -4,6 +4,7 @@ category: coding
 url: https://www.tabbyml.com
 summary: Self-hosted open-source coding assistant.
 free_type: open-source
+limits: null
 access:
 - ide
 - self-host
@@ -12,9 +13,15 @@ open_source:
   repo: https://github.com/TabbyML/tabby
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: dead
+status_since: '2026-12-09'
+last_verified: '2026-12-16'
 added: '2026-12-16'
+notes: Repository archived on 2026-12-09; tabbyml.com no longer presents a coding assistant product.
 evidence:
-- url: https://github.com/12britz/awesome-free-models
-  note: awesome-free-models (CC0), last checked 2026-12-02
+- url: https://github.com/TabbyML/tabby
+  quote: This repository was archived by the owner on Dec 9, 2026. It is now read-only.
+  checked: '2026-12-16'
+- url: https://www.tabbyml.com/
+  note: Site now markets agent-improvement consulting; no coding assistant product or free offer.
+  checked: '2026-12-16'

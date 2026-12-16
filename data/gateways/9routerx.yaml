@@ -7,14 +7,15 @@ free_type: open-source
 access:
 - self-host
 open_source:
-  license: check repository
+  license: MIT
   repo: https://github.com/yanstd888/9routerx
 affiliation: maintainer
 notes: Maintained by the same team as this list.
 tos: ok
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/12britz/awesome-free-models
-  note: awesome-free-models (CC0), last checked 2026-12-02
+- url: https://github.com/yanstd888/9routerx/blob/main/LICENSE
+  quote: "MIT License"
+  checked: '2026-12-16'

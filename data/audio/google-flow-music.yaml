@@ -8,9 +8,15 @@ access:
 - web
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://www.datacamp.com/blog/best-free-ai-music-generators
-  note: DataCamp free AI music generators, 2026
+- url: https://www.flowmusic.app/
+  quote: Start free with fresh daily creation credits and unlimited exports.
+  note: Official Google Flow Music site; free daily creation credits, unlimited downloads, no credit card.
+  checked: '2026-12-16'
+- url: https://labs.google
+  quote: Google Flow Music
+  note: Google Labs lists Google Flow Music (formerly ProducerAI).
+  checked: '2026-12-16'

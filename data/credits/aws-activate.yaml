@@ -4,6 +4,7 @@ category: credits
 url: https://aws.amazon.com/activate/
 summary: AWS credits for eligible startups.
 free_type: credits
+limits: Up to $200,000 in AWS Activate Credits
 access:
 - web
 requires:
@@ -13,9 +14,12 @@ requires:
   other: Eligibility review
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
+notes: Requires a startup application and eligibility review; credit amount depends on the program tier.
 evidence:
-- url: https://aws.amazon.com/activate/
-  note: Maintainer lead; read the provider's own page before setting status
+- url: https://aws.amazon.com/startups/
+  quote: Get up to $200,000 in AWS Activate Credits and expert support to build what's next.
+  checked: '2026-12-16'

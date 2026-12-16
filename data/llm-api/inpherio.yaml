@@ -2,10 +2,10 @@ id: inpherio
 name: Inpherio
 category: llm-api
 url: https://inpherio.co.uk
-summary: UK marketplace with free calls on models marked Free.
+summary: UK marketplace with free calls on marketplace models badged Free, under hourly and daily caps.
 free_type: permanent
 signup_url: https://inpherio.co.uk/register
-limits: 100 free calls/day across free models
+limits: 25 free calls/day total; up to 20 calls/hour per free model
 access:
 - api
 requires:
@@ -16,11 +16,18 @@ api:
   openai_compatible: true
   base_url: https://inpherio.co.uk/v1
   keyless: false
+  models_endpoint_public: true
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
+- url: https://inpherio.co.uk/
+  quote: "Each free model has its own hourly limit (up to 20 calls an hour, shown next to it) and 25 free calls a day in total."
+  checked: '2026-12-16'
+- url: https://inpherio.co.uk/
+  quote: "Start free - no card needed."
+  checked: '2026-12-16'
 - url: https://github.com/mnfst/awesome-free-llm-apis
   note: awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15

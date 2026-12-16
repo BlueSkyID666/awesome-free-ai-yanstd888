@@ -2,15 +2,28 @@ id: bolt-new
 name: Bolt.new
 category: coding
 url: https://bolt.new
+signup_url: https://bolt.new
 summary: Browser-based full-stack app builder with a free token allowance.
 free_type: permanent
 access:
 - web
+limits: 1M tokens per month; 300K tokens daily limit
+requires:
+  account: true
+  credit_card: false
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/12britz/awesome-free-models
-  note: awesome-free-models (CC0), last checked 2026-12-02
+- url: https://bolt.new/pricing
+  quote: Build for free with usage and hosting limits.
+  checked: '2026-12-16'
+- url: https://bolt.new/pricing
+  quote: 1M tokens/month
+  checked: '2026-12-16'
+- url: https://bolt.new/pricing
+  quote: 300K daily token limit (~3 prompts)
+  checked: '2026-12-16'

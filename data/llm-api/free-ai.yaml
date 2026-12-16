@@ -1,0 +1,32 @@
+id: free-ai
+name: Free.ai
+category: llm-api
+url: https://free.ai
+summary: OpenAI-compatible API with a free daily token pool on self-hosted models.
+free_type: permanent
+limits: "Free: 30K tokens/day; monthly request cap depends on plan"
+requires:
+  account: true
+  credit_card: null
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://api.free.ai/v1
+  keyless: false
+tos: ok
+affiliation: none
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
+added: '2026-12-16'
+evidence:
+- url: https://free.ai/pricing/
+  quote: "Sign up: 30K/day"
+  checked: '2026-12-16'
+- url: https://free.ai/api/
+  quote: Covered by your free daily token pool.
+  checked: '2026-12-16'
+- url: https://free.ai/api/
+  quote: https://api.free.ai/v1
+  note: OpenAI-compatible base URL.
+  checked: '2026-12-16'

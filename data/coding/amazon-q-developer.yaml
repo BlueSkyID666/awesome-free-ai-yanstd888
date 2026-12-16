@@ -2,16 +2,26 @@ id: amazon-q-developer
 name: Amazon Q Developer Free
 category: coding
 url: https://aws.amazon.com/q/developer/
-summary: Free tier with a monthly interaction limit using an AWS Builder ID.
+signup_url: https://aws.amazon.com/q/developer/
+summary: Perpetual free tier with 50 agentic requests per month for AWS Builder ID or IAM users.
 free_type: permanent
 access:
 - ide
 - cli
+limits: 50 agentic requests/month; 1,000 lines of code/month for Java upgrades
+requires:
+  account: true
+  credit_card: null
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/ShaikhWarsi/free-ai-tools
-  note: free-ai-tools (MIT), 2026 edition
+- url: https://aws.amazon.com/q/developer/pricing/
+  quote: 50 agentic requests per month
+  checked: '2026-12-16'
+- url: https://aws.amazon.com/q/developer/pricing/
+  quote: 1,000 lines of code per month
+  checked: '2026-12-16'

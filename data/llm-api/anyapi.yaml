@@ -1,0 +1,33 @@
+id: anyapi
+name: AnyAPI
+category: llm-api
+url: https://anyapi.ai
+summary: Unified API gateway with a free plan of 100K tokens a day.
+free_type: permanent
+limits: "Free: 100K AnyTokens/day; all free models"
+requires:
+  account: true
+  credit_card: false
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://api.anyapi.ai/v1
+  keyless: false
+tos: ok
+affiliation: none
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
+added: '2026-12-16'
+evidence:
+- url: https://anyapi.ai/pricing
+  quote: 100K / day
+  note: Free plan token allowance.
+  checked: '2026-12-16'
+- url: https://anyapi.ai/pricing
+  quote: No credit card required
+  checked: '2026-12-16'
+- url: https://docs.anyapi.ai/
+  quote: https://api.anyapi.ai/v1/chat/completions
+  note: OpenAI-compatible endpoint.
+  checked: '2026-12-16'

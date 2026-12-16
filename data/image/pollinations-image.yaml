@@ -2,23 +2,27 @@ id: pollinations-image
 name: Pollinations (image)
 category: image
 url: https://pollinations.ai
-summary: Open-source image generation API that works without an API key.
+summary: Open-source image generation API with free models and daily limits.
 free_type: permanent
+limits: 'Zero-price models: 20 requests/min, 2,000 requests per rolling 24 hours'
 access:
 - web
 requires:
-  account: false
+  account: true
   credit_card: null
   phone: null
 api:
   openai_compatible: false
   base_url: null
-  keyless: true
+  keyless: false
 tos: caution
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/12britz/awesome-free-models
-  note: awesome-free-models (CC0), last checked 2026-12-02
+- url: https://gen.pollinations.ai/docs/llm.txt
+  quote: Zero-price models share 20 requests per minute and 2,000 requests per rolling 24 hours per account.
+  note: Rate-limit section of the official docs export.
+  checked: '2026-12-16'

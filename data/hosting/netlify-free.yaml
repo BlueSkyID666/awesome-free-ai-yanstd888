@@ -6,11 +6,16 @@ summary: Free plan for static sites and serverless functions.
 free_type: permanent
 access:
 - web
+limits: 300 credits per month on the Free plan
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
 - url: https://www.netlify.com/pricing/
-  note: Maintainer lead; read the provider's own page before setting status
+  quote: "Build and deploy free forever."
+  checked: '2026-12-16'
+- url: https://www.netlify.com/pricing/
+  quote: "300 credit limit"
+  checked: '2026-12-16'

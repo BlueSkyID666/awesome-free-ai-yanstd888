@@ -247,7 +247,7 @@ function usage(e) {
     const auth = e.api.keyless ? '' : ' \\\n  -H "Authorization: Bearer $API_KEY"';
     const curl = `curl ${e.api.base_url.replace(/\/+$/, '')}/chat/completions${auth} \\\n  -H "Content-Type: application/json" \\\n  -d '{"model": "${model}", "messages": [{"role": "user", "content": "Hello"}]}'`;
     return `<p>${e.api.openai_compatible ? 'The API follows the OpenAI format, so any OpenAI SDK works once you change the base URL.' : 'The API has its own format; see the provider docs.'}${e.api.keyless ? ' No API key is needed.' : ` Create a key at <a href="${esc(e.signup_url || e.url)}" rel="nofollow noopener">${esc(host(e.signup_url || e.url))}</a>.`}</p>
-<pre><code>${esc(curl)}</code></pre>
+<pre tabindex="0"><code>${esc(curl)}</code></pre>
 <p>${e.ninerouterx_id
     ? `<a href="https://github.com/yanstd888/9routerx">9RouterX</a> has ${esc(e.name)} built in as <code>${esc(e.ninerouterx_id)}</code>: add your key under Providers and requests fall back to other free providers when this one hits its limit.`
     : `To combine it with other free APIs behind one endpoint, import it into <a href="https://github.com/yanstd888/9routerx">9RouterX</a> from the <a href="${REPO_URL}/tree/main/dist/9routerx">free provider packs</a>.`}</p>`;
@@ -355,7 +355,7 @@ ${catalogHtml({ path, categories, byCat, health, heading: `Browse ${total} free 
 <section class="section" aria-labelledby="nrx-title"><div class="wrap split">
 <div><h2 id="nrx-title">Use the free APIs through one endpoint</h2></div>
 <div><p>Free tiers run out. <a href="https://github.com/yanstd888/9routerx">9RouterX</a>, an open-source gateway built by the same team as this list, puts free LLM APIs behind one OpenAI-compatible endpoint and switches provider when one hits its limit. ${nrxCount} of the APIs here are built in; the rest import from a file.</p>
-<pre><code>npm install -g 9routerx &amp;&amp; 9routerx</code></pre>
+<pre tabindex="0"><code>npm install -g 9routerx &amp;&amp; 9routerx</code></pre>
 <p class="muted small">Other open-source gateways are listed under <a href="${rel(path, '/c/gateways/')}">gateways and routers</a>.</p></div>
 </div></section>
 ${graveTeaser.length ? `<section class="section" aria-labelledby="gone-title"><div class="wrap split">

@@ -2,15 +2,17 @@ id: hf-spaces
 name: Hugging Face Spaces
 category: hosting
 url: https://huggingface.co/spaces
-summary: Free hosting for Gradio and Streamlit AI demos on CPU.
+summary: Free hosting for static Spaces and up to 2 Gradio Spaces on ZeroGPU.
 free_type: permanent
 access:
 - web
+limits: Static Spaces free; free accounts up to 2 Gradio Spaces on ZeroGPU; CPU Basic 2 vCPU / 16 GB free
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://huggingface.co/spaces
-  note: Maintainer lead; read the provider's own page before setting status
+- url: https://huggingface.co/docs/hub/spaces-overview
+  quote: "Static Spaces are free for everyone. Gradio and Docker Spaces run on compute and require a paid plan to create: PRO for personal accounts, Team or Enterprise for organizations. Free personal accounts in good standing can still host up to 2 Gradio Spaces running on ZeroGPU."
+  checked: '2026-12-16'

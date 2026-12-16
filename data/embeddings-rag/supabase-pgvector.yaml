@@ -6,11 +6,16 @@ summary: Free Postgres project with the pgvector extension.
 free_type: permanent
 access:
 - api
+limits: Free plan 500 MB database, 2 active projects; paused after 1 week of inactivity
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://supabase.com
-  note: Maintainer lead; read the provider's own page before setting status
+- url: https://supabase.com/pricing
+  quote: "500 MB database size"
+  checked: '2026-12-16'
+- url: https://supabase.com/docs/guides/database/extensions/pgvector
+  quote: "pgvector is a Postgres extension for vector similarity search. It can also be used for storing embeddings."
+  checked: '2026-12-16'

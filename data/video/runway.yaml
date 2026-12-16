@@ -2,16 +2,24 @@ id: runway
 name: Runway
 category: video
 url: https://runwayml.com
-summary: One-time credit balance to test the workspace; not renewable.
+summary: One-time 125 free credits that do not expire; no credit card required.
 free_type: trial
 limits: 125 one-time credits
 access:
 - web
+requires:
+  account: true
+  credit_card: false
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://dreamina.capcut.com/ai-video/free-ai-video-generators-recurring-credits-vs-trials-2026
-  note: Dreamina comparison, checked 2026-08-27
+- url: https://runwayml.com/pricing
+  quote: Free plan includes a one-time deposit of 125 credits that doesn't expire.
+  checked: '2026-12-16'
+- url: https://runwayml.com/pricing
+  quote: No credit card required.
+  checked: '2026-12-16'

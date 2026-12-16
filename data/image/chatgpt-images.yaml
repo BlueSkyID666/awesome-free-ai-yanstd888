@@ -2,15 +2,21 @@ id: chatgpt-images
 name: ChatGPT images
 category: image
 url: https://chatgpt.com
-summary: Small daily image allowance on the free ChatGPT plan.
+summary: Free ChatGPT plan includes limited image creation.
 free_type: permanent
+limits: Limited image creation
 access:
 - web
+requires:
+  account: true
+  credit_card: null
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+status_since: '2026-12-16'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://www.masaischool.com/resources/tools/free-ai-image-generators
-  note: Masai free AI image generators, 2026-11-04
+- url: https://chatgpt.com/pricing/
+  quote: Limited image creation
+  checked: '2026-12-16'

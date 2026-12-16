@@ -2,25 +2,30 @@ id: pollinations-text
 name: Pollinations (text)
 category: llm-api
 url: https://pollinations.ai
-summary: Open-source generative API with free text generation.
+summary: OpenAI-compatible text API with zero-price models that still require a key and a positive balance.
 free_type: permanent
 access:
 - api
 requires:
-  account: false
+  account: true
   credit_card: null
   phone: null
 api:
   openai_compatible: true
-  base_url: null
-  keyless: true
+  base_url: https://gen.pollinations.ai/v1
+  keyless: false
 tos: caution
 ninerouterx_id: pollinations-direct
-notes: Official endpoint moved to gen.pollinations.ai per 9RouterX notes; confirm the OpenAI-compatible path.
+notes: No keyless free text tier found; docs say API calls use a key and free models need a positive Quest or paid balance.
 affiliation: none
 status: unverified
 last_verified: null
 added: '2026-12-16'
 evidence:
-- url: https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md
-  note: 9RouterX free-tier catalog, curated 2026-11-30
+- url: https://gen.pollinations.ai/docs
+  quote: 'client = OpenAI(base_url="https://gen.pollinations.ai/v1", api_key="YOUR_API_KEY")'
+  checked: '2026-12-16'
+- url: https://pollinations.ai/
+  quote: Complete Quests to add to your balance
+  note: Free credits come from Quests; no automatic free text tier (checked 2026-12-16)
+  checked: '2026-12-16'

@@ -2,26 +2,29 @@ id: axforge
 name: AxForge
 category: llm-api
 url: https://axforge.ai
-summary: Free monthly token allowance on open models hosted in the EU.
+summary: Free monthly token allowance on open chat models hosted in the EU.
 free_type: permanent
 signup_url: https://console.axforge.ai/
-limits: 3M tokens every 30 days, shared across models
+limits: 3M free tokens every 30 days, shared across 10 models
 access:
 - api
 requires:
   account: true
   credit_card: true
   phone: null
-  other: Card check, nothing charged
+  other: Card added to unlock free tokens; nothing is charged
 api:
   openai_compatible: true
   base_url: https://api.axforge.ai/v1
   keyless: false
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
+- url: https://axforge.ai/free-llm-api/
+  quote: 3M free tokens every 30 days on 10 open chat models
+  checked: '2026-12-16'
 - url: https://github.com/mnfst/awesome-free-llm-apis
   note: awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15

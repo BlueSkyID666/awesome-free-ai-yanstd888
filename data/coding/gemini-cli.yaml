@@ -2,18 +2,22 @@ id: gemini-cli
 name: Gemini CLI
 category: coding
 url: https://github.com/google-gemini/gemini-cli
-summary: Open-source terminal agent with a free Gemini quota for personal Google accounts.
+summary: Open-source terminal agent for Gemini; free individual access moved to Antigravity CLI.
 free_type: permanent
+limits: null
 access:
 - cli
 open_source:
   license: Apache-2.0
   repo: https://github.com/google-gemini/gemini-cli
+notes: Free individual access moved to Antigravity CLI on 2026-06-18; repository remains open source.
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: dead
+status_since: '2026-06-18'
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://github.com/12britz/awesome-free-models
-  note: awesome-free-models (CC0), last checked 2026-12-02
+- url: https://github.com/google-gemini/gemini-cli
+  quote: 'No free tier or Google AI plans: Free individual access and Google AI Pro / Ultra (Google One) moved to Antigravity CLI on June 18, 2026 (transition post).'
+  checked: '2026-12-16'

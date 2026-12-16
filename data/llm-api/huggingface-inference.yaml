@@ -2,9 +2,9 @@ id: huggingface-inference
 name: Hugging Face Inference Providers
 category: llm-api
 url: https://huggingface.co/docs/inference-providers
-summary: Small monthly inference credit for free accounts, routed to partner providers.
+summary: Inference Providers no longer include monthly credits for free accounts; credits must be purchased.
 free_type: credits
-limits: About $0.10 credit/month on free accounts
+limits: null
 access:
 - api
 requires:
@@ -18,9 +18,13 @@ api:
 tos: caution
 ninerouterx_id: huggingface
 affiliation: none
-status: unverified
+status: dead
+status_since: '2026-12-16'
 last_verified: null
 added: '2026-12-16'
 evidence:
+- url: https://huggingface.co/docs/inference-providers/pricing
+  quote: "Free users can use Inference Providers by purchasing credits, or by upgrading to PRO"
+  checked: '2026-12-16'
 - url: https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md
   note: 9RouterX free-tier catalog, curated 2026-11-30

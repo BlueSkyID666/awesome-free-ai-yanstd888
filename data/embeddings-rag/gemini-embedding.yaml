@@ -7,11 +7,17 @@ free_type: permanent
 access:
 - api
 ninerouterx_id: gemini
-tos: ok
+limits: Free tier input free of charge; paid $0.15 per 1M tokens (Gemini Embedding)
+data_use: Free-tier inputs may be used to improve Google products.
+tos: caution
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://ai.google.dev/gemini-api/docs/embeddings
-  note: Maintainer lead; read the provider's own page before setting status
+- url: https://ai.google.dev/gemini-api/docs/pricing
+  quote: "Input price\tFree of charge\t$0.15"
+  checked: '2026-12-16'
+- url: https://ai.google.dev/gemini-api/docs/pricing
+  quote: "Used to improve our products\tYes\tNo"
+  checked: '2026-12-16'
