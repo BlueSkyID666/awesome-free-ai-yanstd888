@@ -1,0 +1,16 @@
+id: google-flow
+name: Google Flow
+category: video
+url: https://labs.google/flow
+summary: Google's AI filmmaking tool; check the current free allowance.
+free_type: permanent
+access:
+- web
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://dreamina.capcut.com/ai-video/free-ai-video-generators-recurring-credits-vs-trials-2026
+  note: Dreamina comparison, checked 2026-08-27

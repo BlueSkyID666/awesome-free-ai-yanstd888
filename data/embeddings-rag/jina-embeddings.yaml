@@ -1,0 +1,16 @@
+id: jina-embeddings
+name: Jina AI Embeddings and Reranker
+category: embeddings-rag
+url: https://jina.ai
+summary: Free token grant for new API keys across embeddings, reranker and reader.
+free_type: trial
+access:
+- api
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://jina.ai
+  note: Maintainer lead; read the provider's own page before setting status

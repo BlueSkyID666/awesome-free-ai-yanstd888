@@ -1,0 +1,22 @@
+id: scaleway-generative-apis
+name: Scaleway Generative APIs
+category: llm-api
+url: https://www.scaleway.com/en/generative-apis/
+summary: Free token allowance on hosted open models in Europe.
+free_type: trial
+limits: 1M tokens
+access:
+- api
+api:
+  openai_compatible: true
+  base_url: https://api.scaleway.ai/v1
+  keyless: false
+ninerouterx_id: scaleway
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/ShaikhWarsi/free-ai-tools
+  note: free-ai-tools (MIT), 2026 edition

@@ -1,0 +1,22 @@
+# Services that were free and no longer are. Shown in "No longer free" on the site
+# (good for searches like "is X still free"). Keep the date and the source.
+- name: Sora (OpenAI)
+  ended: "2026-04-26"
+  what: Web and app shut down; API shut down on 2026-09-24.
+  source: https://scrimba.com/articles/free-ai-video-generators-2026/
+- name: Luma Dream Machine free plan
+  ended: null
+  what: Pricing page lists no free plan, paid plans only.
+  source: https://scrimba.com/articles/free-ai-video-generators-2026/
+- name: Amazon SageMaker Studio Lab
+  ended: "2026-07-30"
+  what: Closed to new sign-ups; existing users keep access.
+  source: https://www.thundercompute.com/blog/google-colab-alternatives
+- name: Sourcegraph Cody Free
+  ended: "2025-07"
+  what: Standalone free tier for individuals discontinued.
+  source: https://github.com/12britz/awesome-free-models
+- name: Continue (hosted product)
+  ended: "2026-07-15"
+  what: Hosted product shut down after acquisition; the open-source repo continues under the community.
+  source: https://github.com/12britz/awesome-free-models

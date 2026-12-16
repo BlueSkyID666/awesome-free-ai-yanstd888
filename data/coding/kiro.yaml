@@ -1,0 +1,18 @@
+id: kiro
+name: Kiro
+category: coding
+url: https://kiro.dev
+summary: Spec-driven AI IDE with a free tier of monthly credits.
+free_type: permanent
+access:
+- ide
+- cli
+ninerouterx_id: kiro
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://kiro.dev
+  note: Maintainer lead; read the provider's own page before setting status

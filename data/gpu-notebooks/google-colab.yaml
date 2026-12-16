@@ -1,0 +1,17 @@
+id: google-colab
+name: Google Colab
+category: gpu-notebooks
+url: https://colab.research.google.com
+summary: Free notebooks with a T4-class GPU when available; quota is dynamic.
+free_type: permanent
+limits: Dynamic, roughly 10-15 GPU hours/week, not guaranteed
+access:
+- web
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://amitpandeytiktok.github.io/awesome-free-compute-2026/compute.html
+  note: Awesome Free Compute 2026

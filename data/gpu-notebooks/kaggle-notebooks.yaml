@@ -1,0 +1,21 @@
+id: kaggle-notebooks
+name: Kaggle Notebooks
+category: gpu-notebooks
+url: https://www.kaggle.com/code
+summary: Predictable weekly free GPU quota, no credit card.
+free_type: permanent
+limits: About 30 GPU hours/week, 12 hours per session
+access:
+- web
+requires:
+  account: true
+  credit_card: false
+  phone: true
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://www.spheron.network/blog/google-colab-alternatives-8-gpu-clouds-compared-2026/
+  note: Spheron Colab alternatives 2026

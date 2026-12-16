@@ -1,0 +1,16 @@
+id: streamlit-cloud
+name: Streamlit Community Cloud
+category: hosting
+url: https://streamlit.io/cloud
+summary: Free hosting for public Streamlit apps.
+free_type: permanent
+access:
+- web
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://streamlit.io/cloud
+  note: Maintainer lead; read the provider's own page before setting status

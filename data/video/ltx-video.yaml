@@ -1,0 +1,19 @@
+id: ltx-video
+name: LTX-Video
+category: video
+url: https://github.com/Lightricks/LTX-Video
+summary: Open-weight real-time video generation model.
+free_type: open-source
+access:
+- self-host
+open_source:
+  license: check repository
+  repo: https://github.com/Lightricks/LTX-Video
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/Lightricks/LTX-Video
+  note: Maintainer lead; read the provider's own page before setting status

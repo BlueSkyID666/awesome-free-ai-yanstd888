@@ -1,0 +1,19 @@
+id: flux-open
+name: FLUX open models
+category: image
+url: https://github.com/black-forest-labs/flux2
+summary: Open-weight image models to run locally; check each model's license.
+free_type: open-source
+access:
+- web
+open_source:
+  license: FLUX Non-Commercial / Apache-2.0 (varies by model)
+  repo: https://github.com/black-forest-labs/flux2
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/12britz/awesome-free-models
+  note: awesome-free-models (CC0), last checked 2026-12-02

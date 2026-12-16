@@ -1,0 +1,17 @@
+id: fish-audio
+name: Fish Audio
+category: audio
+url: https://fish.audio
+summary: TTS and voice cloning with a free tier.
+free_type: permanent
+access:
+- web
+ninerouterx_id: fish-audio
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md
+  note: 9RouterX free-tier catalog, curated 2026-11-30

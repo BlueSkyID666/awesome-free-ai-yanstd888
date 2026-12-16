@@ -1,0 +1,145 @@
+# Order here = order in the README, the site and the JSON API.
+# title: short label (tabs, README). h1: page heading and SEO title on the site. noun: used in sentences ("We track 12 free AI video generators").
+- id: llm-api
+  title:
+    en: LLM APIs
+    id: API LLM
+    zh-CN: 大模型 API
+  h1: Free LLM APIs
+  noun: free LLM APIs
+  blurb:
+    en: API keys with a free tier, free models or signup credit. Most are OpenAI-compatible.
+    id: API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar kompatibel OpenAI.
+    zh-CN: 提供免费额度、免费模型或注册赠金的 API。大多兼容 OpenAI。
+- id: chat
+  title:
+    en: Chat apps
+    id: Aplikasi chat
+    zh-CN: 聊天应用
+  h1: Free AI chat apps
+  noun: free AI chat apps
+  blurb:
+    en: Free AI assistants you use in the browser or on your phone.
+    id: Asisten AI gratis di browser atau ponsel.
+    zh-CN: 可在浏览器或手机上免费使用的 AI 助手。
+- id: coding
+  title:
+    en: Coding agents and IDEs
+    id: Agent coding dan IDE
+    zh-CN: 编程智能体与 IDE
+  h1: Free AI coding agents and IDEs
+  noun: free AI coding tools
+  blurb:
+    en: Editors, terminal agents and app builders with a free plan or bring-your-own-key.
+    id: Editor, agent terminal, dan app builder dengan paket gratis atau pakai key sendiri.
+    zh-CN: 提供免费套餐或可自带密钥的编辑器、终端智能体和应用生成器。
+- id: image
+  title:
+    en: Image generation
+    id: Pembuatan gambar
+    zh-CN: 图像生成
+  h1: Free AI image generators
+  noun: free AI image generators
+  blurb:
+    en: Make and edit images for free, in the browser, through an API or on your own GPU.
+    id: Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri.
+    zh-CN: 通过浏览器、API 或本地 GPU 免费生成和编辑图像。
+- id: video
+  title:
+    en: Video generation
+    id: Pembuatan video
+    zh-CN: 视频生成
+  h1: Free AI video generators
+  noun: free AI video generators
+  blurb:
+    en: Daily or monthly free video credits, one-time trials, and open models.
+    id: Kredit video gratis harian atau bulanan, trial sekali pakai, dan model terbuka.
+    zh-CN: 每日或每月免费视频额度、一次性试用和开源模型。
+- id: audio
+  title:
+    en: Audio
+    id: Audio
+    zh-CN: 音频
+  h1: Free AI voice, speech and music tools
+  noun: free AI audio tools
+  blurb:
+    en: Text-to-speech, speech-to-text, voice and music.
+    id: Text-to-speech, speech-to-text, suara, dan musik.
+    zh-CN: 文本转语音、语音转文本、声音与音乐。
+- id: embeddings-rag
+  title:
+    en: Embeddings and RAG
+    id: Embeddings dan RAG
+    zh-CN: 向量与 RAG
+  h1: Free embedding APIs and vector databases
+  noun: free embedding and RAG services
+  blurb:
+    en: Embedding and rerank APIs and free vector databases.
+    id: API embedding dan rerank serta vector database gratis.
+    zh-CN: 向量嵌入、重排 API 与免费向量数据库。
+- id: gpu-notebooks
+  title:
+    en: GPUs and notebooks
+    id: GPU dan notebook
+    zh-CN: GPU 与笔记本
+  h1: Free GPUs and notebooks for AI
+  noun: free GPU options
+  blurb:
+    en: Free GPU time to run your own code.
+    id: Waktu GPU gratis untuk menjalankan kode sendiri.
+    zh-CN: 运行自己代码的免费 GPU 时长。
+- id: credits
+  title:
+    en: Credit programs
+    id: Program kredit
+    zh-CN: 赠金计划
+  h1: Free AI credits for students and startups
+  noun: credit programs
+  blurb:
+    en: Credits for students and startups. Eligibility rules apply.
+    id: Kredit untuk pelajar dan startup. Ada syarat kelayakan.
+    zh-CN: 面向学生和初创公司的赠金，需满足资格。
+- id: local
+  title:
+    en: Run models locally
+    id: Jalankan model lokal
+    zh-CN: 本地运行模型
+  h1: Free tools to run AI models locally
+  noun: local AI tools
+  blurb:
+    en: Free tools to run open models on your own machine.
+    id: Tool gratis untuk menjalankan model terbuka di mesin sendiri.
+    zh-CN: 在本机运行开源模型的免费工具。
+- id: agents
+  title:
+    en: Agents and automation
+    id: Agent dan otomasi
+    zh-CN: 智能体与自动化
+  h1: Free AI agent and automation builders
+  noun: agent and automation builders
+  blurb:
+    en: Open-source builders for agents and AI workflows.
+    id: Builder open-source untuk agent dan alur kerja AI.
+    zh-CN: 用于构建智能体和 AI 工作流的开源工具。
+- id: hosting
+  title:
+    en: Host AI apps
+    id: Hosting aplikasi AI
+    zh-CN: 托管 AI 应用
+  h1: Free hosting for AI apps
+  noun: free hosting options
+  blurb:
+    en: Free places to deploy AI demos and small apps.
+    id: Tempat gratis untuk deploy demo AI dan aplikasi kecil.
+    zh-CN: 免费部署 AI 演示和小型应用的平台。
+- id: gateways
+  title:
+    en: Gateways and routers
+    id: Gateway dan router
+    zh-CN: 网关与路由
+  h1: Open-source LLM gateways and routers
+  noun: open-source gateways
+  blurb:
+    en: Open-source tools that combine free tiers behind one endpoint. Listed alphabetically.
+    id: Tool open-source yang menggabungkan free tier di balik satu endpoint. Urut abjad.
+    zh-CN: 将多个免费额度合并到一个端点的开源工具，按字母排序。

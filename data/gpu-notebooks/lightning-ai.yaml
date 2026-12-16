@@ -1,0 +1,21 @@
+id: lightning-ai
+name: Lightning AI Studio
+category: gpu-notebooks
+url: https://lightning.ai
+summary: Persistent cloud IDE with monthly free credits.
+free_type: credits
+limits: 15 credits/month (about 22 T4 hours)
+access:
+- web
+requires:
+  account: true
+  credit_card: false
+  phone: true
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://www.spheron.network/blog/google-colab-alternatives-8-gpu-clouds-compared-2026/
+  note: Spheron Colab alternatives 2026

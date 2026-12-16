@@ -1,0 +1,26 @@
+id: github-models
+name: GitHub Models
+category: llm-api
+url: https://github.com/marketplace/models
+summary: Free, rate-limited prototyping access to hosted models with a GitHub account.
+free_type: permanent
+limits: 15 RPM / 150 requests/day on the low tier
+access:
+- api
+- web
+requires:
+  account: true
+  credit_card: false
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://models.github.ai/inference
+  keyless: false
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://amitpandeytiktok.github.io/awesome-free-compute-2026/compute.html
+  note: Awesome Free Compute 2026

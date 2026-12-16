@@ -1,0 +1,18 @@
+id: elevenlabs
+name: ElevenLabs
+category: audio
+url: https://elevenlabs.io
+summary: Monthly free credits for TTS, STT, sound effects, voice design and music; personal use only.
+free_type: credits
+limits: 10,000 credits/month (about 10 minutes of speech)
+access:
+- web
+commercial_use: false
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://www.datacamp.com/blog/best-free-ai-voice-generator
+  note: DataCamp free AI voice generators, 2026-09-25

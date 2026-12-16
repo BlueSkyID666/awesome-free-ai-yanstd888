@@ -1,0 +1,23 @@
+# Shown in the "Quick picks" table at the top of the README.
+# Maintainers choose these by hand. A pick must be status: active to be shown.
+- need: { en: Coding in the terminal, id: Coding di terminal, zh-CN: 终端编程 }
+  id: gemini-cli
+  why: { en: Open source with a free Gemini quota, id: Open-source dengan kuota Gemini gratis, zh-CN: 开源并带免费 Gemini 额度 }
+- need: { en: Free LLM API, id: API LLM gratis, zh-CN: 免费大模型 API }
+  id: google-ai-studio
+  why: { en: Daily free requests on Gemini Flash models, id: Request gratis harian untuk model Gemini Flash, zh-CN: Gemini Flash 每日免费请求 }
+- need: { en: Fastest free API, id: API gratis tercepat, zh-CN: 最快的免费 API }
+  id: groq
+  why: { en: LPU inference with a daily free allowance, id: Inferensi LPU dengan jatah gratis harian, zh-CN: LPU 推理与每日免费额度 }
+- need: { en: Image generation, id: Pembuatan gambar, zh-CN: 图像生成 }
+  id: gemini-image
+  why: { en: Generate and edit images in the free Gemini app, id: Buat dan edit gambar di aplikasi Gemini gratis, zh-CN: 在免费 Gemini 应用中生成和编辑图像 }
+- need: { en: Video generation, id: Pembuatan video, zh-CN: 视频生成 }
+  id: kling
+  why: { en: Daily free credits for short clips, id: Kredit gratis harian untuk klip pendek, zh-CN: 每日免费额度生成短片 }
+- need: { en: Text-to-speech, id: Text-to-speech, zh-CN: 文本转语音 }
+  id: elevenlabs
+  why: { en: Monthly free credits for personal projects, id: Kredit gratis bulanan untuk proyek pribadi, zh-CN: 个人项目每月免费额度 }
+- need: { en: Free GPU, id: GPU gratis, zh-CN: 免费 GPU }
+  id: kaggle-notebooks
+  why: { en: Predictable weekly GPU quota, id: Kuota GPU mingguan yang jelas, zh-CN: 稳定的每周 GPU 配额 }

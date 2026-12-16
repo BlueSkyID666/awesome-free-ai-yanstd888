@@ -1,0 +1,17 @@
+id: krea-image
+name: Krea
+category: image
+url: https://www.krea.ai
+summary: Free plan with daily compute units for image work.
+free_type: permanent
+limits: 100 compute units/day (image only)
+access:
+- web
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://www.krea.ai/blog/best-free-ai-video-generators-in-2026
+  note: Krea blog, free AI video generators 2026

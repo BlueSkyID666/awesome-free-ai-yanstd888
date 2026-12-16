@@ -1,0 +1,26 @@
+id: llm7
+name: LLM7.io
+category: llm-api
+url: https://llm7.io
+summary: Gateway whose turbo models answer without a key; free access is undocumented and may end.
+free_type: permanent
+signup_url: https://token.llm7.io
+access:
+- api
+requires:
+  account: false
+  credit_card: null
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://api.llm7.io/v1
+  keyless: true
+tos: caution
+ninerouterx_id: llm7
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/mnfst/awesome-free-llm-apis
+  note: awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15

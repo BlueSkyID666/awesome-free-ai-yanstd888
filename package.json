@@ -1,0 +1,43 @@
+{
+  "name": "awesome-free-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Every free AI in one place: free LLM APIs, models, chat apps, coding agents, image, video and audio tools, GPUs and credits. Auto-checked daily.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "validate:strict": "node scripts/validate.mjs --strict",
+    "build": "node scripts/build.mjs",
+    "health": "node scripts/check-health.mjs",
+    "digest": "node scripts/digest.mjs",
+    "new": "node scripts/new-entry.mjs",
+    "test": "node scripts/validate.mjs && node scripts/build.mjs --check",
+    "assets": "node scripts/assets.mjs",
+    "qa": "node scripts/qa.mjs",
+    "qa:fast": "node scripts/qa.mjs --fast",
+    "demo": "node scripts/demo-gif.mjs",
+    "set-owner": "node scripts/set-owner.mjs",
+    "indexnow": "node scripts/indexnow.mjs",
+    "gate": "node scripts/gate.mjs",
+    "links": "node scripts/check-links.mjs",
+    "page": "node scripts/page-text.mjs"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "opentype.js": "^2.0.2",
+    "yaml": "^2.6.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "chrome-launcher": "^1.2.3",
+    "lighthouse": "^13.8.0",
+    "playwright": "^1.66.0",
+    "subset-font": "^2.10.0"
+  }
+}

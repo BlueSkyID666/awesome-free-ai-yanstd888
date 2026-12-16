@@ -1,0 +1,27 @@
+id: nvidia-nim
+name: NVIDIA NIM
+category: llm-api
+url: https://build.nvidia.com
+summary: Free API credits for 100+ hosted models with the NVIDIA Developer Program.
+free_type: trial
+signup_url: https://build.nvidia.com/explore/discover
+limits: 1,000 API credits per account, valid 18 months
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://integrate.api.nvidia.com/v1
+  keyless: false
+ninerouterx_id: nvidia
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md
+  note: 9RouterX free-tier catalog, curated 2026-11-30

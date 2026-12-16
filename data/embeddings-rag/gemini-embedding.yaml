@@ -1,0 +1,17 @@
+id: gemini-embedding
+name: Gemini embeddings
+category: embeddings-rag
+url: https://ai.google.dev/gemini-api/docs/embeddings
+summary: Embedding models included in the Gemini API free tier.
+free_type: permanent
+access:
+- api
+ninerouterx_id: gemini
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://ai.google.dev/gemini-api/docs/embeddings
+  note: Maintainer lead; read the provider's own page before setting status

@@ -1,0 +1,16 @@
+id: bolt-new
+name: Bolt.new
+category: coding
+url: https://bolt.new
+summary: Browser-based full-stack app builder with a free token allowance.
+free_type: permanent
+access:
+- web
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/12britz/awesome-free-models
+  note: awesome-free-models (CC0), last checked 2026-12-02

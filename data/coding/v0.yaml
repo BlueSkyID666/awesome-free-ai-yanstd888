@@ -1,0 +1,16 @@
+id: v0
+name: v0 by Vercel
+category: coding
+url: https://v0.dev
+summary: AI UI and app generator with monthly free credits.
+free_type: credits
+access:
+- web
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/ShaikhWarsi/free-ai-tools
+  note: free-ai-tools (MIT), 2026 edition

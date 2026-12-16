@@ -1,0 +1,16 @@
+id: canva-video
+name: Canva AI video
+category: video
+url: https://www.canva.com
+summary: Small free AI video allowance; free output allows commercial use.
+free_type: permanent
+access:
+- web
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://scrimba.com/articles/free-ai-video-generators-2026/
+  note: Scrimba free AI video generators 2026

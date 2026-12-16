@@ -1,0 +1,17 @@
+id: xiaomi-mimo
+name: Xiaomi MiMo Platform
+category: llm-api
+url: https://platform.xiaomimimo.com
+summary: Free API credits for Xiaomi MiMo models.
+free_type: trial
+access:
+- api
+ninerouterx_id: xiaomi-mimo-token-plan
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/ShaikhWarsi/free-ai-tools
+  note: free-ai-tools (MIT), 2026 edition

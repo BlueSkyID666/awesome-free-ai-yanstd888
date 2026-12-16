@@ -1,0 +1,27 @@
+id: modelscope
+name: ModelScope API-Inference
+category: llm-api
+url: https://modelscope.cn
+summary: Free API inference for registered users on selected open models.
+free_type: permanent
+signup_url: https://modelscope.cn/my/myaccesstoken
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+  other: Alibaba Cloud binding and real-name verification
+api:
+  openai_compatible: true
+  base_url: https://api-inference.modelscope.cn/v1
+  keyless: false
+ninerouterx_id: modelscope
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/mnfst/awesome-free-llm-apis
+  note: awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15

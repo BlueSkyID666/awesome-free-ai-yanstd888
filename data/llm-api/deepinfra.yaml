@@ -1,0 +1,21 @@
+id: deepinfra
+name: DeepInfra
+category: llm-api
+url: https://deepinfra.com
+summary: Pay-as-you-go open-model hosting; check whether free access is currently offered.
+free_type: trial
+access:
+- api
+api:
+  openai_compatible: true
+  base_url: https://api.deepinfra.com/v1/openai
+  keyless: false
+tos: caution
+ninerouterx_id: deepinfra
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/ShaikhWarsi/free-ai-tools
+  note: free-ai-tools (MIT), 2026 edition

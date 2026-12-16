@@ -1,0 +1,16 @@
+id: microsoft-designer
+name: Microsoft Designer / Bing Image Creator
+category: image
+url: https://designer.microsoft.com
+summary: Free image generation with a Microsoft account.
+free_type: permanent
+access:
+- web
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://axeetech.com/15-best-free-ai-bot-image-generators/
+  note: AxeeTech free AI image generators 2026

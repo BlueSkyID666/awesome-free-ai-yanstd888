@@ -1,0 +1,16 @@
+id: intel-tiber
+name: Intel Tiber AI Cloud
+category: gpu-notebooks
+url: https://ai.cloud.intel.com
+summary: Free access to Intel Gaudi and Max hardware; CUDA-only code needs porting.
+free_type: permanent
+access:
+- web
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://gpuperhour.com/blog/free-cloud-gpus-and-credits
+  note: gpuperhour free cloud GPUs, 2026-09-21

@@ -1,0 +1,16 @@
+id: adobe-firefly
+name: Adobe Firefly
+category: image
+url: https://firefly.adobe.com
+summary: Monthly free generative credits; designed for commercially safe output.
+free_type: credits
+access:
+- web
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://www.masaischool.com/resources/tools/free-ai-image-generators
+  note: Masai free AI image generators, 2026-11-04

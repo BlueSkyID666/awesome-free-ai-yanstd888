@@ -1,0 +1,24 @@
+id: open-webui
+name: Open WebUI
+category: local
+url: https://openwebui.com
+summary: Self-hosted chat UI for Ollama and OpenAI-compatible backends.
+free_type: open-source
+access:
+- self-host
+- app
+requires:
+  account: false
+  credit_card: null
+  phone: null
+open_source:
+  license: check repository
+  repo: https://github.com/open-webui/open-webui
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/12britz/awesome-free-models
+  note: awesome-free-models (CC0), last checked 2026-12-02

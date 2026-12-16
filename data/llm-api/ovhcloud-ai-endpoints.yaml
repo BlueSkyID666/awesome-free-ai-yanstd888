@@ -1,0 +1,26 @@
+id: ovhcloud-ai-endpoints
+name: OVHcloud AI Endpoints
+category: llm-api
+url: https://endpoints.ai.cloud.ovh.net
+summary: Anonymous free tier on 20+ open-weight models hosted in the EU.
+free_type: permanent
+limits: 2 requests/minute per IP per model without a key
+access:
+- api
+requires:
+  account: false
+  credit_card: null
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://oai.endpoints.kepler.ai.cloud.ovh.net/v1
+  keyless: true
+ninerouterx_id: ovh
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/mnfst/awesome-free-llm-apis
+  note: awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15

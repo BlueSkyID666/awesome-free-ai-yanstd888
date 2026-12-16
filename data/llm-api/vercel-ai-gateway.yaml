@@ -1,0 +1,22 @@
+id: vercel-ai-gateway
+name: Vercel AI Gateway
+category: llm-api
+url: https://vercel.com/docs/ai-gateway
+summary: Monthly credit for Vercel accounts, usable across many model providers.
+free_type: credits
+limits: $5 credit/month
+access:
+- api
+api:
+  openai_compatible: true
+  base_url: https://ai-gateway.vercel.sh/v1
+  keyless: false
+ninerouterx_id: vercel-ai-gateway
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/ShaikhWarsi/free-ai-tools
+  note: free-ai-tools (MIT), 2026 edition

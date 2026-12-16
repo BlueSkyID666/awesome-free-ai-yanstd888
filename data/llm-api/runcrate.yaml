@@ -1,0 +1,27 @@
+id: runcrate
+name: Runcrate
+category: llm-api
+url: https://www.runcrate.ai
+summary: Free usage on five open models with a GitHub sign-in.
+free_type: permanent
+signup_url: https://www.runcrate.ai/dashboard/api-keys
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+  other: GitHub sign-in for the no-card free usage
+api:
+  openai_compatible: true
+  base_url: https://api.runcrate.ai/v1
+  keyless: false
+ninerouterx_id: runcrate
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/mnfst/awesome-free-llm-apis
+  note: awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15

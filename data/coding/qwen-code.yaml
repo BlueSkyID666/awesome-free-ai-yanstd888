@@ -1,0 +1,19 @@
+id: qwen-code
+name: Qwen Code
+category: coding
+url: https://github.com/QwenLM/qwen-code
+summary: Open-source terminal coding agent with free Qwen access via Qwen OAuth.
+free_type: permanent
+access:
+- cli
+open_source:
+  license: Apache-2.0
+  repo: https://github.com/QwenLM/qwen-code
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/12britz/awesome-free-models
+  note: awesome-free-models (CC0), last checked 2026-12-02

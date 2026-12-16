@@ -1,0 +1,16 @@
+id: pinecone
+name: Pinecone Starter
+category: embeddings-rag
+url: https://www.pinecone.io
+summary: Free Starter plan for a serverless vector index.
+free_type: permanent
+access:
+- api
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://www.pinecone.io
+  note: Maintainer lead; read the provider's own page before setting status

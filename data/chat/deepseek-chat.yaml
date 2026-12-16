@@ -1,0 +1,21 @@
+id: deepseek-chat
+name: DeepSeek Chat
+category: chat
+url: https://chat.deepseek.com
+summary: Free chat with DeepSeek's latest models, including reasoning mode.
+free_type: permanent
+access:
+- web
+- app
+requires:
+  account: true
+  credit_card: null
+  phone: null
+tos: caution
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://chat.deepseek.com
+  note: Maintainer lead; read the provider's own page before setting status

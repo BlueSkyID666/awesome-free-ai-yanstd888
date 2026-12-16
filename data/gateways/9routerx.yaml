@@ -1,0 +1,20 @@
+id: 9routerx
+name: 9RouterX
+category: gateways
+url: https://github.com/yanstd888/9routerx
+summary: Single Go binary AI gateway with 3-tier failover and a built-in free model catalog.
+free_type: open-source
+access:
+- self-host
+open_source:
+  license: check repository
+  repo: https://github.com/yanstd888/9routerx
+affiliation: maintainer
+notes: Maintained by the same team as this list.
+tos: ok
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/12britz/awesome-free-models
+  note: awesome-free-models (CC0), last checked 2026-12-02

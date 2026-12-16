@@ -1,0 +1,19 @@
+id: bifrost
+name: Bifrost
+category: gateways
+url: https://github.com/maximhq/bifrost
+summary: High-performance open-source LLM gateway.
+free_type: open-source
+access:
+- self-host
+open_source:
+  license: Apache-2.0
+  repo: https://github.com/maximhq/bifrost
+affiliation: none
+tos: ok
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/12britz/awesome-free-models
+  note: awesome-free-models (CC0), last checked 2026-12-02

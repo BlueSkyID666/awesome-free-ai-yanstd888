@@ -1,0 +1,21 @@
+id: lmarena
+name: LMArena
+category: chat
+url: https://lmarena.ai
+summary: Free side-by-side chat with many frontier and open models.
+free_type: permanent
+access:
+- web
+- app
+requires:
+  account: true
+  credit_card: null
+  phone: null
+tos: caution
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://lmarena.ai
+  note: Maintainer lead; read the provider's own page before setting status

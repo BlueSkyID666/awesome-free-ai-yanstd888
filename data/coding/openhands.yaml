@@ -1,0 +1,20 @@
+id: openhands
+name: OpenHands
+category: coding
+url: https://www.openhands.dev
+summary: Open-source autonomous software engineering agent; self-hostable.
+free_type: open-source
+access:
+- web
+- cli
+open_source:
+  license: MIT
+  repo: https://github.com/OpenHands/OpenHands
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/12britz/awesome-free-models
+  note: awesome-free-models (CC0), last checked 2026-12-02

@@ -1,0 +1,17 @@
+id: pika
+name: Pika
+category: video
+url: https://pika.art
+summary: Free plan details conflict between sources; verify before listing.
+free_type: permanent
+access:
+- web
+tos: ok
+notes: Krea reports 80 monthly credits at 480p; Scrimba reports 0 credits on the free plan.
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://scrimba.com/articles/free-ai-video-generators-2026/
+  note: Scrimba free AI video generators 2026

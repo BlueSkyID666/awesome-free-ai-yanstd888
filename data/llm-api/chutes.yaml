@@ -1,0 +1,21 @@
+id: chutes
+name: Chutes AI
+category: llm-api
+url: https://chutes.ai
+summary: Community GPU-powered inference with free access on some models.
+free_type: permanent
+access:
+- api
+api:
+  openai_compatible: true
+  base_url: https://llm.chutes.ai/v1
+  keyless: false
+tos: caution
+ninerouterx_id: chutes
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/ShaikhWarsi/free-ai-tools
+  note: free-ai-tools (MIT), 2026 edition

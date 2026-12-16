@@ -1,0 +1,21 @@
+id: google-for-startups-cloud
+name: Google for Startups Cloud Program
+category: credits
+url: https://cloud.google.com/startup
+summary: Cloud and AI credits for eligible startups.
+free_type: credits
+access:
+- web
+requires:
+  account: true
+  credit_card: null
+  phone: null
+  other: Eligibility review
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://cloud.google.com/startup
+  note: Maintainer lead; read the provider's own page before setting status

@@ -1,0 +1,19 @@
+id: freellmapi
+name: FreeLLMAPI
+category: gateways
+url: https://github.com/tashfeenahmed/freellmapi
+summary: Proxy that stacks free LLM tiers behind one OpenAI-compatible endpoint.
+free_type: open-source
+access:
+- self-host
+open_source:
+  license: MIT
+  repo: https://github.com/tashfeenahmed/freellmapi
+affiliation: none
+tos: ok
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/12britz/awesome-free-models
+  note: awesome-free-models (CC0), last checked 2026-12-02

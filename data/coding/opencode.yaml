@@ -1,0 +1,20 @@
+id: opencode
+name: OpenCode
+category: coding
+url: https://opencode.ai
+summary: Open-source terminal coding agent; free models via OpenCode Zen or bring your own key.
+free_type: open-source
+access:
+- cli
+ninerouterx_id: opencode
+open_source:
+  license: MIT
+  repo: https://github.com/sst/opencode
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/ShaikhWarsi/free-ai-tools
+  note: free-ai-tools (MIT), 2026 edition

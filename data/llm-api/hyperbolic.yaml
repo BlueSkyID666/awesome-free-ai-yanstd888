@@ -1,0 +1,22 @@
+id: hyperbolic
+name: Hyperbolic
+category: llm-api
+url: https://app.hyperbolic.ai
+summary: Small signup credit for open models.
+free_type: trial
+limits: $1 credit
+access:
+- api
+api:
+  openai_compatible: true
+  base_url: https://api.hyperbolic.xyz/v1
+  keyless: false
+ninerouterx_id: hyperbolic
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/ShaikhWarsi/free-ai-tools
+  note: free-ai-tools (MIT), 2026 edition

@@ -1,0 +1,24 @@
+id: koboldcpp
+name: KoboldCpp
+category: local
+url: https://github.com/LostRuins/koboldcpp
+summary: Single-file local runner for GGUF models with a writing UI.
+free_type: open-source
+access:
+- self-host
+- app
+requires:
+  account: false
+  credit_card: null
+  phone: null
+open_source:
+  license: AGPL-3.0
+  repo: https://github.com/LostRuins/koboldcpp
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/12britz/awesome-free-models
+  note: awesome-free-models (CC0), last checked 2026-12-02

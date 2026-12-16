@@ -1,0 +1,16 @@
+id: cursor-hobby
+name: Cursor Hobby
+category: coding
+url: https://cursor.com/pricing
+summary: Free Hobby plan of the Cursor AI editor with limited agent requests.
+free_type: permanent
+access:
+- ide
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/ShaikhWarsi/free-ai-tools
+  note: free-ai-tools (MIT), 2026 edition

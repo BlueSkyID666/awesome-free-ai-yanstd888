@@ -1,0 +1,19 @@
+id: nomic-embed
+name: Nomic Embed
+category: embeddings-rag
+url: https://huggingface.co/nomic-ai
+summary: Open-weight embedding models to run locally.
+free_type: open-source
+access:
+- self-host
+open_source:
+  license: Apache-2.0
+  repo: https://huggingface.co/nomic-ai
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://huggingface.co/nomic-ai
+  note: Maintainer lead; read the provider's own page before setting status

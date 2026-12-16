@@ -1,0 +1,20 @@
+id: crewai
+name: CrewAI
+category: agents
+url: https://www.crewai.com
+summary: Framework for multi-agent orchestration.
+free_type: open-source
+access:
+- self-host
+- web
+open_source:
+  license: MIT
+  repo: https://github.com/crewAIInc/crewAI
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/12britz/awesome-free-models
+  note: awesome-free-models (CC0), last checked 2026-12-02

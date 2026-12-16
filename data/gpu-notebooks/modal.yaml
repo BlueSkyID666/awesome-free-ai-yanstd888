@@ -1,0 +1,16 @@
+id: modal
+name: Modal
+category: gpu-notebooks
+url: https://modal.com
+summary: Monthly free credits for serverless GPU compute.
+free_type: credits
+access:
+- web
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://gpuperhour.com/blog/free-cloud-gpus-and-credits
+  note: gpuperhour free cloud GPUs, 2026-09-21

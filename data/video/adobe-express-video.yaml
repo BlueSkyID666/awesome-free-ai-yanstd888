@@ -1,0 +1,16 @@
+id: adobe-express-video
+name: Adobe Express
+category: video
+url: https://www.adobe.com/express/
+summary: Limited free generative video credits; free output allows commercial use.
+free_type: credits
+access:
+- web
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://scrimba.com/articles/free-ai-video-generators-2026/
+  note: Scrimba free AI video generators 2026

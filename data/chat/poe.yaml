@@ -1,0 +1,21 @@
+id: poe
+name: Poe
+category: chat
+url: https://poe.com
+summary: Daily free points to chat with many models and bots.
+free_type: permanent
+access:
+- web
+- app
+requires:
+  account: true
+  credit_card: null
+  phone: null
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://poe.com
+  note: Maintainer lead; read the provider's own page before setting status

@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "note": "Providers from this list that 9RouterX already has built in. Add your free key in the dashboard under Providers.",
+  "providers": [
+    {
+      "id": "ai21",
+      "name": "AI21 Studio",
+      "ninerouterx_id": "ai21",
+      "signup_url": "https://studio.ai21.com",
+      "limits": "$10 credit, 3 months",
+      "status": "unverified"
+    },
+    {
+      "id": "aion-labs",
+      "name": "Aion Labs",
+      "ninerouterx_id": "aion",
+      "signup_url": "https://www.aionlabs.ai/app/api-keys/",
+      "limits": "15 RPM, 20K tokens/day",
+      "status": "unverified"
+    },
+    {
+      "id": "alibaba-model-studio",
+      "name": "Alibaba Cloud Model Studio",
+      "ninerouterx_id": "alibaba",
+      "signup_url": "https://bailian.console.alibabacloud.com",
+      "limits": "1M tokens per model, 90 days",
+      "status": "unverified"
+    },
+    {
+      "id": "baseten",
+      "name": "Baseten",
+      "ninerouterx_id": "baseten",
+      "signup_url": "https://app.baseten.co",
+      "limits": "$30 credit",
+      "status": "unverified"
+    },
+    {
+      "id": "cerebras",
+      "name": "Cerebras Inference",
+      "ninerouterx_id": "cerebras",
+      "signup_url": "https://cloud.cerebras.ai",
+      "limits": "About 1M tokens/day at 30 RPM / 60K TPM",
+      "status": "unverified"
+    },
+    {
+      "id": "chutes",
+      "name": "Chutes AI",
+      "ninerouterx_id": "chutes",
+      "signup_url": "https://chutes.ai",
+      "limits": null,
+      "status": "unverified"
+    },
+    {
+      "id": "cloudflare-workers-ai",
+      "name": "Cloudflare Workers AI",
+      "ninerouterx_id": "cloudflare-ai",
+      "signup_url": "https://dash.cloudflare.com/profile/api-tokens",
+      "limits": "10,000 neurons/day",
+      "status": "unverified"
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "ninerouterx_id": "cohere",
+      "signup_url": "https://dashboard.cohere.com/api-keys",
+      "limits": "1,000 API calls/month",
+      "status": "unverified"
+    },
+    {
+      "id": "deepinfra",
+      "name": "DeepInfra",
+      "ninerouterx_id": "deepinfra",
+      "signup_url": "https://deepinfra.com",
+      "limits": null,
+      "status": "unverified"
+    },
+    {
+      "id": "deepseek-platform",
+      "name": "DeepSeek Platform",
+      "ninerouterx_id": "deepseek",
+      "signup_url": "https://platform.deepseek.com",
+      "limits": null,
+      "status": "unverified"
+    },
+    {
+      "id": "fireworks",
+      "name": "Fireworks AI",
+      "ninerouterx_id": "fireworks",
+      "signup_url": "https://fireworks.ai",
+      "limits": "$1 credit",
+      "status": "unverified"
+    },
+    {
+      "id": "google-ai-studio",
+      "name": "Google AI Studio (Gemini API)",
+      "ninerouterx_id": "gemini",
+      "signup_url": "https://aistudio.google.com/app/apikey",
+      "limits": "250 requests/day on Flash, 1,000 on Flash-Lite (per project)",
+      "status": "unverified"
+    },
+    {
+      "id": "groq",
+      "name": "Groq",
+      "ninerouterx_id": "groq",
+      "signup_url": "https://console.groq.com/keys",
+      "limits": "About 1,000 requests/day on 70B-class, about 14,400 on 8B-class",
+      "status": "unverified"
+    },
+    {
+      "id": "huggingface-inference",
+      "name": "Hugging Face Inference Providers",
+      "ninerouterx_id": "huggingface",
+      "signup_url": "https://huggingface.co/docs/inference-providers",
+      "limits": "About $0.10 credit/month on free accounts",
+      "status": "unverified"
+    },
+    {
+      "id": "hyperbolic",
+      "name": "Hyperbolic",
+      "ninerouterx_id": "hyperbolic",
+      "signup_url": "https://app.hyperbolic.ai",
+      "limits": "$1 credit",
+      "status": "unverified"
+    },
+    {
+      "id": "inference-net",
+      "name": "Inference.net",
+      "ninerouterx_id": "inference-net",
+      "signup_url": "https://inference.net",
+      "limits": "$1 credit",
+      "status": "unverified"
+    },
+    {
+      "id": "kilo-gateway",
+      "name": "Kilo Gateway",
+      "ninerouterx_id": "kilo-gateway",
+      "signup_url": "https://app.kilo.ai/profile",
+      "limits": null,
+      "status": "unverified"
+    },
+    {
+      "id": "llm7",
+      "name": "LLM7.io",
+      "ninerouterx_id": "llm7",
+      "signup_url": "https://token.llm7.io",
+      "limits": null,
+      "status": "unverified"
+    },
+    {
+      "id": "meta-llama-api",
+      "name": "Meta Llama API",
+      "ninerouterx_id": "meta-llama",
+      "signup_url": "https://llama.developer.meta.com",
+      "limits": null,
+      "status": "unverified"
+    },
+    {
+      "id": "mistral-experiment",
+      "name": "Mistral La Plateforme (Experiment plan)",
+      "ninerouterx_id": "mistral",
+      "signup_url": "https://console.mistral.ai",
+      "limits": "1B tokens/month at 4 RPM",
+      "status": "unverified"
+    },
+    {
+      "id": "modelscope",
+      "name": "ModelScope API-Inference",
+      "ninerouterx_id": "modelscope",
+      "signup_url": "https://modelscope.cn/my/myaccesstoken",
+      "limits": null,
+      "status": "unverified"
+    },
+    {
+      "id": "nebius",
+      "name": "Nebius Token Factory",
+      "ninerouterx_id": "nebius",
+      "signup_url": "https://tokenfactory.nebius.com",
+      "limits": "$1 credit",
+      "status": "unverified"
+    },
+    {
+      "id": "novita",
+      "name": "Novita AI",
+      "ninerouterx_id": "novita",
+      "signup_url": "https://novita.ai",
+      "limits": "$0.50 credit, 1 year",
+      "status": "unverified"
+    },
+    {
+      "id": "nvidia-nim",
+      "name": "NVIDIA NIM",
+      "ninerouterx_id": "nvidia",
+      "signup_url": "https://build.nvidia.com/explore/discover",
+      "limits": "1,000 API credits per account, valid 18 months",
+      "status": "unverified"
+    },
+    {
+      "id": "opencode-zen",
+      "name": "OpenCode Zen",
+      "ninerouterx_id": "opencode-zen",
+      "signup_url": "https://opencode.ai/docs/zen/",
+      "limits": null,
+      "status": "unverified"
+    },
+    {
+      "id": "openrouter-free",
+      "name": "OpenRouter (:free models)",
+      "ninerouterx_id": "openrouter",
+      "signup_url": "https://openrouter.ai/keys",
+      "limits": "50 requests/day below $10 lifetime credit, 1,000/day above it",
+      "status": "unverified"
+    },
+    {
+      "id": "ovhcloud-ai-endpoints",
+      "name": "OVHcloud AI Endpoints",
+      "ninerouterx_id": "ovh",
+      "signup_url": "https://endpoints.ai.cloud.ovh.net",
+      "limits": "2 requests/minute per IP per model without a key",
+      "status": "unverified"
+    },
+    {
+      "id": "pollinations-text",
+      "name": "Pollinations (text)",
+      "ninerouterx_id": "pollinations-direct",
+      "signup_url": "https://pollinations.ai",
+      "limits": null,
+      "status": "unverified"
+    },
+    {
+      "id": "runcrate",
+      "name": "Runcrate",
+      "ninerouterx_id": "runcrate",
+      "signup_url": "https://www.runcrate.ai/dashboard/api-keys",
+      "limits": null,
+      "status": "unverified"
+    },
+    {
+      "id": "sambanova",
+      "name": "SambaNova Cloud",
+      "ninerouterx_id": "sambanova",
+      "signup_url": "https://cloud.sambanova.ai",
+      "limits": "$5 credit, 3 months",
+      "status": "unverified"
+    },
+    {
+      "id": "scaleway-generative-apis",
+      "name": "Scaleway Generative APIs",
+      "ninerouterx_id": "scaleway",
+      "signup_url": "https://www.scaleway.com/en/generative-apis/",
+      "limits": "1M tokens",
+      "status": "unverified"
+    },
+    {
+      "id": "siliconflow",
+      "name": "SiliconFlow",
+      "ninerouterx_id": "siliconflow",
+      "signup_url": "https://cloud.siliconflow.cn/account/ak",
+      "limits": null,
+      "status": "unverified"
+    },
+    {
+      "id": "together-ai",
+      "name": "Together AI",
+      "ninerouterx_id": "together",
+      "signup_url": "https://www.together.ai",
+      "limits": null,
+      "status": "unverified"
+    },
+    {
+      "id": "upstage",
+      "name": "Upstage Console",
+      "ninerouterx_id": "upstage",
+      "signup_url": "https://console.upstage.ai",
+      "limits": "$10 credit, 3 months",
+      "status": "unverified"
+    },
+    {
+      "id": "vercel-ai-gateway",
+      "name": "Vercel AI Gateway",
+      "ninerouterx_id": "vercel-ai-gateway",
+      "signup_url": "https://vercel.com/docs/ai-gateway",
+      "limits": "$5 credit/month",
+      "status": "unverified"
+    },
+    {
+      "id": "xiaomi-mimo",
+      "name": "Xiaomi MiMo Platform",
+      "ninerouterx_id": "xiaomi-mimo-token-plan",
+      "signup_url": "https://platform.xiaomimimo.com",
+      "limits": null,
+      "status": "unverified"
+    },
+    {
+      "id": "zhipu-bigmodel",
+      "name": "Z.AI / Zhipu Open Platform",
+      "ninerouterx_id": "zai",
+      "signup_url": "https://open.bigmodel.cn/usercenter/apikeys",
+      "limits": null,
+      "status": "unverified"
+    }
+  ]
+}

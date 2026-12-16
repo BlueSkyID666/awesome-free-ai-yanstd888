@@ -1,0 +1,16 @@
+id: qdrant-cloud
+name: Qdrant Cloud
+category: embeddings-rag
+url: https://qdrant.tech
+summary: Free managed vector database cluster.
+free_type: permanent
+access:
+- api
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://qdrant.tech
+  note: Maintainer lead; read the provider's own page before setting status

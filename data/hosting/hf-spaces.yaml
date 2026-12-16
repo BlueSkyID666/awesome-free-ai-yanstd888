@@ -1,0 +1,16 @@
+id: hf-spaces
+name: Hugging Face Spaces
+category: hosting
+url: https://huggingface.co/spaces
+summary: Free hosting for Gradio and Streamlit AI demos on CPU.
+free_type: permanent
+access:
+- web
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://huggingface.co/spaces
+  note: Maintainer lead; read the provider's own page before setting status

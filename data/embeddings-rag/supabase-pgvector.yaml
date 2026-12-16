@@ -1,0 +1,16 @@
+id: supabase-pgvector
+name: Supabase (pgvector)
+category: embeddings-rag
+url: https://supabase.com
+summary: Free Postgres project with the pgvector extension.
+free_type: permanent
+access:
+- api
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://supabase.com
+  note: Maintainer lead; read the provider's own page before setting status

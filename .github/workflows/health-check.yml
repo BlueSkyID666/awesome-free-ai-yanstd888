@@ -1,0 +1,55 @@
+name: health-check
+on:
+  schedule:
+    - cron: '17 1 * * *'   # daily 01:17 UTC (08:17 WIB)
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+concurrency: { group: build-deploy, cancel-in-progress: false }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: '${{ steps.deploy.outputs.page_url }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run health
+      - run: npm run build
+        env: { INDEXNOW_KEY: '${{ secrets.INDEXNOW_KEY }}' }
+      - name: Commit status and generated files
+        run: |
+          git config user.name "awesome-free-ai-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add status README*.md dist
+          git diff --cached --quiet || git commit -m "chore: daily health check $(date -u +%F) [skip ci]"
+          git push
+      - name: Open one issue per new problem
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          gh label create health --color B60205 --force >/dev/null
+          gh label create change --color FBCA04 --force >/dev/null
+          gh label create needs-verification --color 0E8A16 --force >/dev/null
+          jq -c '.[]' status/issues.json | while read -r issue; do
+            title=$(echo "$issue" | jq -r .title)
+            if gh issue list --state open --search "in:title \"$title\"" --json number --jq 'length' | grep -q '^0$'; then
+              labels=$(echo "$issue" | jq -r '.labels | join(",")')
+              echo "$issue" | jq -r .body | gh issue create --title "$title" --label "$labels" --body-file -
+            fi
+          done
+      - name: List pages that changed (IndexNow)
+        run: node scripts/indexnow.mjs plan
+        env: { INDEXNOW_KEY: '${{ secrets.INDEXNOW_KEY }}' }
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: public }
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      - name: Tell Bing and other IndexNow engines
+        run: node scripts/indexnow.mjs submit
+        env: { INDEXNOW_KEY: '${{ secrets.INDEXNOW_KEY }}' }
+        continue-on-error: true

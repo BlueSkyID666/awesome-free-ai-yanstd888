@@ -1,0 +1,8 @@
+node_modules/
+public/
+.DS_Store
+*.log
+qa/
+.demo-frames/
+.indexnow-urls.json
+.evidence/

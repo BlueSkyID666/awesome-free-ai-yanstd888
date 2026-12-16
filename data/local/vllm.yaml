@@ -1,0 +1,24 @@
+id: vllm
+name: vLLM
+category: local
+url: https://github.com/vllm-project/vllm
+summary: High-throughput serving engine for open models.
+free_type: open-source
+access:
+- self-host
+- app
+requires:
+  account: false
+  credit_card: null
+  phone: null
+open_source:
+  license: Apache-2.0
+  repo: https://github.com/vllm-project/vllm
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/12britz/awesome-free-models
+  note: awesome-free-models (CC0), last checked 2026-12-02

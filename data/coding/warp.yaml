@@ -1,0 +1,16 @@
+id: warp
+name: Warp
+category: coding
+url: https://www.warp.dev
+summary: Agentic terminal with monthly free AI credits.
+free_type: credits
+access:
+- app
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/ShaikhWarsi/free-ai-tools
+  note: free-ai-tools (MIT), 2026 edition

@@ -1,0 +1,48 @@
+name: Add a free AI service
+description: Suggest a service that belongs on the list. No YAML needed.
+title: "[add] "
+labels: [add, needs-verification]
+body:
+  - type: input
+    id: name
+    attributes: { label: Name, placeholder: Example AI }
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes: { label: Website, placeholder: https://example.ai }
+    validations: { required: true }
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [LLM API, Chat app, Coding agent or IDE, Image, Video, Audio, Embeddings or RAG, GPU or notebook, Credit program, Run locally, Agents and automation, Hosting, Gateway or router]
+    validations: { required: true }
+  - type: textarea
+    id: free
+    attributes:
+      label: What exactly is free?
+      description: The free limits as the provider states them, for example "1,000 requests/day, no card".
+    validations: { required: true }
+  - type: input
+    id: evidence
+    attributes:
+      label: Link to the provider's own pricing or limits page
+      description: We only list numbers we can read on the provider's site.
+    validations: { required: true }
+  - type: checkboxes
+    id: requires
+    attributes:
+      label: What does the free tier need?
+      options:
+        - label: An account
+        - label: A credit card
+        - label: A phone number
+        - label: Nothing (no signup, no key)
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Checks
+      options:
+        - label: This is the official free offer of the provider, not a reseller giving away someone else's paid models.
+          required: true
+        - label: I am affiliated with this service (that's fine, but say so).

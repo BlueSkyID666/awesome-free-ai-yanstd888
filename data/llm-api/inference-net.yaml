@@ -1,0 +1,18 @@
+id: inference-net
+name: Inference.net
+category: llm-api
+url: https://inference.net
+summary: Small signup credit for open models.
+free_type: trial
+limits: $1 credit
+access:
+- api
+ninerouterx_id: inference-net
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/ShaikhWarsi/free-ai-tools
+  note: free-ai-tools (MIT), 2026 edition

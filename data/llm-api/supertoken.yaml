@@ -1,0 +1,22 @@
+id: supertoken
+name: SuperToken
+category: llm-api
+url: https://std.ai.id
+summary: AI token marketplace with a set of free models.
+free_type: permanent
+access:
+- api
+- web
+api:
+  openai_compatible: true
+  base_url: null
+  keyless: false
+affiliation: maintainer
+notes: Maintainer's project. Fill base_url, free models and limits from the SuperToken dashboard.
+tos: ok
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://std.ai.id
+  note: Maintainer lead; read the provider's own page before setting status

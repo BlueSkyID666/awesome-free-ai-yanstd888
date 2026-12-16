@@ -1,0 +1,16 @@
+id: netlify-free
+name: Netlify Free
+category: hosting
+url: https://www.netlify.com/pricing/
+summary: Free plan for static sites and serverless functions.
+free_type: permanent
+access:
+- web
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://www.netlify.com/pricing/
+  note: Maintainer lead; read the provider's own page before setting status

@@ -1,0 +1,27 @@
+name: site-quality
+# Accessibility (axe), Lighthouse budgets, broken links, horizontal overflow at
+# six widths, search and filter behaviour, and screenshots at phone, tablet and
+# desktop size. Screenshots and scores are attached to the run as "qa-report".
+on:
+  pull_request:
+    paths: ['site/**', 'scripts/**', 'data/**', 'i18n/**', 'package*.json']
+  schedule:
+    - cron: '41 3 * * 1'   # Mondays 03:41 UTC
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build -- --no-og
+      - run: npm run qa
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: qa-report, path: qa/, retention-days: 14 }

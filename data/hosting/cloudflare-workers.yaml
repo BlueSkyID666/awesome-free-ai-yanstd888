@@ -1,0 +1,16 @@
+id: cloudflare-workers
+name: Cloudflare Workers
+category: hosting
+url: https://workers.cloudflare.com
+summary: Free serverless tier that pairs with Workers AI.
+free_type: permanent
+access:
+- web
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://workers.cloudflare.com
+  note: Maintainer lead; read the provider's own page before setting status

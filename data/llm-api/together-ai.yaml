@@ -1,0 +1,25 @@
+id: together-ai
+name: Together AI
+category: llm-api
+url: https://www.together.ai
+summary: Free-variant models at tight rate limits; the free lineup rotates.
+free_type: permanent
+access:
+- api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://api.together.xyz/v1
+  keyless: false
+tos: caution
+ninerouterx_id: together
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md
+  note: 9RouterX free-tier catalog, curated 2026-11-30

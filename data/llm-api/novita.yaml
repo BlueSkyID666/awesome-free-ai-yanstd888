@@ -1,0 +1,22 @@
+id: novita
+name: Novita AI
+category: llm-api
+url: https://novita.ai
+summary: Small signup credit for open models.
+free_type: trial
+limits: $0.50 credit, 1 year
+access:
+- api
+api:
+  openai_compatible: true
+  base_url: https://api.novita.ai/v3/openai
+  keyless: false
+ninerouterx_id: novita
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/ShaikhWarsi/free-ai-tools
+  note: free-ai-tools (MIT), 2026 edition

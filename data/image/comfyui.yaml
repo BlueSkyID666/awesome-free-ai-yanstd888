@@ -1,0 +1,19 @@
+id: comfyui
+name: ComfyUI
+category: image
+url: https://github.com/Comfy-Org/ComfyUI
+summary: Node-based UI to run image and video models locally.
+free_type: open-source
+access:
+- web
+open_source:
+  license: GPL-3.0
+  repo: https://github.com/Comfy-Org/ComfyUI
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/12britz/awesome-free-models
+  note: awesome-free-models (CC0), last checked 2026-12-02

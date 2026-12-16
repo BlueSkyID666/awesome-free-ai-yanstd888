@@ -1,0 +1,20 @@
+id: continue
+name: Continue
+category: coding
+url: https://github.com/continuedev/continue
+summary: Community-maintained open-source code assistant for VS Code and JetBrains.
+free_type: open-source
+access:
+- ide
+open_source:
+  license: Apache-2.0
+  repo: https://github.com/continuedev/continue
+notes: Company product shut down in 2026; the repository continues under community maintenance.
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/12britz/awesome-free-models
+  note: awesome-free-models (CC0), last checked 2026-12-02

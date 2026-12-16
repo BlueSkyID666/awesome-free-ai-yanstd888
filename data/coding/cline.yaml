@@ -1,0 +1,19 @@
+id: cline
+name: Cline
+category: coding
+url: https://cline.bot
+summary: Open-source autonomous VS Code agent; bring your own key, including free APIs.
+free_type: open-source
+access:
+- ide
+open_source:
+  license: Apache-2.0
+  repo: https://github.com/cline/cline
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/12britz/awesome-free-models
+  note: awesome-free-models (CC0), last checked 2026-12-02

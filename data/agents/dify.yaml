@@ -1,0 +1,20 @@
+id: dify
+name: Dify
+category: agents
+url: https://dify.ai
+summary: Open-source LLM app and agent builder; free to self-host.
+free_type: open-source
+access:
+- self-host
+- web
+open_source:
+  license: Dify Open Source License
+  repo: https://github.com/langgenius/dify
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/12britz/awesome-free-models
+  note: awesome-free-models (CC0), last checked 2026-12-02

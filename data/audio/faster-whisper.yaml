@@ -1,0 +1,20 @@
+id: faster-whisper
+name: faster-whisper
+category: audio
+url: https://github.com/SYSTRAN/faster-whisper
+summary: Faster Whisper transcription with CTranslate2.
+free_type: open-source
+access:
+- self-host
+commercial_use: true
+open_source:
+  license: MIT
+  repo: https://github.com/SYSTRAN/faster-whisper
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/12britz/awesome-free-models
+  note: awesome-free-models (CC0), last checked 2026-12-02

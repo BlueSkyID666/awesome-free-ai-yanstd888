@@ -1,0 +1,22 @@
+id: sambanova
+name: SambaNova Cloud
+category: llm-api
+url: https://cloud.sambanova.ai
+summary: Signup credit for fast inference on Llama, Qwen and DeepSeek models.
+free_type: trial
+limits: $5 credit, 3 months
+access:
+- api
+api:
+  openai_compatible: true
+  base_url: https://api.sambanova.ai/v1
+  keyless: false
+ninerouterx_id: sambanova
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/ShaikhWarsi/free-ai-tools
+  note: free-ai-tools (MIT), 2026 edition

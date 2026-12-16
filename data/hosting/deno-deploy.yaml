@@ -1,0 +1,16 @@
+id: deno-deploy
+name: Deno Deploy
+category: hosting
+url: https://deno.com/deploy
+summary: Free tier for edge JavaScript and TypeScript apps.
+free_type: permanent
+access:
+- web
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://deno.com/deploy
+  note: Maintainer lead; read the provider's own page before setting status

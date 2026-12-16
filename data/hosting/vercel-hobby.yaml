@@ -1,0 +1,16 @@
+id: vercel-hobby
+name: Vercel Hobby
+category: hosting
+url: https://vercel.com/pricing
+summary: Free plan for personal, non-commercial projects.
+free_type: permanent
+access:
+- web
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://vercel.com/pricing
+  note: Maintainer lead; read the provider's own page before setting status

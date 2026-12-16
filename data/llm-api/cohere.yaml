@@ -1,0 +1,28 @@
+id: cohere
+name: Cohere
+category: llm-api
+url: https://cohere.com
+summary: Trial API key for Command, Embed and Rerank models.
+free_type: trial
+signup_url: https://dashboard.cohere.com/api-keys
+limits: 1,000 API calls/month
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+api:
+  openai_compatible: false
+  base_url: https://api.cohere.com/v2
+  keyless: false
+commercial_use: false
+tos: ok
+ninerouterx_id: cohere
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/mnfst/awesome-free-llm-apis
+  note: awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15

@@ -1,0 +1,21 @@
+id: gemini-app
+name: Gemini app
+category: chat
+url: https://gemini.google.com
+summary: Free Gemini assistant with image generation and limited Deep Research.
+free_type: permanent
+access:
+- web
+- app
+requires:
+  account: true
+  credit_card: null
+  phone: null
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/ShaikhWarsi/free-ai-tools
+  note: free-ai-tools (MIT), 2026 edition

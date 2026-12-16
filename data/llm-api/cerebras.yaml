@@ -1,0 +1,26 @@
+id: cerebras
+name: Cerebras Inference
+category: llm-api
+url: https://cloud.cerebras.ai
+summary: Very fast inference with a token-denominated daily free cap.
+free_type: permanent
+limits: About 1M tokens/day at 30 RPM / 60K TPM
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://api.cerebras.ai/v1
+  keyless: false
+ninerouterx_id: cerebras
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md
+  note: 9RouterX free-tier catalog, curated 2026-11-30

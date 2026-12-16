@@ -1,0 +1,16 @@
+id: mongodb-atlas
+name: MongoDB Atlas Vector Search
+category: embeddings-rag
+url: https://www.mongodb.com/atlas
+summary: Free cluster tier that includes vector search.
+free_type: permanent
+access:
+- api
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://www.mongodb.com/atlas
+  note: Maintainer lead; read the provider's own page before setting status

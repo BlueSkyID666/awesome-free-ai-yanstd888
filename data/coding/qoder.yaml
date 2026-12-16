@@ -1,0 +1,16 @@
+id: qoder
+name: Qoder
+category: coding
+url: https://qoder.com
+summary: AI IDE with free completions and limited chat.
+free_type: permanent
+access:
+- ide
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/ShaikhWarsi/free-ai-tools
+  note: free-ai-tools (MIT), 2026 edition

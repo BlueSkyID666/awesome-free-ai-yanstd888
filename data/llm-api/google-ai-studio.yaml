@@ -1,0 +1,29 @@
+id: google-ai-studio
+name: Google AI Studio (Gemini API)
+category: llm-api
+url: https://aistudio.google.com
+summary: Free tier for Gemini Flash and Flash-Lite models with per-model daily caps.
+free_type: permanent
+signup_url: https://aistudio.google.com/app/apikey
+limits: 250 requests/day on Flash, 1,000 on Flash-Lite (per project)
+access:
+- api
+- web
+requires:
+  account: true
+  credit_card: false
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://generativelanguage.googleapis.com/v1beta/openai
+  keyless: false
+data_use: Free-tier prompts may be used to improve Google products.
+ninerouterx_id: gemini
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md
+  note: 9RouterX free-tier catalog, curated 2026-11-30

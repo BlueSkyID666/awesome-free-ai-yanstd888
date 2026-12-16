@@ -1,0 +1,16 @@
+id: zilliz-cloud
+name: Zilliz Cloud
+category: embeddings-rag
+url: https://zilliz.com
+summary: Free managed Milvus tier.
+free_type: permanent
+access:
+- api
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://zilliz.com
+  note: Maintainer lead; read the provider's own page before setting status

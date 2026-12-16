@@ -1,0 +1,5308 @@
+{
+  "name": "awesome-free-ai",
+  "version": 1,
+  "repo": "https://github.com/yanstd888/awesome-free-ai",
+  "site": "https://yanstd888.github.io/awesome-free-ai",
+  "updated": "2026-12-16",
+  "bot_checked_at": null,
+  "counts": {
+    "total": 172,
+    "verified": 0,
+    "by_category": {
+      "llm-api": 43,
+      "chat": 15,
+      "coding": 24,
+      "image": 15,
+      "video": 12,
+      "audio": 11,
+      "embeddings-rag": 10,
+      "gpu-notebooks": 7,
+      "credits": 6,
+      "local": 10,
+      "agents": 7,
+      "hosting": 6,
+      "gateways": 6
+    }
+  },
+  "categories": [
+    {
+      "id": "llm-api",
+      "title": "LLM APIs",
+      "h1": "Free LLM APIs",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/llm-api/"
+    },
+    {
+      "id": "chat",
+      "title": "Chat apps",
+      "h1": "Free AI chat apps",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/chat/"
+    },
+    {
+      "id": "coding",
+      "title": "Coding agents and IDEs",
+      "h1": "Free AI coding agents and IDEs",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/coding/"
+    },
+    {
+      "id": "image",
+      "title": "Image generation",
+      "h1": "Free AI image generators",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/image/"
+    },
+    {
+      "id": "video",
+      "title": "Video generation",
+      "h1": "Free AI video generators",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/video/"
+    },
+    {
+      "id": "audio",
+      "title": "Audio",
+      "h1": "Free AI voice, speech and music tools",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/audio/"
+    },
+    {
+      "id": "embeddings-rag",
+      "title": "Embeddings and RAG",
+      "h1": "Free embedding APIs and vector databases",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/embeddings-rag/"
+    },
+    {
+      "id": "gpu-notebooks",
+      "title": "GPUs and notebooks",
+      "h1": "Free GPUs and notebooks for AI",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/gpu-notebooks/"
+    },
+    {
+      "id": "credits",
+      "title": "Credit programs",
+      "h1": "Free AI credits for students and startups",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/credits/"
+    },
+    {
+      "id": "local",
+      "title": "Run models locally",
+      "h1": "Free tools to run AI models locally",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/local/"
+    },
+    {
+      "id": "agents",
+      "title": "Agents and automation",
+      "h1": "Free AI agent and automation builders",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/agents/"
+    },
+    {
+      "id": "hosting",
+      "title": "Host AI apps",
+      "h1": "Free hosting for AI apps",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/hosting/"
+    },
+    {
+      "id": "gateways",
+      "title": "Gateways and routers",
+      "h1": "Open-source LLM gateways and routers",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/gateways/"
+    }
+  ],
+  "entries": [
+    {
+      "id": "ai21",
+      "name": "AI21 Studio",
+      "category": "llm-api",
+      "url": "https://studio.ai21.com",
+      "summary": "Trial credit for the Jamba model family.",
+      "free_type": "trial",
+      "limits": "$10 credit, 3 months",
+      "access": [
+        "api"
+      ],
+      "ninerouterx_id": "ai21",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ai21/"
+    },
+    {
+      "id": "aion-labs",
+      "name": "Aion Labs",
+      "category": "llm-api",
+      "url": "https://www.aionlabs.ai",
+      "summary": "Permanent free tier for Aion models, focused on roleplay and storytelling.",
+      "free_type": "permanent",
+      "signup_url": "https://www.aionlabs.ai/app/api-keys/",
+      "limits": "15 RPM, 20K tokens/day",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": true,
+        "phone": null,
+        "other": "Card is verified but not charged"
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.aionlabs.ai/v1",
+        "keyless": false
+      },
+      "ninerouterx_id": "aion",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/mnfst/awesome-free-llm-apis",
+          "note": "awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/aion-labs/"
+    },
+    {
+      "id": "alibaba-model-studio",
+      "name": "Alibaba Cloud Model Studio",
+      "category": "llm-api",
+      "url": "https://bailian.console.alibabacloud.com",
+      "summary": "Free token quota per Qwen model for new accounts.",
+      "free_type": "trial",
+      "limits": "1M tokens per model, 90 days",
+      "access": [
+        "api"
+      ],
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+        "keyless": false
+      },
+      "ninerouterx_id": "alibaba",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/alibaba-model-studio/"
+    },
+    {
+      "id": "axforge",
+      "name": "AxForge",
+      "category": "llm-api",
+      "url": "https://axforge.ai",
+      "summary": "Free monthly token allowance on open models hosted in the EU.",
+      "free_type": "permanent",
+      "signup_url": "https://console.axforge.ai/",
+      "limits": "3M tokens every 30 days, shared across models",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": true,
+        "phone": null,
+        "other": "Card check, nothing charged"
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.axforge.ai/v1",
+        "keyless": false
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/mnfst/awesome-free-llm-apis",
+          "note": "awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/axforge/"
+    },
+    {
+      "id": "baseten",
+      "name": "Baseten",
+      "category": "llm-api",
+      "url": "https://app.baseten.co",
+      "summary": "Signup credit billed by compute time.",
+      "free_type": "trial",
+      "limits": "$30 credit",
+      "access": [
+        "api"
+      ],
+      "ninerouterx_id": "baseten",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/baseten/"
+    },
+    {
+      "id": "cerebras",
+      "name": "Cerebras Inference",
+      "category": "llm-api",
+      "url": "https://cloud.cerebras.ai",
+      "summary": "Very fast inference with a token-denominated daily free cap.",
+      "free_type": "permanent",
+      "limits": "About 1M tokens/day at 30 RPM / 60K TPM",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.cerebras.ai/v1",
+        "keyless": false
+      },
+      "ninerouterx_id": "cerebras",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md",
+          "note": "9RouterX free-tier catalog, curated 2026-11-30"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cerebras/"
+    },
+    {
+      "id": "chutes",
+      "name": "Chutes AI",
+      "category": "llm-api",
+      "url": "https://chutes.ai",
+      "summary": "Community GPU-powered inference with free access on some models.",
+      "free_type": "permanent",
+      "access": [
+        "api"
+      ],
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://llm.chutes.ai/v1",
+        "keyless": false
+      },
+      "tos": "caution",
+      "ninerouterx_id": "chutes",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/chutes/"
+    },
+    {
+      "id": "cloudflare-workers-ai",
+      "name": "Cloudflare Workers AI",
+      "category": "llm-api",
+      "url": "https://developers.cloudflare.com/workers-ai/",
+      "summary": "Daily free neuron allowance across 60+ models, text, image and speech.",
+      "free_type": "permanent",
+      "signup_url": "https://dash.cloudflare.com/profile/api-tokens",
+      "limits": "10,000 neurons/day",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": null,
+        "keyless": false
+      },
+      "ninerouterx_id": "cloudflare-ai",
+      "notes": "OpenAI-compatible base URL includes your account id: https://api.cloudflare.com/client/v4/accounts/ACCOUNT_ID/ai/v1",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md",
+          "note": "9RouterX free-tier catalog, curated 2026-11-30"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cloudflare-workers-ai/"
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "category": "llm-api",
+      "url": "https://cohere.com",
+      "summary": "Trial API key for Command, Embed and Rerank models.",
+      "free_type": "trial",
+      "signup_url": "https://dashboard.cohere.com/api-keys",
+      "limits": "1,000 API calls/month",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": false,
+        "base_url": "https://api.cohere.com/v2",
+        "keyless": false
+      },
+      "commercial_use": false,
+      "tos": "ok",
+      "ninerouterx_id": "cohere",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/mnfst/awesome-free-llm-apis",
+          "note": "awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cohere/"
+    },
+    {
+      "id": "deepinfra",
+      "name": "DeepInfra",
+      "category": "llm-api",
+      "url": "https://deepinfra.com",
+      "summary": "Pay-as-you-go open-model hosting; check whether free access is currently offered.",
+      "free_type": "trial",
+      "access": [
+        "api"
+      ],
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.deepinfra.com/v1/openai",
+        "keyless": false
+      },
+      "tos": "caution",
+      "ninerouterx_id": "deepinfra",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/deepinfra/"
+    },
+    {
+      "id": "deepseek-platform",
+      "name": "DeepSeek Platform",
+      "category": "llm-api",
+      "url": "https://platform.deepseek.com",
+      "summary": "Low-cost DeepSeek API; check whether a signup grant is currently offered.",
+      "free_type": "trial",
+      "access": [
+        "api"
+      ],
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.deepseek.com/v1",
+        "keyless": false
+      },
+      "ninerouterx_id": "deepseek",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md",
+          "note": "9RouterX free-tier catalog, curated 2026-11-30"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/deepseek-platform/"
+    },
+    {
+      "id": "fireworks",
+      "name": "Fireworks AI",
+      "category": "llm-api",
+      "url": "https://fireworks.ai",
+      "summary": "Small signup credit for open models.",
+      "free_type": "trial",
+      "limits": "$1 credit",
+      "access": [
+        "api"
+      ],
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.fireworks.ai/inference/v1",
+        "keyless": false
+      },
+      "ninerouterx_id": "fireworks",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/fireworks/"
+    },
+    {
+      "id": "github-models",
+      "name": "GitHub Models",
+      "category": "llm-api",
+      "url": "https://github.com/marketplace/models",
+      "summary": "Free, rate-limited prototyping access to hosted models with a GitHub account.",
+      "free_type": "permanent",
+      "limits": "15 RPM / 150 requests/day on the low tier",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://models.github.ai/inference",
+        "keyless": false
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://amitpandeytiktok.github.io/awesome-free-compute-2026/compute.html",
+          "note": "Awesome Free Compute 2026"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/github-models/"
+    },
+    {
+      "id": "gonka-broker",
+      "name": "Gonka Broker",
+      "category": "llm-api",
+      "url": "https://gonkabroker.com",
+      "summary": "Monthly free token allowance on a rotating set of open models.",
+      "free_type": "permanent",
+      "signup_url": "https://app.gonkabroker.com/signup",
+      "limits": "About 1M tokens/month, shared",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": true
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://proxy.gonkabroker.com/v1",
+        "keyless": false
+      },
+      "tos": "caution",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/mnfst/awesome-free-llm-apis",
+          "note": "awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/gonka-broker/"
+    },
+    {
+      "id": "google-ai-studio",
+      "name": "Google AI Studio (Gemini API)",
+      "category": "llm-api",
+      "url": "https://aistudio.google.com",
+      "summary": "Free tier for Gemini Flash and Flash-Lite models with per-model daily caps.",
+      "free_type": "permanent",
+      "signup_url": "https://aistudio.google.com/app/apikey",
+      "limits": "250 requests/day on Flash, 1,000 on Flash-Lite (per project)",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+        "keyless": false
+      },
+      "data_use": "Free-tier prompts may be used to improve Google products.",
+      "ninerouterx_id": "gemini",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md",
+          "note": "9RouterX free-tier catalog, curated 2026-11-30"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/google-ai-studio/"
+    },
+    {
+      "id": "groq",
+      "name": "Groq",
+      "category": "llm-api",
+      "url": "https://groq.com",
+      "summary": "Fast LPU inference with a free tier on open models.",
+      "free_type": "permanent",
+      "signup_url": "https://console.groq.com/keys",
+      "limits": "About 1,000 requests/day on 70B-class, about 14,400 on 8B-class",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.groq.com/openai/v1",
+        "keyless": false
+      },
+      "ninerouterx_id": "groq",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md",
+          "note": "9RouterX free-tier catalog, curated 2026-11-30"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/groq/"
+    },
+    {
+      "id": "huggingface-inference",
+      "name": "Hugging Face Inference Providers",
+      "category": "llm-api",
+      "url": "https://huggingface.co/docs/inference-providers",
+      "summary": "Small monthly inference credit for free accounts, routed to partner providers.",
+      "free_type": "credits",
+      "limits": "About $0.10 credit/month on free accounts",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://router.huggingface.co/v1",
+        "keyless": false
+      },
+      "tos": "caution",
+      "ninerouterx_id": "huggingface",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md",
+          "note": "9RouterX free-tier catalog, curated 2026-11-30"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/huggingface-inference/"
+    },
+    {
+      "id": "hyperbolic",
+      "name": "Hyperbolic",
+      "category": "llm-api",
+      "url": "https://app.hyperbolic.ai",
+      "summary": "Small signup credit for open models.",
+      "free_type": "trial",
+      "limits": "$1 credit",
+      "access": [
+        "api"
+      ],
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.hyperbolic.xyz/v1",
+        "keyless": false
+      },
+      "ninerouterx_id": "hyperbolic",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/hyperbolic/"
+    },
+    {
+      "id": "inference-net",
+      "name": "Inference.net",
+      "category": "llm-api",
+      "url": "https://inference.net",
+      "summary": "Small signup credit for open models.",
+      "free_type": "trial",
+      "limits": "$1 credit",
+      "access": [
+        "api"
+      ],
+      "ninerouterx_id": "inference-net",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/inference-net/"
+    },
+    {
+      "id": "inpherio",
+      "name": "Inpherio",
+      "category": "llm-api",
+      "url": "https://inpherio.co.uk",
+      "summary": "UK marketplace with free calls on models marked Free.",
+      "free_type": "permanent",
+      "signup_url": "https://inpherio.co.uk/register",
+      "limits": "100 free calls/day across free models",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://inpherio.co.uk/v1",
+        "keyless": false
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/mnfst/awesome-free-llm-apis",
+          "note": "awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/inpherio/"
+    },
+    {
+      "id": "kilo-gateway",
+      "name": "Kilo Gateway",
+      "category": "llm-api",
+      "url": "https://kilo.ai",
+      "summary": "Free model pool with no API key, including an auto-router across free models.",
+      "free_type": "permanent",
+      "signup_url": "https://app.kilo.ai/profile",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.kilo.ai/api/gateway",
+        "keyless": true
+      },
+      "ninerouterx_id": "kilo-gateway",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/mnfst/awesome-free-llm-apis",
+          "note": "awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kilo-gateway/"
+    },
+    {
+      "id": "llm7",
+      "name": "LLM7.io",
+      "category": "llm-api",
+      "url": "https://llm7.io",
+      "summary": "Gateway whose turbo models answer without a key; free access is undocumented and may end.",
+      "free_type": "permanent",
+      "signup_url": "https://token.llm7.io",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.llm7.io/v1",
+        "keyless": true
+      },
+      "tos": "caution",
+      "ninerouterx_id": "llm7",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/mnfst/awesome-free-llm-apis",
+          "note": "awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/llm7/"
+    },
+    {
+      "id": "meta-llama-api",
+      "name": "Meta Llama API",
+      "category": "llm-api",
+      "url": "https://llama.developer.meta.com",
+      "summary": "Official Meta Llama API with an OpenAI-compatible endpoint.",
+      "free_type": "permanent",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": null,
+        "keyless": false
+      },
+      "tos": "caution",
+      "ninerouterx_id": "meta-llama",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md",
+          "note": "9RouterX free-tier catalog, curated 2026-11-30"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/meta-llama-api/"
+    },
+    {
+      "id": "mistral-experiment",
+      "name": "Mistral La Plateforme (Experiment plan)",
+      "category": "llm-api",
+      "url": "https://console.mistral.ai",
+      "summary": "Free Experiment plan with access to Mistral models at low rate limits.",
+      "free_type": "permanent",
+      "limits": "1B tokens/month at 4 RPM",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.mistral.ai/v1",
+        "keyless": false
+      },
+      "tos": "caution",
+      "data_use": "Free tier may train on your data unless you opt out.",
+      "ninerouterx_id": "mistral",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md",
+          "note": "9RouterX free-tier catalog, curated 2026-11-30"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/mistral-experiment/"
+    },
+    {
+      "id": "modelscope",
+      "name": "ModelScope API-Inference",
+      "category": "llm-api",
+      "url": "https://modelscope.cn",
+      "summary": "Free API inference for registered users on selected open models.",
+      "free_type": "permanent",
+      "signup_url": "https://modelscope.cn/my/myaccesstoken",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null,
+        "other": "Alibaba Cloud binding and real-name verification"
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api-inference.modelscope.cn/v1",
+        "keyless": false
+      },
+      "ninerouterx_id": "modelscope",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/mnfst/awesome-free-llm-apis",
+          "note": "awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/modelscope/"
+    },
+    {
+      "id": "nebius",
+      "name": "Nebius Token Factory",
+      "category": "llm-api",
+      "url": "https://tokenfactory.nebius.com",
+      "summary": "Small signup credit for open models.",
+      "free_type": "trial",
+      "limits": "$1 credit",
+      "access": [
+        "api"
+      ],
+      "api": {
+        "openai_compatible": true,
+        "base_url": null,
+        "keyless": false
+      },
+      "ninerouterx_id": "nebius",
+      "notes": "Base URL changed with the Token Factory rebrand; confirm it in the console.",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/nebius/"
+    },
+    {
+      "id": "novita",
+      "name": "Novita AI",
+      "category": "llm-api",
+      "url": "https://novita.ai",
+      "summary": "Small signup credit for open models.",
+      "free_type": "trial",
+      "limits": "$0.50 credit, 1 year",
+      "access": [
+        "api"
+      ],
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.novita.ai/v3/openai",
+        "keyless": false
+      },
+      "ninerouterx_id": "novita",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/novita/"
+    },
+    {
+      "id": "nvidia-nim",
+      "name": "NVIDIA NIM",
+      "category": "llm-api",
+      "url": "https://build.nvidia.com",
+      "summary": "Free API credits for 100+ hosted models with the NVIDIA Developer Program.",
+      "free_type": "trial",
+      "signup_url": "https://build.nvidia.com/explore/discover",
+      "limits": "1,000 API credits per account, valid 18 months",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://integrate.api.nvidia.com/v1",
+        "keyless": false
+      },
+      "ninerouterx_id": "nvidia",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md",
+          "note": "9RouterX free-tier catalog, curated 2026-11-30"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/nvidia-nim/"
+    },
+    {
+      "id": "opencode-zen",
+      "name": "OpenCode Zen",
+      "category": "llm-api",
+      "url": "https://opencode.ai/docs/zen/",
+      "summary": "Curated coding models with a set of free models for OpenCode users.",
+      "free_type": "permanent",
+      "access": [
+        "api",
+        "cli"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://opencode.ai/zen/v1",
+        "keyless": false
+      },
+      "ninerouterx_id": "opencode-zen",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/opencode-zen/"
+    },
+    {
+      "id": "openrouter-free",
+      "name": "OpenRouter (:free models)",
+      "category": "llm-api",
+      "url": "https://openrouter.ai",
+      "summary": "Free variants of many models, marked with the :free suffix.",
+      "free_type": "permanent",
+      "signup_url": "https://openrouter.ai/keys",
+      "limits": "50 requests/day below $10 lifetime credit, 1,000/day above it",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://openrouter.ai/api/v1",
+        "keyless": false
+      },
+      "tos": "caution",
+      "data_use": "Publishers of :free variants may train on prompts.",
+      "ninerouterx_id": "openrouter",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md",
+          "note": "9RouterX free-tier catalog, curated 2026-11-30"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/openrouter-free/"
+    },
+    {
+      "id": "ovhcloud-ai-endpoints",
+      "name": "OVHcloud AI Endpoints",
+      "category": "llm-api",
+      "url": "https://endpoints.ai.cloud.ovh.net",
+      "summary": "Anonymous free tier on 20+ open-weight models hosted in the EU.",
+      "free_type": "permanent",
+      "limits": "2 requests/minute per IP per model without a key",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+        "keyless": true
+      },
+      "ninerouterx_id": "ovh",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/mnfst/awesome-free-llm-apis",
+          "note": "awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ovhcloud-ai-endpoints/"
+    },
+    {
+      "id": "pollinations-text",
+      "name": "Pollinations (text)",
+      "category": "llm-api",
+      "url": "https://pollinations.ai",
+      "summary": "Open-source generative API with free text generation.",
+      "free_type": "permanent",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": null,
+        "keyless": true
+      },
+      "tos": "caution",
+      "ninerouterx_id": "pollinations-direct",
+      "notes": "Official endpoint moved to gen.pollinations.ai per 9RouterX notes; confirm the OpenAI-compatible path.",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md",
+          "note": "9RouterX free-tier catalog, curated 2026-11-30"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/pollinations-text/"
+    },
+    {
+      "id": "runcrate",
+      "name": "Runcrate",
+      "category": "llm-api",
+      "url": "https://www.runcrate.ai",
+      "summary": "Free usage on five open models with a GitHub sign-in.",
+      "free_type": "permanent",
+      "signup_url": "https://www.runcrate.ai/dashboard/api-keys",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null,
+        "other": "GitHub sign-in for the no-card free usage"
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.runcrate.ai/v1",
+        "keyless": false
+      },
+      "ninerouterx_id": "runcrate",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/mnfst/awesome-free-llm-apis",
+          "note": "awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/runcrate/"
+    },
+    {
+      "id": "sambanova",
+      "name": "SambaNova Cloud",
+      "category": "llm-api",
+      "url": "https://cloud.sambanova.ai",
+      "summary": "Signup credit for fast inference on Llama, Qwen and DeepSeek models.",
+      "free_type": "trial",
+      "limits": "$5 credit, 3 months",
+      "access": [
+        "api"
+      ],
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.sambanova.ai/v1",
+        "keyless": false
+      },
+      "ninerouterx_id": "sambanova",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/sambanova/"
+    },
+    {
+      "id": "scaleway-generative-apis",
+      "name": "Scaleway Generative APIs",
+      "category": "llm-api",
+      "url": "https://www.scaleway.com/en/generative-apis/",
+      "summary": "Free token allowance on hosted open models in Europe.",
+      "free_type": "trial",
+      "limits": "1M tokens",
+      "access": [
+        "api"
+      ],
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.scaleway.ai/v1",
+        "keyless": false
+      },
+      "ninerouterx_id": "scaleway",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/scaleway-generative-apis/"
+    },
+    {
+      "id": "siliconflow",
+      "name": "SiliconFlow",
+      "category": "llm-api",
+      "url": "https://siliconflow.cn",
+      "summary": "Permanently free models inside a mostly paid catalog of 100+ models.",
+      "free_type": "permanent",
+      "signup_url": "https://cloud.siliconflow.cn/account/ak",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null,
+        "other": "Identity verification"
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.siliconflow.cn/v1",
+        "keyless": false
+      },
+      "ninerouterx_id": "siliconflow",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/mnfst/awesome-free-llm-apis",
+          "note": "awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/siliconflow/"
+    },
+    {
+      "id": "supertoken",
+      "name": "SuperToken",
+      "category": "llm-api",
+      "url": "https://std.ai.id",
+      "summary": "AI token marketplace with a set of free models.",
+      "free_type": "permanent",
+      "access": [
+        "api",
+        "web"
+      ],
+      "api": {
+        "openai_compatible": true,
+        "base_url": null,
+        "keyless": false
+      },
+      "affiliation": "maintainer",
+      "notes": "Maintainer's project. Fill base_url, free models and limits from the SuperToken dashboard.",
+      "tos": "ok",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://std.ai.id",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/supertoken/"
+    },
+    {
+      "id": "together-ai",
+      "name": "Together AI",
+      "category": "llm-api",
+      "url": "https://www.together.ai",
+      "summary": "Free-variant models at tight rate limits; the free lineup rotates.",
+      "free_type": "permanent",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.together.xyz/v1",
+        "keyless": false
+      },
+      "tos": "caution",
+      "ninerouterx_id": "together",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md",
+          "note": "9RouterX free-tier catalog, curated 2026-11-30"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/together-ai/"
+    },
+    {
+      "id": "upstage",
+      "name": "Upstage Console",
+      "category": "llm-api",
+      "url": "https://console.upstage.ai",
+      "summary": "Trial credit for Solar Pro and Solar Mini.",
+      "free_type": "trial",
+      "limits": "$10 credit, 3 months",
+      "access": [
+        "api"
+      ],
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.upstage.ai/v1",
+        "keyless": false
+      },
+      "ninerouterx_id": "upstage",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/upstage/"
+    },
+    {
+      "id": "vaaya",
+      "name": "Vaaya",
+      "category": "llm-api",
+      "url": "https://vaaya.ai",
+      "summary": "Daily free token allowance on open-weight models.",
+      "free_type": "permanent",
+      "signup_url": "https://vaaya.ai/free-llm-api/key",
+      "limits": "200,000 tokens/day, 30 RPM",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null,
+        "other": "GitHub account at least 90 days old"
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://vaaya.ai/api/llm/v1",
+        "keyless": false
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/mnfst/awesome-free-llm-apis",
+          "note": "awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/vaaya/"
+    },
+    {
+      "id": "vercel-ai-gateway",
+      "name": "Vercel AI Gateway",
+      "category": "llm-api",
+      "url": "https://vercel.com/docs/ai-gateway",
+      "summary": "Monthly credit for Vercel accounts, usable across many model providers.",
+      "free_type": "credits",
+      "limits": "$5 credit/month",
+      "access": [
+        "api"
+      ],
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://ai-gateway.vercel.sh/v1",
+        "keyless": false
+      },
+      "ninerouterx_id": "vercel-ai-gateway",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/vercel-ai-gateway/"
+    },
+    {
+      "id": "xiaomi-mimo",
+      "name": "Xiaomi MiMo Platform",
+      "category": "llm-api",
+      "url": "https://platform.xiaomimimo.com",
+      "summary": "Free API credits for Xiaomi MiMo models.",
+      "free_type": "trial",
+      "access": [
+        "api"
+      ],
+      "ninerouterx_id": "xiaomi-mimo-token-plan",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/xiaomi-mimo/"
+    },
+    {
+      "id": "zhipu-bigmodel",
+      "name": "Z.AI / Zhipu Open Platform",
+      "category": "llm-api",
+      "url": "https://open.bigmodel.cn",
+      "summary": "Permanent free GLM Flash models on the open platform.",
+      "free_type": "permanent",
+      "signup_url": "https://open.bigmodel.cn/usercenter/apikeys",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://open.bigmodel.cn/api/paas/v4",
+        "keyless": false
+      },
+      "ninerouterx_id": "zai",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/mnfst/awesome-free-llm-apis",
+          "note": "awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/zhipu-bigmodel/"
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "category": "chat",
+      "url": "https://chatgpt.com",
+      "summary": "Free plan with a capped number of messages on OpenAI's default model.",
+      "free_type": "permanent",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/chatgpt/"
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "category": "chat",
+      "url": "https://claude.ai",
+      "summary": "Free plan with daily usage limits on Anthropic's Claude models.",
+      "free_type": "permanent",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/claude/"
+    },
+    {
+      "id": "deepseek-chat",
+      "name": "DeepSeek Chat",
+      "category": "chat",
+      "url": "https://chat.deepseek.com",
+      "summary": "Free chat with DeepSeek's latest models, including reasoning mode.",
+      "free_type": "permanent",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://chat.deepseek.com",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/deepseek-chat/"
+    },
+    {
+      "id": "duck-ai",
+      "name": "Duck.ai",
+      "category": "chat",
+      "url": "https://duck.ai",
+      "summary": "Anonymous free chat with several models from DuckDuckGo.",
+      "free_type": "permanent",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://duck.ai",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/duck-ai/"
+    },
+    {
+      "id": "gemini-app",
+      "name": "Gemini app",
+      "category": "chat",
+      "url": "https://gemini.google.com",
+      "summary": "Free Gemini assistant with image generation and limited Deep Research.",
+      "free_type": "permanent",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/gemini-app/"
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "category": "chat",
+      "url": "https://grok.com",
+      "summary": "Free plan with limited messages and image generation.",
+      "free_type": "permanent",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/grok/"
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "category": "chat",
+      "url": "https://www.kimi.com",
+      "summary": "Free chat with Moonshot's Kimi models and long-context reading.",
+      "free_type": "permanent",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.kimi.com",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kimi/"
+    },
+    {
+      "id": "lmarena",
+      "name": "LMArena",
+      "category": "chat",
+      "url": "https://lmarena.ai",
+      "summary": "Free side-by-side chat with many frontier and open models.",
+      "free_type": "permanent",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://lmarena.ai",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/lmarena/"
+    },
+    {
+      "id": "meta-ai",
+      "name": "Meta AI",
+      "category": "chat",
+      "url": "https://www.meta.ai",
+      "summary": "Free assistant on web and Meta apps, including image generation.",
+      "free_type": "permanent",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.meta.ai",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/meta-ai/"
+    },
+    {
+      "id": "microsoft-copilot",
+      "name": "Microsoft Copilot",
+      "category": "chat",
+      "url": "https://copilot.microsoft.com",
+      "summary": "Free assistant with chat, voice and image generation.",
+      "free_type": "permanent",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.masaischool.com/resources/tools/free-ai-image-generators",
+          "note": "Masai free AI image generators, 2026-11-04"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/microsoft-copilot/"
+    },
+    {
+      "id": "le-chat",
+      "name": "Mistral Le Chat",
+      "category": "chat",
+      "url": "https://chat.mistral.ai",
+      "summary": "Free chat with Mistral models.",
+      "free_type": "permanent",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/le-chat/"
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "category": "chat",
+      "url": "https://www.perplexity.ai",
+      "summary": "Free AI search with cited answers and limited Pro searches.",
+      "free_type": "permanent",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.perplexity.ai",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/perplexity/"
+    },
+    {
+      "id": "poe",
+      "name": "Poe",
+      "category": "chat",
+      "url": "https://poe.com",
+      "summary": "Daily free points to chat with many models and bots.",
+      "free_type": "permanent",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://poe.com",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/poe/"
+    },
+    {
+      "id": "qwen-chat",
+      "name": "Qwen Chat",
+      "category": "chat",
+      "url": "https://chat.qwen.ai",
+      "summary": "Free chat with Qwen models, including image and video tools.",
+      "free_type": "permanent",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://chat.qwen.ai",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/qwen-chat/"
+    },
+    {
+      "id": "z-ai-chat",
+      "name": "Z.ai Chat",
+      "category": "chat",
+      "url": "https://chat.z.ai",
+      "summary": "Free chat with GLM models.",
+      "free_type": "permanent",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://chat.z.ai",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/z-ai-chat/"
+    },
+    {
+      "id": "aider",
+      "name": "Aider",
+      "category": "coding",
+      "url": "https://aider.chat",
+      "summary": "Open-source AI pair programming in the terminal; works with free APIs and local models.",
+      "free_type": "open-source",
+      "access": [
+        "cli"
+      ],
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/Aider-AI/aider"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/aider/"
+    },
+    {
+      "id": "amazon-q-developer",
+      "name": "Amazon Q Developer Free",
+      "category": "coding",
+      "url": "https://aws.amazon.com/q/developer/",
+      "summary": "Free tier with a monthly interaction limit using an AWS Builder ID.",
+      "free_type": "permanent",
+      "access": [
+        "ide",
+        "cli"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/amazon-q-developer/"
+    },
+    {
+      "id": "bolt-new",
+      "name": "Bolt.new",
+      "category": "coding",
+      "url": "https://bolt.new",
+      "summary": "Browser-based full-stack app builder with a free token allowance.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/bolt-new/"
+    },
+    {
+      "id": "cline",
+      "name": "Cline",
+      "category": "coding",
+      "url": "https://cline.bot",
+      "summary": "Open-source autonomous VS Code agent; bring your own key, including free APIs.",
+      "free_type": "open-source",
+      "access": [
+        "ide"
+      ],
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/cline/cline"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cline/"
+    },
+    {
+      "id": "continue",
+      "name": "Continue",
+      "category": "coding",
+      "url": "https://github.com/continuedev/continue",
+      "summary": "Community-maintained open-source code assistant for VS Code and JetBrains.",
+      "free_type": "open-source",
+      "access": [
+        "ide"
+      ],
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/continuedev/continue"
+      },
+      "notes": "Company product shut down in 2026; the repository continues under community maintenance.",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/continue/"
+    },
+    {
+      "id": "cursor-hobby",
+      "name": "Cursor Hobby",
+      "category": "coding",
+      "url": "https://cursor.com/pricing",
+      "summary": "Free Hobby plan of the Cursor AI editor with limited agent requests.",
+      "free_type": "permanent",
+      "access": [
+        "ide"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cursor-hobby/"
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI",
+      "category": "coding",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "summary": "Open-source terminal agent with a free Gemini quota for personal Google accounts.",
+      "free_type": "permanent",
+      "access": [
+        "cli"
+      ],
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/google-gemini/gemini-cli"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/gemini-cli/"
+    },
+    {
+      "id": "github-copilot-free",
+      "name": "GitHub Copilot Free",
+      "category": "coding",
+      "url": "https://github.com/features/copilot/plans",
+      "summary": "Free Copilot plan with monthly chat and completion limits.",
+      "free_type": "permanent",
+      "access": [
+        "ide",
+        "cli"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/github-copilot-free/"
+    },
+    {
+      "id": "goose",
+      "name": "Goose",
+      "category": "coding",
+      "url": "https://goose-docs.ai",
+      "summary": "Open-source extensible CLI agent; bring your own key.",
+      "free_type": "open-source",
+      "access": [
+        "cli",
+        "app"
+      ],
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/aaif-goose/goose"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/goose/"
+    },
+    {
+      "id": "jules",
+      "name": "Jules",
+      "category": "coding",
+      "url": "https://jules.google",
+      "summary": "Google's asynchronous coding agent with a daily free task allowance.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/jules/"
+    },
+    {
+      "id": "kilo-code",
+      "name": "Kilo Code",
+      "category": "coding",
+      "url": "https://kilo.ai",
+      "summary": "Open-source VS Code and JetBrains agent with free models through the Kilo Gateway.",
+      "free_type": "open-source",
+      "access": [
+        "ide"
+      ],
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/Kilo-Org/kilocode"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kilo-code/"
+    },
+    {
+      "id": "kiro",
+      "name": "Kiro",
+      "category": "coding",
+      "url": "https://kiro.dev",
+      "summary": "Spec-driven AI IDE with a free tier of monthly credits.",
+      "free_type": "permanent",
+      "access": [
+        "ide",
+        "cli"
+      ],
+      "ninerouterx_id": "kiro",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://kiro.dev",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kiro/"
+    },
+    {
+      "id": "lovable",
+      "name": "Lovable",
+      "category": "coding",
+      "url": "https://lovable.dev",
+      "summary": "AI app builder with daily free credits.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/lovable/"
+    },
+    {
+      "id": "mimo-code",
+      "name": "MiMo Code",
+      "category": "coding",
+      "url": "https://github.com/XiaomiMiMo/MiMo-Code",
+      "summary": "Xiaomi's open-source terminal coding agent.",
+      "free_type": "open-source",
+      "access": [
+        "cli"
+      ],
+      "ninerouterx_id": "mimo-free",
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/XiaomiMiMo/MiMo-Code"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/mimo-code/"
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "category": "coding",
+      "url": "https://opencode.ai",
+      "summary": "Open-source terminal coding agent; free models via OpenCode Zen or bring your own key.",
+      "free_type": "open-source",
+      "access": [
+        "cli"
+      ],
+      "ninerouterx_id": "opencode",
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/sst/opencode"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/opencode/"
+    },
+    {
+      "id": "openhands",
+      "name": "OpenHands",
+      "category": "coding",
+      "url": "https://www.openhands.dev",
+      "summary": "Open-source autonomous software engineering agent; self-hostable.",
+      "free_type": "open-source",
+      "access": [
+        "web",
+        "cli"
+      ],
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/OpenHands/OpenHands"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/openhands/"
+    },
+    {
+      "id": "qoder",
+      "name": "Qoder",
+      "category": "coding",
+      "url": "https://qoder.com",
+      "summary": "AI IDE with free completions and limited chat.",
+      "free_type": "permanent",
+      "access": [
+        "ide"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/qoder/"
+    },
+    {
+      "id": "qwen-code",
+      "name": "Qwen Code",
+      "category": "coding",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "summary": "Open-source terminal coding agent with free Qwen access via Qwen OAuth.",
+      "free_type": "permanent",
+      "access": [
+        "cli"
+      ],
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/QwenLM/qwen-code"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/qwen-code/"
+    },
+    {
+      "id": "roo-code",
+      "name": "Roo Code",
+      "category": "coding",
+      "url": "https://github.com/RooCodeInc/Roo-Code",
+      "summary": "Open-source VS Code agent with modes; bring your own key.",
+      "free_type": "open-source",
+      "access": [
+        "ide"
+      ],
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/RooCodeInc/Roo-Code"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/roo-code/"
+    },
+    {
+      "id": "tabby",
+      "name": "Tabby",
+      "category": "coding",
+      "url": "https://www.tabbyml.com",
+      "summary": "Self-hosted open-source coding assistant.",
+      "free_type": "open-source",
+      "access": [
+        "ide",
+        "self-host"
+      ],
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/TabbyML/tabby"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/tabby/"
+    },
+    {
+      "id": "trae",
+      "name": "Trae",
+      "category": "coding",
+      "url": "https://trae.ai",
+      "summary": "AI IDE with a free plan; available models depend on region.",
+      "free_type": "permanent",
+      "access": [
+        "ide"
+      ],
+      "tos": "caution",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/trae/"
+    },
+    {
+      "id": "v0",
+      "name": "v0 by Vercel",
+      "category": "coding",
+      "url": "https://v0.dev",
+      "summary": "AI UI and app generator with monthly free credits.",
+      "free_type": "credits",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/v0/"
+    },
+    {
+      "id": "warp",
+      "name": "Warp",
+      "category": "coding",
+      "url": "https://www.warp.dev",
+      "summary": "Agentic terminal with monthly free AI credits.",
+      "free_type": "credits",
+      "access": [
+        "app"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/warp/"
+    },
+    {
+      "id": "windsurf-free",
+      "name": "Windsurf Free",
+      "category": "coding",
+      "url": "https://windsurf.com/pricing",
+      "summary": "Free plan with a light quota on premium models.",
+      "free_type": "permanent",
+      "access": [
+        "ide"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+          "note": "free-ai-tools (MIT), 2026 edition"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/windsurf-free/"
+    },
+    {
+      "id": "adobe-firefly",
+      "name": "Adobe Firefly",
+      "category": "image",
+      "url": "https://firefly.adobe.com",
+      "summary": "Monthly free generative credits; designed for commercially safe output.",
+      "free_type": "credits",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.masaischool.com/resources/tools/free-ai-image-generators",
+          "note": "Masai free AI image generators, 2026-11-04"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/adobe-firefly/"
+    },
+    {
+      "id": "canva-ai",
+      "name": "Canva AI image tools",
+      "category": "image",
+      "url": "https://www.canva.com",
+      "summary": "Limited free AI image generation inside Canva.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.masaischool.com/resources/tools/free-ai-image-generators",
+          "note": "Masai free AI image generators, 2026-11-04"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/canva-ai/"
+    },
+    {
+      "id": "chatgpt-images",
+      "name": "ChatGPT images",
+      "category": "image",
+      "url": "https://chatgpt.com",
+      "summary": "Small daily image allowance on the free ChatGPT plan.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.masaischool.com/resources/tools/free-ai-image-generators",
+          "note": "Masai free AI image generators, 2026-11-04"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/chatgpt-images/"
+    },
+    {
+      "id": "comfyui",
+      "name": "ComfyUI",
+      "category": "image",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "summary": "Node-based UI to run image and video models locally.",
+      "free_type": "open-source",
+      "access": [
+        "web"
+      ],
+      "open_source": {
+        "license": "GPL-3.0",
+        "repo": "https://github.com/Comfy-Org/ComfyUI"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/comfyui/"
+    },
+    {
+      "id": "craiyon",
+      "name": "Craiyon",
+      "category": "image",
+      "url": "https://www.craiyon.com",
+      "summary": "No-signup image generator with ads.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://axeetech.com/15-best-free-ai-bot-image-generators/",
+          "note": "AxeeTech free AI image generators 2026"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/craiyon/"
+    },
+    {
+      "id": "dreamina-image",
+      "name": "Dreamina image",
+      "category": "image",
+      "url": "https://dreamina.capcut.com",
+      "summary": "Daily free credits for image generation in CapCut's Dreamina.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/free-ai-video-generators-recurring-credits-vs-trials-2026",
+          "note": "Dreamina comparison, checked 2026-08-27"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/dreamina-image/"
+    },
+    {
+      "id": "flux-open",
+      "name": "FLUX open models",
+      "category": "image",
+      "url": "https://github.com/black-forest-labs/flux2",
+      "summary": "Open-weight image models to run locally; check each model's license.",
+      "free_type": "open-source",
+      "access": [
+        "web"
+      ],
+      "open_source": {
+        "license": "FLUX Non-Commercial / Apache-2.0 (varies by model)",
+        "repo": "https://github.com/black-forest-labs/flux2"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/flux-open/"
+    },
+    {
+      "id": "gemini-image",
+      "name": "Gemini image generation",
+      "category": "image",
+      "url": "https://gemini.google.com",
+      "summary": "Image generation and editing in the free Gemini app.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.masaischool.com/resources/tools/free-ai-image-generators",
+          "note": "Masai free AI image generators, 2026-11-04"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/gemini-image/"
+    },
+    {
+      "id": "ideogram",
+      "name": "Ideogram",
+      "category": "image",
+      "url": "https://ideogram.ai",
+      "summary": "Free plan known for legible text inside images.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.masaischool.com/resources/tools/free-ai-image-generators",
+          "note": "Masai free AI image generators, 2026-11-04"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ideogram/"
+    },
+    {
+      "id": "krea-image",
+      "name": "Krea",
+      "category": "image",
+      "url": "https://www.krea.ai",
+      "summary": "Free plan with daily compute units for image work.",
+      "free_type": "permanent",
+      "limits": "100 compute units/day (image only)",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.krea.ai/blog/best-free-ai-video-generators-in-2026",
+          "note": "Krea blog, free AI video generators 2026"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/krea-image/"
+    },
+    {
+      "id": "leonardo",
+      "name": "Leonardo.Ai",
+      "category": "image",
+      "url": "https://leonardo.ai",
+      "summary": "Daily free tokens for image generation and editing.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://axeetech.com/15-best-free-ai-bot-image-generators/",
+          "note": "AxeeTech free AI image generators 2026"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/leonardo/"
+    },
+    {
+      "id": "microsoft-designer",
+      "name": "Microsoft Designer / Bing Image Creator",
+      "category": "image",
+      "url": "https://designer.microsoft.com",
+      "summary": "Free image generation with a Microsoft account.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://axeetech.com/15-best-free-ai-bot-image-generators/",
+          "note": "AxeeTech free AI image generators 2026"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/microsoft-designer/"
+    },
+    {
+      "id": "perchance",
+      "name": "Perchance AI image generator",
+      "category": "image",
+      "url": "https://perchance.org/ai-image-generator",
+      "summary": "No-signup image generator built on Stable Diffusion variants.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://axeetech.com/15-best-free-ai-bot-image-generators/",
+          "note": "AxeeTech free AI image generators 2026"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/perchance/"
+    },
+    {
+      "id": "pollinations-image",
+      "name": "Pollinations (image)",
+      "category": "image",
+      "url": "https://pollinations.ai",
+      "summary": "Open-source image generation API that works without an API key.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": false,
+        "base_url": null,
+        "keyless": true
+      },
+      "tos": "caution",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/pollinations-image/"
+    },
+    {
+      "id": "z-image",
+      "name": "Z-Image",
+      "category": "image",
+      "url": "https://github.com/Tongyi-MAI/Z-Image",
+      "summary": "Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant.",
+      "free_type": "open-source",
+      "access": [
+        "web"
+      ],
+      "commercial_use": true,
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/Tongyi-MAI/Z-Image"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/z-image/"
+    },
+    {
+      "id": "adobe-express-video",
+      "name": "Adobe Express",
+      "category": "video",
+      "url": "https://www.adobe.com/express/",
+      "summary": "Limited free generative video credits; free output allows commercial use.",
+      "free_type": "credits",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://scrimba.com/articles/free-ai-video-generators-2026/",
+          "note": "Scrimba free AI video generators 2026"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/adobe-express-video/"
+    },
+    {
+      "id": "canva-video",
+      "name": "Canva AI video",
+      "category": "video",
+      "url": "https://www.canva.com",
+      "summary": "Small free AI video allowance; free output allows commercial use.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://scrimba.com/articles/free-ai-video-generators-2026/",
+          "note": "Scrimba free AI video generators 2026"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/canva-video/"
+    },
+    {
+      "id": "dreamina-video",
+      "name": "Dreamina video",
+      "category": "video",
+      "url": "https://dreamina.capcut.com",
+      "summary": "Daily free credits for text-to-video and image-to-video.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/free-ai-video-generators-recurring-credits-vs-trials-2026",
+          "note": "Dreamina comparison, checked 2026-08-27"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/dreamina-video/"
+    },
+    {
+      "id": "google-flow",
+      "name": "Google Flow",
+      "category": "video",
+      "url": "https://labs.google/flow",
+      "summary": "Google's AI filmmaking tool; check the current free allowance.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/free-ai-video-generators-recurring-credits-vs-trials-2026",
+          "note": "Dreamina comparison, checked 2026-08-27"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/google-flow/"
+    },
+    {
+      "id": "hailuo",
+      "name": "Hailuo AI",
+      "category": "video",
+      "url": "https://hailuoai.video",
+      "summary": "One-time welcome credits for new users.",
+      "free_type": "trial",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/free-ai-video-generators-recurring-credits-vs-trials-2026",
+          "note": "Dreamina comparison, checked 2026-08-27"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/hailuo/"
+    },
+    {
+      "id": "kling",
+      "name": "Kling AI",
+      "category": "video",
+      "url": "https://klingai.com",
+      "summary": "Free daily credits for short video generation, with watermark.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/free-ai-video-generators-recurring-credits-vs-trials-2026",
+          "note": "Dreamina comparison, checked 2026-08-27"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kling/"
+    },
+    {
+      "id": "ltx-video",
+      "name": "LTX-Video",
+      "category": "video",
+      "url": "https://github.com/Lightricks/LTX-Video",
+      "summary": "Open-weight real-time video generation model.",
+      "free_type": "open-source",
+      "access": [
+        "self-host"
+      ],
+      "open_source": {
+        "license": "check repository",
+        "repo": "https://github.com/Lightricks/LTX-Video"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/Lightricks/LTX-Video",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ltx-video/"
+    },
+    {
+      "id": "pika",
+      "name": "Pika",
+      "category": "video",
+      "url": "https://pika.art",
+      "summary": "Free plan details conflict between sources; verify before listing.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "notes": "Krea reports 80 monthly credits at 480p; Scrimba reports 0 credits on the free plan.",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://scrimba.com/articles/free-ai-video-generators-2026/",
+          "note": "Scrimba free AI video generators 2026"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/pika/"
+    },
+    {
+      "id": "pixverse",
+      "name": "PixVerse",
+      "category": "video",
+      "url": "https://pixverse.ai",
+      "summary": "Daily credits for effect-driven short videos, reset at 00:00 UTC.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/free-ai-video-generators-recurring-credits-vs-trials-2026",
+          "note": "Dreamina comparison, checked 2026-08-27"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/pixverse/"
+    },
+    {
+      "id": "runway",
+      "name": "Runway",
+      "category": "video",
+      "url": "https://runwayml.com",
+      "summary": "One-time credit balance to test the workspace; not renewable.",
+      "free_type": "trial",
+      "limits": "125 one-time credits",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/free-ai-video-generators-recurring-credits-vs-trials-2026",
+          "note": "Dreamina comparison, checked 2026-08-27"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/runway/"
+    },
+    {
+      "id": "vidu",
+      "name": "Vidu",
+      "category": "video",
+      "url": "https://www.vidu.com",
+      "summary": "Free credits for short AI video clips.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://dreamina.capcut.com/ai-video/free-ai-video-generators-recurring-credits-vs-trials-2026",
+          "note": "Dreamina comparison, checked 2026-08-27"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/vidu/"
+    },
+    {
+      "id": "wan-video",
+      "name": "Wan 2.2",
+      "category": "video",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "summary": "Open-weight video model with no credit cap if you have a capable GPU.",
+      "free_type": "open-source",
+      "access": [
+        "self-host"
+      ],
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/Wan-Video/Wan2.2"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/Wan-Video/Wan2.2",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/wan-video/"
+    },
+    {
+      "id": "chatterbox",
+      "name": "Chatterbox TTS",
+      "category": "audio",
+      "url": "https://github.com/resemble-ai/chatterbox",
+      "summary": "Open-source multilingual TTS with a low-latency Turbo variant.",
+      "free_type": "open-source",
+      "access": [
+        "self-host"
+      ],
+      "commercial_use": true,
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/resemble-ai/chatterbox"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/chatterbox/"
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "category": "audio",
+      "url": "https://elevenlabs.io",
+      "summary": "Monthly free credits for TTS, STT, sound effects, voice design and music; personal use only.",
+      "free_type": "credits",
+      "limits": "10,000 credits/month (about 10 minutes of speech)",
+      "access": [
+        "web"
+      ],
+      "commercial_use": false,
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.datacamp.com/blog/best-free-ai-voice-generator",
+          "note": "DataCamp free AI voice generators, 2026-09-25"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/elevenlabs/"
+    },
+    {
+      "id": "faster-whisper",
+      "name": "faster-whisper",
+      "category": "audio",
+      "url": "https://github.com/SYSTRAN/faster-whisper",
+      "summary": "Faster Whisper transcription with CTranslate2.",
+      "free_type": "open-source",
+      "access": [
+        "self-host"
+      ],
+      "commercial_use": true,
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/SYSTRAN/faster-whisper"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/faster-whisper/"
+    },
+    {
+      "id": "fish-audio",
+      "name": "Fish Audio",
+      "category": "audio",
+      "url": "https://fish.audio",
+      "summary": "TTS and voice cloning with a free tier.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "ninerouterx_id": "fish-audio",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md",
+          "note": "9RouterX free-tier catalog, curated 2026-11-30"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/fish-audio/"
+    },
+    {
+      "id": "google-flow-music",
+      "name": "Google Flow Music",
+      "category": "audio",
+      "url": "https://labs.google",
+      "summary": "Free music generation with downloads and stems.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.datacamp.com/blog/best-free-ai-music-generators",
+          "note": "DataCamp free AI music generators, 2026"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/google-flow-music/"
+    },
+    {
+      "id": "neutts",
+      "name": "NeuTTS",
+      "category": "audio",
+      "url": "https://github.com/neuphonic/neutts",
+      "summary": "On-device TTS with instant voice cloning, quantized for CPU.",
+      "free_type": "open-source",
+      "access": [
+        "self-host"
+      ],
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/neuphonic/neutts"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/neutts/"
+    },
+    {
+      "id": "orpheus-tts",
+      "name": "Orpheus TTS",
+      "category": "audio",
+      "url": "https://github.com/canopyai/Orpheus-TTS",
+      "summary": "Open TTS with zero-shot voice cloning and emotion tags.",
+      "free_type": "open-source",
+      "access": [
+        "self-host"
+      ],
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/canopyai/Orpheus-TTS"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/orpheus-tts/"
+    },
+    {
+      "id": "qwen3-tts",
+      "name": "Qwen3-TTS",
+      "category": "audio",
+      "url": "https://github.com/QwenLM/Qwen3-TTS",
+      "summary": "Open TTS with voice cloning and design across 10 languages.",
+      "free_type": "open-source",
+      "access": [
+        "self-host"
+      ],
+      "commercial_use": true,
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/QwenLM/Qwen3-TTS"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/qwen3-tts/"
+    },
+    {
+      "id": "suno",
+      "name": "Suno",
+      "category": "audio",
+      "url": "https://suno.com",
+      "summary": "Daily free credits for full songs with vocals; downloads are capped and non-commercial.",
+      "free_type": "permanent",
+      "limits": "50 credits/day, 7 lifetime downloads",
+      "access": [
+        "web"
+      ],
+      "commercial_use": false,
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://dupple.com/learn/is-suno-free",
+          "note": "Dupple, Is Suno free, 2026-10-10"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/suno/"
+    },
+    {
+      "id": "ttsmaker",
+      "name": "TTSMaker",
+      "category": "audio",
+      "url": "https://ttsmaker.com",
+      "summary": "Free online text-to-speech tool.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.datacamp.com/blog/best-free-ai-voice-generator",
+          "note": "DataCamp free AI voice generators, 2026-09-25"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ttsmaker/"
+    },
+    {
+      "id": "whisper",
+      "name": "Whisper",
+      "category": "audio",
+      "url": "https://github.com/openai/whisper",
+      "summary": "Open-source speech recognition model to run locally.",
+      "free_type": "open-source",
+      "access": [
+        "self-host"
+      ],
+      "commercial_use": true,
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/openai/whisper"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/openai/whisper",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/whisper/"
+    },
+    {
+      "id": "chroma",
+      "name": "Chroma",
+      "category": "embeddings-rag",
+      "url": "https://github.com/chroma-core/chroma",
+      "summary": "Open-source embedding database to run locally.",
+      "free_type": "open-source",
+      "access": [
+        "self-host"
+      ],
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/chroma-core/chroma"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/chroma-core/chroma",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/chroma/"
+    },
+    {
+      "id": "gemini-embedding",
+      "name": "Gemini embeddings",
+      "category": "embeddings-rag",
+      "url": "https://ai.google.dev/gemini-api/docs/embeddings",
+      "summary": "Embedding models included in the Gemini API free tier.",
+      "free_type": "permanent",
+      "access": [
+        "api"
+      ],
+      "ninerouterx_id": "gemini",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://ai.google.dev/gemini-api/docs/embeddings",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/gemini-embedding/"
+    },
+    {
+      "id": "jina-embeddings",
+      "name": "Jina AI Embeddings and Reranker",
+      "category": "embeddings-rag",
+      "url": "https://jina.ai",
+      "summary": "Free token grant for new API keys across embeddings, reranker and reader.",
+      "free_type": "trial",
+      "access": [
+        "api"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://jina.ai",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/jina-embeddings/"
+    },
+    {
+      "id": "mongodb-atlas",
+      "name": "MongoDB Atlas Vector Search",
+      "category": "embeddings-rag",
+      "url": "https://www.mongodb.com/atlas",
+      "summary": "Free cluster tier that includes vector search.",
+      "free_type": "permanent",
+      "access": [
+        "api"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.mongodb.com/atlas",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/mongodb-atlas/"
+    },
+    {
+      "id": "nomic-embed",
+      "name": "Nomic Embed",
+      "category": "embeddings-rag",
+      "url": "https://huggingface.co/nomic-ai",
+      "summary": "Open-weight embedding models to run locally.",
+      "free_type": "open-source",
+      "access": [
+        "self-host"
+      ],
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://huggingface.co/nomic-ai"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/nomic-ai",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/nomic-embed/"
+    },
+    {
+      "id": "pinecone",
+      "name": "Pinecone Starter",
+      "category": "embeddings-rag",
+      "url": "https://www.pinecone.io",
+      "summary": "Free Starter plan for a serverless vector index.",
+      "free_type": "permanent",
+      "access": [
+        "api"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.pinecone.io",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/pinecone/"
+    },
+    {
+      "id": "qdrant-cloud",
+      "name": "Qdrant Cloud",
+      "category": "embeddings-rag",
+      "url": "https://qdrant.tech",
+      "summary": "Free managed vector database cluster.",
+      "free_type": "permanent",
+      "access": [
+        "api"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://qdrant.tech",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/qdrant-cloud/"
+    },
+    {
+      "id": "supabase-pgvector",
+      "name": "Supabase (pgvector)",
+      "category": "embeddings-rag",
+      "url": "https://supabase.com",
+      "summary": "Free Postgres project with the pgvector extension.",
+      "free_type": "permanent",
+      "access": [
+        "api"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://supabase.com",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/supabase-pgvector/"
+    },
+    {
+      "id": "voyage-ai",
+      "name": "Voyage AI",
+      "category": "embeddings-rag",
+      "url": "https://www.voyageai.com",
+      "summary": "Free token allowance on embedding and rerank models.",
+      "free_type": "permanent",
+      "access": [
+        "api"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.voyageai.com",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/voyage-ai/"
+    },
+    {
+      "id": "zilliz-cloud",
+      "name": "Zilliz Cloud",
+      "category": "embeddings-rag",
+      "url": "https://zilliz.com",
+      "summary": "Free managed Milvus tier.",
+      "free_type": "permanent",
+      "access": [
+        "api"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://zilliz.com",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/zilliz-cloud/"
+    },
+    {
+      "id": "google-colab",
+      "name": "Google Colab",
+      "category": "gpu-notebooks",
+      "url": "https://colab.research.google.com",
+      "summary": "Free notebooks with a T4-class GPU when available; quota is dynamic.",
+      "free_type": "permanent",
+      "limits": "Dynamic, roughly 10-15 GPU hours/week, not guaranteed",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://amitpandeytiktok.github.io/awesome-free-compute-2026/compute.html",
+          "note": "Awesome Free Compute 2026"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/google-colab/"
+    },
+    {
+      "id": "hf-zerogpu",
+      "name": "Hugging Face ZeroGPU Spaces",
+      "category": "gpu-notebooks",
+      "url": "https://huggingface.co/spaces",
+      "summary": "Short GPU bursts for inference demos in Spaces.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://gpuperhour.com/blog/free-cloud-gpus-and-credits",
+          "note": "gpuperhour free cloud GPUs, 2026-09-21"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/hf-zerogpu/"
+    },
+    {
+      "id": "intel-tiber",
+      "name": "Intel Tiber AI Cloud",
+      "category": "gpu-notebooks",
+      "url": "https://ai.cloud.intel.com",
+      "summary": "Free access to Intel Gaudi and Max hardware; CUDA-only code needs porting.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://gpuperhour.com/blog/free-cloud-gpus-and-credits",
+          "note": "gpuperhour free cloud GPUs, 2026-09-21"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/intel-tiber/"
+    },
+    {
+      "id": "kaggle-notebooks",
+      "name": "Kaggle Notebooks",
+      "category": "gpu-notebooks",
+      "url": "https://www.kaggle.com/code",
+      "summary": "Predictable weekly free GPU quota, no credit card.",
+      "free_type": "permanent",
+      "limits": "About 30 GPU hours/week, 12 hours per session",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": true
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.spheron.network/blog/google-colab-alternatives-8-gpu-clouds-compared-2026/",
+          "note": "Spheron Colab alternatives 2026"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kaggle-notebooks/"
+    },
+    {
+      "id": "lightning-ai",
+      "name": "Lightning AI Studio",
+      "category": "gpu-notebooks",
+      "url": "https://lightning.ai",
+      "summary": "Persistent cloud IDE with monthly free credits.",
+      "free_type": "credits",
+      "limits": "15 credits/month (about 22 T4 hours)",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": true
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.spheron.network/blog/google-colab-alternatives-8-gpu-clouds-compared-2026/",
+          "note": "Spheron Colab alternatives 2026"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/lightning-ai/"
+    },
+    {
+      "id": "modal",
+      "name": "Modal",
+      "category": "gpu-notebooks",
+      "url": "https://modal.com",
+      "summary": "Monthly free credits for serverless GPU compute.",
+      "free_type": "credits",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://gpuperhour.com/blog/free-cloud-gpus-and-credits",
+          "note": "gpuperhour free cloud GPUs, 2026-09-21"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/modal/"
+    },
+    {
+      "id": "saturn-cloud",
+      "name": "Saturn Cloud Hosted Free",
+      "category": "gpu-notebooks",
+      "url": "https://saturncloud.io",
+      "summary": "Hosted free notebook tier.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://gpuperhour.com/blog/free-cloud-gpus-and-credits",
+          "note": "gpuperhour free cloud GPUs, 2026-09-21"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/saturn-cloud/"
+    },
+    {
+      "id": "aws-activate",
+      "name": "AWS Activate",
+      "category": "credits",
+      "url": "https://aws.amazon.com/activate/",
+      "summary": "AWS credits for eligible startups.",
+      "free_type": "credits",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null,
+        "other": "Eligibility review"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://aws.amazon.com/activate/",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/aws-activate/"
+    },
+    {
+      "id": "cloudflare-startups",
+      "name": "Cloudflare for Startups",
+      "category": "credits",
+      "url": "https://www.cloudflare.com/forstartups/",
+      "summary": "Cloudflare credits for eligible startups.",
+      "free_type": "credits",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null,
+        "other": "Eligibility review"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.cloudflare.com/forstartups/",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cloudflare-startups/"
+    },
+    {
+      "id": "github-student-pack",
+      "name": "GitHub Student Developer Pack",
+      "category": "credits",
+      "url": "https://education.github.com/pack",
+      "summary": "Free developer tools for verified students, including Copilot access.",
+      "free_type": "credits",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null,
+        "other": "Eligibility review"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://education.github.com/pack",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/github-student-pack/"
+    },
+    {
+      "id": "google-for-startups-cloud",
+      "name": "Google for Startups Cloud Program",
+      "category": "credits",
+      "url": "https://cloud.google.com/startup",
+      "summary": "Cloud and AI credits for eligible startups.",
+      "free_type": "credits",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null,
+        "other": "Eligibility review"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://cloud.google.com/startup",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/google-for-startups-cloud/"
+    },
+    {
+      "id": "microsoft-for-startups",
+      "name": "Microsoft for Startups",
+      "category": "credits",
+      "url": "https://www.microsoft.com/startups",
+      "summary": "Azure credits and tools for eligible startups.",
+      "free_type": "credits",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null,
+        "other": "Eligibility review"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.microsoft.com/startups",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/microsoft-for-startups/"
+    },
+    {
+      "id": "nvidia-inception",
+      "name": "NVIDIA Inception",
+      "category": "credits",
+      "url": "https://www.nvidia.com/en-us/startups/",
+      "summary": "Free startup program with technical and partner benefits.",
+      "free_type": "credits",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null,
+        "other": "Eligibility review"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.nvidia.com/en-us/startups/",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/nvidia-inception/"
+    },
+    {
+      "id": "anythingllm",
+      "name": "AnythingLLM",
+      "category": "local",
+      "url": "https://anythingllm.com",
+      "summary": "All-in-one desktop app for chatting with documents and models.",
+      "free_type": "open-source",
+      "access": [
+        "self-host",
+        "app"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/Mintplex-Labs/anything-llm"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/anythingllm/"
+    },
+    {
+      "id": "jan",
+      "name": "Jan",
+      "category": "local",
+      "url": "https://jan.ai",
+      "summary": "Open-source offline ChatGPT alternative.",
+      "free_type": "open-source",
+      "access": [
+        "self-host",
+        "app"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "open_source": {
+        "license": "check repository",
+        "repo": "https://github.com/janhq/jan"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/jan/"
+    },
+    {
+      "id": "koboldcpp",
+      "name": "KoboldCpp",
+      "category": "local",
+      "url": "https://github.com/LostRuins/koboldcpp",
+      "summary": "Single-file local runner for GGUF models with a writing UI.",
+      "free_type": "open-source",
+      "access": [
+        "self-host",
+        "app"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "open_source": {
+        "license": "AGPL-3.0",
+        "repo": "https://github.com/LostRuins/koboldcpp"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/koboldcpp/"
+    },
+    {
+      "id": "librechat",
+      "name": "LibreChat",
+      "category": "local",
+      "url": "https://www.librechat.ai",
+      "summary": "Open-source multi-provider chat UI with RAG and agents.",
+      "free_type": "open-source",
+      "access": [
+        "self-host",
+        "app"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/LibreChat-AI/LibreChat"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/librechat/"
+    },
+    {
+      "id": "llama-cpp",
+      "name": "llama.cpp",
+      "category": "local",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "summary": "C/C++ inference for GGUF models on CPU and GPU.",
+      "free_type": "open-source",
+      "access": [
+        "self-host",
+        "app"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/ggml-org/llama.cpp"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/llama-cpp/"
+    },
+    {
+      "id": "llamafile",
+      "name": "llamafile",
+      "category": "local",
+      "url": "https://github.com/mozilla-ai/llamafile",
+      "summary": "Run a model as a single executable file.",
+      "free_type": "open-source",
+      "access": [
+        "self-host",
+        "app"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/mozilla-ai/llamafile"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/llamafile/"
+    },
+    {
+      "id": "lm-studio",
+      "name": "LM Studio",
+      "category": "local",
+      "url": "https://lmstudio.ai",
+      "summary": "Desktop app to discover, download and run local models.",
+      "free_type": "open-source",
+      "access": [
+        "self-host",
+        "app"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "open_source": {
+        "license": "Proprietary (free)"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/lm-studio/"
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "category": "local",
+      "url": "https://ollama.com",
+      "summary": "Run open models locally with one command; also offers a free cloud plan.",
+      "free_type": "open-source",
+      "access": [
+        "self-host",
+        "app"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/ollama/ollama"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ollama/"
+    },
+    {
+      "id": "open-webui",
+      "name": "Open WebUI",
+      "category": "local",
+      "url": "https://openwebui.com",
+      "summary": "Self-hosted chat UI for Ollama and OpenAI-compatible backends.",
+      "free_type": "open-source",
+      "access": [
+        "self-host",
+        "app"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "open_source": {
+        "license": "check repository",
+        "repo": "https://github.com/open-webui/open-webui"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/open-webui/"
+    },
+    {
+      "id": "vllm",
+      "name": "vLLM",
+      "category": "local",
+      "url": "https://github.com/vllm-project/vllm",
+      "summary": "High-throughput serving engine for open models.",
+      "free_type": "open-source",
+      "access": [
+        "self-host",
+        "app"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/vllm-project/vllm"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/vllm/"
+    },
+    {
+      "id": "activepieces",
+      "name": "Activepieces",
+      "category": "agents",
+      "url": "https://www.activepieces.com",
+      "summary": "Open-source automation with AI agents and MCP support.",
+      "free_type": "open-source",
+      "access": [
+        "self-host",
+        "web"
+      ],
+      "open_source": {
+        "license": "MIT (community edition)",
+        "repo": "https://github.com/activepieces/activepieces"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/activepieces/"
+    },
+    {
+      "id": "browser-use",
+      "name": "Browser Use",
+      "category": "agents",
+      "url": "https://browser-use.com",
+      "summary": "Open-source library that lets AI agents control a browser.",
+      "free_type": "open-source",
+      "access": [
+        "self-host",
+        "web"
+      ],
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/browser-use/browser-use"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/browser-use/"
+    },
+    {
+      "id": "crewai",
+      "name": "CrewAI",
+      "category": "agents",
+      "url": "https://www.crewai.com",
+      "summary": "Framework for multi-agent orchestration.",
+      "free_type": "open-source",
+      "access": [
+        "self-host",
+        "web"
+      ],
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/crewAIInc/crewAI"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/crewai/"
+    },
+    {
+      "id": "dify",
+      "name": "Dify",
+      "category": "agents",
+      "url": "https://dify.ai",
+      "summary": "Open-source LLM app and agent builder; free to self-host.",
+      "free_type": "open-source",
+      "access": [
+        "self-host",
+        "web"
+      ],
+      "open_source": {
+        "license": "Dify Open Source License",
+        "repo": "https://github.com/langgenius/dify"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/dify/"
+    },
+    {
+      "id": "flowise",
+      "name": "Flowise",
+      "category": "agents",
+      "url": "https://flowiseai.com",
+      "summary": "Drag-and-drop builder for LLM flows and agents.",
+      "free_type": "open-source",
+      "access": [
+        "self-host",
+        "web"
+      ],
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/FlowiseAI/Flowise"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/flowise/"
+    },
+    {
+      "id": "langflow",
+      "name": "Langflow",
+      "category": "agents",
+      "url": "https://www.langflow.org",
+      "summary": "Visual builder for agents and RAG apps.",
+      "free_type": "open-source",
+      "access": [
+        "self-host",
+        "web"
+      ],
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/langflow-ai/langflow"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/langflow/"
+    },
+    {
+      "id": "n8n",
+      "name": "n8n",
+      "category": "agents",
+      "url": "https://n8n.io",
+      "summary": "Workflow automation with AI nodes; free to self-host.",
+      "free_type": "open-source",
+      "access": [
+        "self-host",
+        "web"
+      ],
+      "open_source": {
+        "license": "Sustainable Use License",
+        "repo": "https://github.com/n8n-io/n8n"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/n8n/"
+    },
+    {
+      "id": "cloudflare-workers",
+      "name": "Cloudflare Workers",
+      "category": "hosting",
+      "url": "https://workers.cloudflare.com",
+      "summary": "Free serverless tier that pairs with Workers AI.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://workers.cloudflare.com",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cloudflare-workers/"
+    },
+    {
+      "id": "deno-deploy",
+      "name": "Deno Deploy",
+      "category": "hosting",
+      "url": "https://deno.com/deploy",
+      "summary": "Free tier for edge JavaScript and TypeScript apps.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://deno.com/deploy",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/deno-deploy/"
+    },
+    {
+      "id": "hf-spaces",
+      "name": "Hugging Face Spaces",
+      "category": "hosting",
+      "url": "https://huggingface.co/spaces",
+      "summary": "Free hosting for Gradio and Streamlit AI demos on CPU.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/spaces",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/hf-spaces/"
+    },
+    {
+      "id": "netlify-free",
+      "name": "Netlify Free",
+      "category": "hosting",
+      "url": "https://www.netlify.com/pricing/",
+      "summary": "Free plan for static sites and serverless functions.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.netlify.com/pricing/",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/netlify-free/"
+    },
+    {
+      "id": "streamlit-cloud",
+      "name": "Streamlit Community Cloud",
+      "category": "hosting",
+      "url": "https://streamlit.io/cloud",
+      "summary": "Free hosting for public Streamlit apps.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://streamlit.io/cloud",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/streamlit-cloud/"
+    },
+    {
+      "id": "vercel-hobby",
+      "name": "Vercel Hobby",
+      "category": "hosting",
+      "url": "https://vercel.com/pricing",
+      "summary": "Free plan for personal, non-commercial projects.",
+      "free_type": "permanent",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://vercel.com/pricing",
+          "note": "Maintainer lead; read the provider's own page before setting status"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/vercel-hobby/"
+    },
+    {
+      "id": "9routerx",
+      "name": "9RouterX",
+      "category": "gateways",
+      "url": "https://github.com/yanstd888/9routerx",
+      "summary": "Single Go binary AI gateway with 3-tier failover and a built-in free model catalog.",
+      "free_type": "open-source",
+      "access": [
+        "self-host"
+      ],
+      "open_source": {
+        "license": "check repository",
+        "repo": "https://github.com/yanstd888/9routerx"
+      },
+      "affiliation": "maintainer",
+      "notes": "Maintained by the same team as this list.",
+      "tos": "ok",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/9routerx/"
+    },
+    {
+      "id": "bifrost",
+      "name": "Bifrost",
+      "category": "gateways",
+      "url": "https://github.com/maximhq/bifrost",
+      "summary": "High-performance open-source LLM gateway.",
+      "free_type": "open-source",
+      "access": [
+        "self-host"
+      ],
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/maximhq/bifrost"
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/bifrost/"
+    },
+    {
+      "id": "freellmapi",
+      "name": "FreeLLMAPI",
+      "category": "gateways",
+      "url": "https://github.com/tashfeenahmed/freellmapi",
+      "summary": "Proxy that stacks free LLM tiers behind one OpenAI-compatible endpoint.",
+      "free_type": "open-source",
+      "access": [
+        "self-host"
+      ],
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/tashfeenahmed/freellmapi"
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/freellmapi/"
+    },
+    {
+      "id": "litellm",
+      "name": "LiteLLM",
+      "category": "gateways",
+      "url": "https://github.com/BerriAI/litellm",
+      "summary": "Python proxy and SDK unifying 100+ LLM APIs.",
+      "free_type": "open-source",
+      "access": [
+        "self-host"
+      ],
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/BerriAI/litellm"
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/litellm/"
+    },
+    {
+      "id": "omniroute",
+      "name": "OmniRoute",
+      "category": "gateways",
+      "url": "https://github.com/diegosouzapw/OmniRoute",
+      "summary": "Full-stack AI gateway with a large provider catalog, many of them free.",
+      "free_type": "open-source",
+      "access": [
+        "self-host"
+      ],
+      "open_source": {
+        "license": "check repository",
+        "repo": "https://github.com/diegosouzapw/OmniRoute"
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/omniroute/"
+    },
+    {
+      "id": "portkey-gateway",
+      "name": "Portkey AI Gateway",
+      "category": "gateways",
+      "url": "https://github.com/Portkey-AI/gateway",
+      "summary": "Open-source routing and guardrails gateway.",
+      "free_type": "open-source",
+      "access": [
+        "self-host"
+      ],
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/Portkey-AI/gateway"
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/12britz/awesome-free-models",
+          "note": "awesome-free-models (CC0), last checked 2026-12-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/portkey-gateway/"
+    }
+  ],
+  "graveyard": [
+    {
+      "name": "Sora (OpenAI)",
+      "ended": "2026-04-26",
+      "what": "Web and app shut down; API shut down on 2026-09-24.",
+      "source": "https://scrimba.com/articles/free-ai-video-generators-2026/"
+    },
+    {
+      "name": "Luma Dream Machine free plan",
+      "ended": null,
+      "what": "Pricing page lists no free plan, paid plans only.",
+      "source": "https://scrimba.com/articles/free-ai-video-generators-2026/"
+    },
+    {
+      "name": "Amazon SageMaker Studio Lab",
+      "ended": "2026-07-30",
+      "what": "Closed to new sign-ups; existing users keep access.",
+      "source": "https://www.thundercompute.com/blog/google-colab-alternatives"
+    },
+    {
+      "name": "Sourcegraph Cody Free",
+      "ended": "2025-07",
+      "what": "Standalone free tier for individuals discontinued.",
+      "source": "https://github.com/12britz/awesome-free-models"
+    },
+    {
+      "name": "Continue (hosted product)",
+      "ended": "2026-07-15",
+      "what": "Hosted product shut down after acquisition; the open-source repo continues under the community.",
+      "source": "https://github.com/12britz/awesome-free-models"
+    }
+  ]
+}

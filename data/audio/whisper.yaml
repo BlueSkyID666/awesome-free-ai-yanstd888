@@ -1,0 +1,20 @@
+id: whisper
+name: Whisper
+category: audio
+url: https://github.com/openai/whisper
+summary: Open-source speech recognition model to run locally.
+free_type: open-source
+access:
+- self-host
+commercial_use: true
+open_source:
+  license: MIT
+  repo: https://github.com/openai/whisper
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/openai/whisper
+  note: Maintainer lead; read the provider's own page before setting status

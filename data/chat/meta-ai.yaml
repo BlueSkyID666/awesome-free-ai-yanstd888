@@ -1,0 +1,21 @@
+id: meta-ai
+name: Meta AI
+category: chat
+url: https://www.meta.ai
+summary: Free assistant on web and Meta apps, including image generation.
+free_type: permanent
+access:
+- web
+- app
+requires:
+  account: true
+  credit_card: null
+  phone: null
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://www.meta.ai
+  note: Maintainer lead; read the provider's own page before setting status

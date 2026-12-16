@@ -1,0 +1,19 @@
+id: chroma
+name: Chroma
+category: embeddings-rag
+url: https://github.com/chroma-core/chroma
+summary: Open-source embedding database to run locally.
+free_type: open-source
+access:
+- self-host
+open_source:
+  license: Apache-2.0
+  repo: https://github.com/chroma-core/chroma
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/chroma-core/chroma
+  note: Maintainer lead; read the provider's own page before setting status

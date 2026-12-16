@@ -1,0 +1,16 @@
+id: trae
+name: Trae
+category: coding
+url: https://trae.ai
+summary: AI IDE with a free plan; available models depend on region.
+free_type: permanent
+access:
+- ide
+tos: caution
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/ShaikhWarsi/free-ai-tools
+  note: free-ai-tools (MIT), 2026 edition

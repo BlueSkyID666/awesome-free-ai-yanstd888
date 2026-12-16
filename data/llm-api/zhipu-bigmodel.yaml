@@ -1,0 +1,26 @@
+id: zhipu-bigmodel
+name: Z.AI / Zhipu Open Platform
+category: llm-api
+url: https://open.bigmodel.cn
+summary: Permanent free GLM Flash models on the open platform.
+free_type: permanent
+signup_url: https://open.bigmodel.cn/usercenter/apikeys
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://open.bigmodel.cn/api/paas/v4
+  keyless: false
+ninerouterx_id: zai
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/mnfst/awesome-free-llm-apis
+  note: awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15

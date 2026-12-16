@@ -1,0 +1,20 @@
+id: tabby
+name: Tabby
+category: coding
+url: https://www.tabbyml.com
+summary: Self-hosted open-source coding assistant.
+free_type: open-source
+access:
+- ide
+- self-host
+open_source:
+  license: Apache-2.0
+  repo: https://github.com/TabbyML/tabby
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/12britz/awesome-free-models
+  note: awesome-free-models (CC0), last checked 2026-12-02

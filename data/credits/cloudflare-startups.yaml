@@ -1,0 +1,21 @@
+id: cloudflare-startups
+name: Cloudflare for Startups
+category: credits
+url: https://www.cloudflare.com/forstartups/
+summary: Cloudflare credits for eligible startups.
+free_type: credits
+access:
+- web
+requires:
+  account: true
+  credit_card: null
+  phone: null
+  other: Eligibility review
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://www.cloudflare.com/forstartups/
+  note: Maintainer lead; read the provider's own page before setting status

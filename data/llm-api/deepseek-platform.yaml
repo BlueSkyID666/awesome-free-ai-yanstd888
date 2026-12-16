@@ -1,0 +1,21 @@
+id: deepseek-platform
+name: DeepSeek Platform
+category: llm-api
+url: https://platform.deepseek.com
+summary: Low-cost DeepSeek API; check whether a signup grant is currently offered.
+free_type: trial
+access:
+- api
+api:
+  openai_compatible: true
+  base_url: https://api.deepseek.com/v1
+  keyless: false
+ninerouterx_id: deepseek
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md
+  note: 9RouterX free-tier catalog, curated 2026-11-30

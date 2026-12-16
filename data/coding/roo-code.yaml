@@ -1,0 +1,19 @@
+id: roo-code
+name: Roo Code
+category: coding
+url: https://github.com/RooCodeInc/Roo-Code
+summary: Open-source VS Code agent with modes; bring your own key.
+free_type: open-source
+access:
+- ide
+open_source:
+  license: Apache-2.0
+  repo: https://github.com/RooCodeInc/Roo-Code
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/ShaikhWarsi/free-ai-tools
+  note: free-ai-tools (MIT), 2026 edition

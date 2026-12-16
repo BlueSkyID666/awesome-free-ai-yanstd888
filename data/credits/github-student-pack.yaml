@@ -1,0 +1,21 @@
+id: github-student-pack
+name: GitHub Student Developer Pack
+category: credits
+url: https://education.github.com/pack
+summary: Free developer tools for verified students, including Copilot access.
+free_type: credits
+access:
+- web
+requires:
+  account: true
+  credit_card: null
+  phone: null
+  other: Eligibility review
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://education.github.com/pack
+  note: Maintainer lead; read the provider's own page before setting status

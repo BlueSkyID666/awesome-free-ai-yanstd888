@@ -1,0 +1,22 @@
+id: alibaba-model-studio
+name: Alibaba Cloud Model Studio
+category: llm-api
+url: https://bailian.console.alibabacloud.com
+summary: Free token quota per Qwen model for new accounts.
+free_type: trial
+limits: 1M tokens per model, 90 days
+access:
+- api
+api:
+  openai_compatible: true
+  base_url: https://dashscope-intl.aliyuncs.com/compatible-mode/v1
+  keyless: false
+ninerouterx_id: alibaba
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/ShaikhWarsi/free-ai-tools
+  note: free-ai-tools (MIT), 2026 edition

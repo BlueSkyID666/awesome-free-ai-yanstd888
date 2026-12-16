@@ -1,0 +1,20 @@
+id: goose
+name: Goose
+category: coding
+url: https://goose-docs.ai
+summary: Open-source extensible CLI agent; bring your own key.
+free_type: open-source
+access:
+- cli
+- app
+open_source:
+  license: Apache-2.0
+  repo: https://github.com/aaif-goose/goose
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/12britz/awesome-free-models
+  note: awesome-free-models (CC0), last checked 2026-12-02

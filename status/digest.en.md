@@ -1,0 +1,178 @@
+## Free AI this week (2026-12-16)
+
+### New
+
+- [9RouterX](https://yanstd888.github.io/awesome-free-ai/s/9routerx/): Single Go binary AI gateway with 3-tier failover and a built-in free model catalog.
+- [Activepieces](https://yanstd888.github.io/awesome-free-ai/s/activepieces/): Open-source automation with AI agents and MCP support.
+- [Adobe Express](https://yanstd888.github.io/awesome-free-ai/s/adobe-express-video/): Limited free generative video credits; free output allows commercial use.
+- [Adobe Firefly](https://yanstd888.github.io/awesome-free-ai/s/adobe-firefly/): Monthly free generative credits; designed for commercially safe output.
+- [AI21 Studio](https://yanstd888.github.io/awesome-free-ai/s/ai21/): Trial credit for the Jamba model family. ($10 credit, 3 months)
+- [Aider](https://yanstd888.github.io/awesome-free-ai/s/aider/): Open-source AI pair programming in the terminal; works with free APIs and local models.
+- [Aion Labs](https://yanstd888.github.io/awesome-free-ai/s/aion-labs/): Permanent free tier for Aion models, focused on roleplay and storytelling. (15 RPM, 20K tokens/day)
+- [Alibaba Cloud Model Studio](https://yanstd888.github.io/awesome-free-ai/s/alibaba-model-studio/): Free token quota per Qwen model for new accounts. (1M tokens per model, 90 days)
+- [Amazon Q Developer Free](https://yanstd888.github.io/awesome-free-ai/s/amazon-q-developer/): Free tier with a monthly interaction limit using an AWS Builder ID.
+- [AnythingLLM](https://yanstd888.github.io/awesome-free-ai/s/anythingllm/): All-in-one desktop app for chatting with documents and models.
+- [AWS Activate](https://yanstd888.github.io/awesome-free-ai/s/aws-activate/): AWS credits for eligible startups.
+- [AxForge](https://yanstd888.github.io/awesome-free-ai/s/axforge/): Free monthly token allowance on open models hosted in the EU. (3M tokens every 30 days, shared across models)
+- [Baseten](https://yanstd888.github.io/awesome-free-ai/s/baseten/): Signup credit billed by compute time. ($30 credit)
+- [Bifrost](https://yanstd888.github.io/awesome-free-ai/s/bifrost/): High-performance open-source LLM gateway.
+- [Bolt.new](https://yanstd888.github.io/awesome-free-ai/s/bolt-new/): Browser-based full-stack app builder with a free token allowance.
+- [Browser Use](https://yanstd888.github.io/awesome-free-ai/s/browser-use/): Open-source library that lets AI agents control a browser.
+- [Canva AI image tools](https://yanstd888.github.io/awesome-free-ai/s/canva-ai/): Limited free AI image generation inside Canva.
+- [Canva AI video](https://yanstd888.github.io/awesome-free-ai/s/canva-video/): Small free AI video allowance; free output allows commercial use.
+- [Cerebras Inference](https://yanstd888.github.io/awesome-free-ai/s/cerebras/): Very fast inference with a token-denominated daily free cap. (About 1M tokens/day at 30 RPM / 60K TPM)
+- [ChatGPT](https://yanstd888.github.io/awesome-free-ai/s/chatgpt/): Free plan with a capped number of messages on OpenAI's default model.
+- [ChatGPT images](https://yanstd888.github.io/awesome-free-ai/s/chatgpt-images/): Small daily image allowance on the free ChatGPT plan.
+- [Chatterbox TTS](https://yanstd888.github.io/awesome-free-ai/s/chatterbox/): Open-source multilingual TTS with a low-latency Turbo variant.
+- [Chroma](https://yanstd888.github.io/awesome-free-ai/s/chroma/): Open-source embedding database to run locally.
+- [Chutes AI](https://yanstd888.github.io/awesome-free-ai/s/chutes/): Community GPU-powered inference with free access on some models.
+- [Claude](https://yanstd888.github.io/awesome-free-ai/s/claude/): Free plan with daily usage limits on Anthropic's Claude models.
+- [Cline](https://yanstd888.github.io/awesome-free-ai/s/cline/): Open-source autonomous VS Code agent; bring your own key, including free APIs.
+- [Cloudflare for Startups](https://yanstd888.github.io/awesome-free-ai/s/cloudflare-startups/): Cloudflare credits for eligible startups.
+- [Cloudflare Workers](https://yanstd888.github.io/awesome-free-ai/s/cloudflare-workers/): Free serverless tier that pairs with Workers AI.
+- [Cloudflare Workers AI](https://yanstd888.github.io/awesome-free-ai/s/cloudflare-workers-ai/): Daily free neuron allowance across 60+ models, text, image and speech. (10,000 neurons/day)
+- [Cohere](https://yanstd888.github.io/awesome-free-ai/s/cohere/): Trial API key for Command, Embed and Rerank models. (1,000 API calls/month)
+- [ComfyUI](https://yanstd888.github.io/awesome-free-ai/s/comfyui/): Node-based UI to run image and video models locally.
+- [Continue](https://yanstd888.github.io/awesome-free-ai/s/continue/): Community-maintained open-source code assistant for VS Code and JetBrains.
+- [Craiyon](https://yanstd888.github.io/awesome-free-ai/s/craiyon/): No-signup image generator with ads.
+- [CrewAI](https://yanstd888.github.io/awesome-free-ai/s/crewai/): Framework for multi-agent orchestration.
+- [Cursor Hobby](https://yanstd888.github.io/awesome-free-ai/s/cursor-hobby/): Free Hobby plan of the Cursor AI editor with limited agent requests.
+- [DeepInfra](https://yanstd888.github.io/awesome-free-ai/s/deepinfra/): Pay-as-you-go open-model hosting; check whether free access is currently offered.
+- [DeepSeek Chat](https://yanstd888.github.io/awesome-free-ai/s/deepseek-chat/): Free chat with DeepSeek's latest models, including reasoning mode.
+- [DeepSeek Platform](https://yanstd888.github.io/awesome-free-ai/s/deepseek-platform/): Low-cost DeepSeek API; check whether a signup grant is currently offered.
+- [Deno Deploy](https://yanstd888.github.io/awesome-free-ai/s/deno-deploy/): Free tier for edge JavaScript and TypeScript apps.
+- [Dify](https://yanstd888.github.io/awesome-free-ai/s/dify/): Open-source LLM app and agent builder; free to self-host.
+- [Dreamina image](https://yanstd888.github.io/awesome-free-ai/s/dreamina-image/): Daily free credits for image generation in CapCut's Dreamina.
+- [Dreamina video](https://yanstd888.github.io/awesome-free-ai/s/dreamina-video/): Daily free credits for text-to-video and image-to-video.
+- [Duck.ai](https://yanstd888.github.io/awesome-free-ai/s/duck-ai/): Anonymous free chat with several models from DuckDuckGo.
+- [ElevenLabs](https://yanstd888.github.io/awesome-free-ai/s/elevenlabs/): Monthly free credits for TTS, STT, sound effects, voice design and music; personal use only. (10,000 credits/month (about 10 minutes of speech))
+- [faster-whisper](https://yanstd888.github.io/awesome-free-ai/s/faster-whisper/): Faster Whisper transcription with CTranslate2.
+- [Fireworks AI](https://yanstd888.github.io/awesome-free-ai/s/fireworks/): Small signup credit for open models. ($1 credit)
+- [Fish Audio](https://yanstd888.github.io/awesome-free-ai/s/fish-audio/): TTS and voice cloning with a free tier.
+- [Flowise](https://yanstd888.github.io/awesome-free-ai/s/flowise/): Drag-and-drop builder for LLM flows and agents.
+- [FLUX open models](https://yanstd888.github.io/awesome-free-ai/s/flux-open/): Open-weight image models to run locally; check each model's license.
+- [FreeLLMAPI](https://yanstd888.github.io/awesome-free-ai/s/freellmapi/): Proxy that stacks free LLM tiers behind one OpenAI-compatible endpoint.
+- [Gemini app](https://yanstd888.github.io/awesome-free-ai/s/gemini-app/): Free Gemini assistant with image generation and limited Deep Research.
+- [Gemini CLI](https://yanstd888.github.io/awesome-free-ai/s/gemini-cli/): Open-source terminal agent with a free Gemini quota for personal Google accounts.
+- [Gemini embeddings](https://yanstd888.github.io/awesome-free-ai/s/gemini-embedding/): Embedding models included in the Gemini API free tier.
+- [Gemini image generation](https://yanstd888.github.io/awesome-free-ai/s/gemini-image/): Image generation and editing in the free Gemini app.
+- [GitHub Copilot Free](https://yanstd888.github.io/awesome-free-ai/s/github-copilot-free/): Free Copilot plan with monthly chat and completion limits.
+- [GitHub Models](https://yanstd888.github.io/awesome-free-ai/s/github-models/): Free, rate-limited prototyping access to hosted models with a GitHub account. (15 RPM / 150 requests/day on the low tier)
+- [GitHub Student Developer Pack](https://yanstd888.github.io/awesome-free-ai/s/github-student-pack/): Free developer tools for verified students, including Copilot access.
+- [Gonka Broker](https://yanstd888.github.io/awesome-free-ai/s/gonka-broker/): Monthly free token allowance on a rotating set of open models. (About 1M tokens/month, shared)
+- [Google AI Studio (Gemini API)](https://yanstd888.github.io/awesome-free-ai/s/google-ai-studio/): Free tier for Gemini Flash and Flash-Lite models with per-model daily caps. (250 requests/day on Flash, 1,000 on Flash-Lite (per project))
+- [Google Colab](https://yanstd888.github.io/awesome-free-ai/s/google-colab/): Free notebooks with a T4-class GPU when available; quota is dynamic. (Dynamic, roughly 10-15 GPU hours/week, not guaranteed)
+- [Google Flow](https://yanstd888.github.io/awesome-free-ai/s/google-flow/): Google's AI filmmaking tool; check the current free allowance.
+- [Google Flow Music](https://yanstd888.github.io/awesome-free-ai/s/google-flow-music/): Free music generation with downloads and stems.
+- [Google for Startups Cloud Program](https://yanstd888.github.io/awesome-free-ai/s/google-for-startups-cloud/): Cloud and AI credits for eligible startups.
+- [Goose](https://yanstd888.github.io/awesome-free-ai/s/goose/): Open-source extensible CLI agent; bring your own key.
+- [Grok](https://yanstd888.github.io/awesome-free-ai/s/grok/): Free plan with limited messages and image generation.
+- [Groq](https://yanstd888.github.io/awesome-free-ai/s/groq/): Fast LPU inference with a free tier on open models. (About 1,000 requests/day on 70B-class, about 14,400 on 8B-class)
+- [Hailuo AI](https://yanstd888.github.io/awesome-free-ai/s/hailuo/): One-time welcome credits for new users.
+- [Hugging Face Inference Providers](https://yanstd888.github.io/awesome-free-ai/s/huggingface-inference/): Small monthly inference credit for free accounts, routed to partner providers. (About $0.10 credit/month on free accounts)
+- [Hugging Face Spaces](https://yanstd888.github.io/awesome-free-ai/s/hf-spaces/): Free hosting for Gradio and Streamlit AI demos on CPU.
+- [Hugging Face ZeroGPU Spaces](https://yanstd888.github.io/awesome-free-ai/s/hf-zerogpu/): Short GPU bursts for inference demos in Spaces.
+- [Hyperbolic](https://yanstd888.github.io/awesome-free-ai/s/hyperbolic/): Small signup credit for open models. ($1 credit)
+- [Ideogram](https://yanstd888.github.io/awesome-free-ai/s/ideogram/): Free plan known for legible text inside images.
+- [Inference.net](https://yanstd888.github.io/awesome-free-ai/s/inference-net/): Small signup credit for open models. ($1 credit)
+- [Inpherio](https://yanstd888.github.io/awesome-free-ai/s/inpherio/): UK marketplace with free calls on models marked Free. (100 free calls/day across free models)
+- [Intel Tiber AI Cloud](https://yanstd888.github.io/awesome-free-ai/s/intel-tiber/): Free access to Intel Gaudi and Max hardware; CUDA-only code needs porting.
+- [Jan](https://yanstd888.github.io/awesome-free-ai/s/jan/): Open-source offline ChatGPT alternative.
+- [Jina AI Embeddings and Reranker](https://yanstd888.github.io/awesome-free-ai/s/jina-embeddings/): Free token grant for new API keys across embeddings, reranker and reader.
+- [Jules](https://yanstd888.github.io/awesome-free-ai/s/jules/): Google's asynchronous coding agent with a daily free task allowance.
+- [Kaggle Notebooks](https://yanstd888.github.io/awesome-free-ai/s/kaggle-notebooks/): Predictable weekly free GPU quota, no credit card. (About 30 GPU hours/week, 12 hours per session)
+- [Kilo Code](https://yanstd888.github.io/awesome-free-ai/s/kilo-code/): Open-source VS Code and JetBrains agent with free models through the Kilo Gateway.
+- [Kilo Gateway](https://yanstd888.github.io/awesome-free-ai/s/kilo-gateway/): Free model pool with no API key, including an auto-router across free models.
+- [Kimi](https://yanstd888.github.io/awesome-free-ai/s/kimi/): Free chat with Moonshot's Kimi models and long-context reading.
+- [Kiro](https://yanstd888.github.io/awesome-free-ai/s/kiro/): Spec-driven AI IDE with a free tier of monthly credits.
+- [Kling AI](https://yanstd888.github.io/awesome-free-ai/s/kling/): Free daily credits for short video generation, with watermark.
+- [KoboldCpp](https://yanstd888.github.io/awesome-free-ai/s/koboldcpp/): Single-file local runner for GGUF models with a writing UI.
+- [Krea](https://yanstd888.github.io/awesome-free-ai/s/krea-image/): Free plan with daily compute units for image work. (100 compute units/day (image only))
+- [Langflow](https://yanstd888.github.io/awesome-free-ai/s/langflow/): Visual builder for agents and RAG apps.
+- [Leonardo.Ai](https://yanstd888.github.io/awesome-free-ai/s/leonardo/): Daily free tokens for image generation and editing.
+- [LibreChat](https://yanstd888.github.io/awesome-free-ai/s/librechat/): Open-source multi-provider chat UI with RAG and agents.
+- [Lightning AI Studio](https://yanstd888.github.io/awesome-free-ai/s/lightning-ai/): Persistent cloud IDE with monthly free credits. (15 credits/month (about 22 T4 hours))
+- [LiteLLM](https://yanstd888.github.io/awesome-free-ai/s/litellm/): Python proxy and SDK unifying 100+ LLM APIs.
+- [llama.cpp](https://yanstd888.github.io/awesome-free-ai/s/llama-cpp/): C/C++ inference for GGUF models on CPU and GPU.
+- [llamafile](https://yanstd888.github.io/awesome-free-ai/s/llamafile/): Run a model as a single executable file.
+- [LLM7.io](https://yanstd888.github.io/awesome-free-ai/s/llm7/): Gateway whose turbo models answer without a key; free access is undocumented and may end.
+- [LM Studio](https://yanstd888.github.io/awesome-free-ai/s/lm-studio/): Desktop app to discover, download and run local models.
+- [LMArena](https://yanstd888.github.io/awesome-free-ai/s/lmarena/): Free side-by-side chat with many frontier and open models.
+- [Lovable](https://yanstd888.github.io/awesome-free-ai/s/lovable/): AI app builder with daily free credits.
+- [LTX-Video](https://yanstd888.github.io/awesome-free-ai/s/ltx-video/): Open-weight real-time video generation model.
+- [Meta AI](https://yanstd888.github.io/awesome-free-ai/s/meta-ai/): Free assistant on web and Meta apps, including image generation.
+- [Meta Llama API](https://yanstd888.github.io/awesome-free-ai/s/meta-llama-api/): Official Meta Llama API with an OpenAI-compatible endpoint.
+- [Microsoft Copilot](https://yanstd888.github.io/awesome-free-ai/s/microsoft-copilot/): Free assistant with chat, voice and image generation.
+- [Microsoft Designer / Bing Image Creator](https://yanstd888.github.io/awesome-free-ai/s/microsoft-designer/): Free image generation with a Microsoft account.
+- [Microsoft for Startups](https://yanstd888.github.io/awesome-free-ai/s/microsoft-for-startups/): Azure credits and tools for eligible startups.
+- [MiMo Code](https://yanstd888.github.io/awesome-free-ai/s/mimo-code/): Xiaomi's open-source terminal coding agent.
+- [Mistral La Plateforme (Experiment plan)](https://yanstd888.github.io/awesome-free-ai/s/mistral-experiment/): Free Experiment plan with access to Mistral models at low rate limits. (1B tokens/month at 4 RPM)
+- [Mistral Le Chat](https://yanstd888.github.io/awesome-free-ai/s/le-chat/): Free chat with Mistral models.
+- [Modal](https://yanstd888.github.io/awesome-free-ai/s/modal/): Monthly free credits for serverless GPU compute.
+- [ModelScope API-Inference](https://yanstd888.github.io/awesome-free-ai/s/modelscope/): Free API inference for registered users on selected open models.
+- [MongoDB Atlas Vector Search](https://yanstd888.github.io/awesome-free-ai/s/mongodb-atlas/): Free cluster tier that includes vector search.
+- [n8n](https://yanstd888.github.io/awesome-free-ai/s/n8n/): Workflow automation with AI nodes; free to self-host.
+- [Nebius Token Factory](https://yanstd888.github.io/awesome-free-ai/s/nebius/): Small signup credit for open models. ($1 credit)
+- [Netlify Free](https://yanstd888.github.io/awesome-free-ai/s/netlify-free/): Free plan for static sites and serverless functions.
+- [NeuTTS](https://yanstd888.github.io/awesome-free-ai/s/neutts/): On-device TTS with instant voice cloning, quantized for CPU.
+- [Nomic Embed](https://yanstd888.github.io/awesome-free-ai/s/nomic-embed/): Open-weight embedding models to run locally.
+- [Novita AI](https://yanstd888.github.io/awesome-free-ai/s/novita/): Small signup credit for open models. ($0.50 credit, 1 year)
+- [NVIDIA Inception](https://yanstd888.github.io/awesome-free-ai/s/nvidia-inception/): Free startup program with technical and partner benefits.
+- [NVIDIA NIM](https://yanstd888.github.io/awesome-free-ai/s/nvidia-nim/): Free API credits for 100+ hosted models with the NVIDIA Developer Program. (1,000 API credits per account, valid 18 months)
+- [Ollama](https://yanstd888.github.io/awesome-free-ai/s/ollama/): Run open models locally with one command; also offers a free cloud plan.
+- [OmniRoute](https://yanstd888.github.io/awesome-free-ai/s/omniroute/): Full-stack AI gateway with a large provider catalog, many of them free.
+- [Open WebUI](https://yanstd888.github.io/awesome-free-ai/s/open-webui/): Self-hosted chat UI for Ollama and OpenAI-compatible backends.
+- [OpenCode](https://yanstd888.github.io/awesome-free-ai/s/opencode/): Open-source terminal coding agent; free models via OpenCode Zen or bring your own key.
+- [OpenCode Zen](https://yanstd888.github.io/awesome-free-ai/s/opencode-zen/): Curated coding models with a set of free models for OpenCode users.
+- [OpenHands](https://yanstd888.github.io/awesome-free-ai/s/openhands/): Open-source autonomous software engineering agent; self-hostable.
+- [OpenRouter (:free models)](https://yanstd888.github.io/awesome-free-ai/s/openrouter-free/): Free variants of many models, marked with the :free suffix. (50 requests/day below $10 lifetime credit, 1,000/day above it)
+- [Orpheus TTS](https://yanstd888.github.io/awesome-free-ai/s/orpheus-tts/): Open TTS with zero-shot voice cloning and emotion tags.
+- [OVHcloud AI Endpoints](https://yanstd888.github.io/awesome-free-ai/s/ovhcloud-ai-endpoints/): Anonymous free tier on 20+ open-weight models hosted in the EU. (2 requests/minute per IP per model without a key)
+- [Perchance AI image generator](https://yanstd888.github.io/awesome-free-ai/s/perchance/): No-signup image generator built on Stable Diffusion variants.
+- [Perplexity](https://yanstd888.github.io/awesome-free-ai/s/perplexity/): Free AI search with cited answers and limited Pro searches.
+- [Pika](https://yanstd888.github.io/awesome-free-ai/s/pika/): Free plan details conflict between sources; verify before listing.
+- [Pinecone Starter](https://yanstd888.github.io/awesome-free-ai/s/pinecone/): Free Starter plan for a serverless vector index.
+- [PixVerse](https://yanstd888.github.io/awesome-free-ai/s/pixverse/): Daily credits for effect-driven short videos, reset at 00:00 UTC.
+- [Poe](https://yanstd888.github.io/awesome-free-ai/s/poe/): Daily free points to chat with many models and bots.
+- [Pollinations (image)](https://yanstd888.github.io/awesome-free-ai/s/pollinations-image/): Open-source image generation API that works without an API key.
+- [Pollinations (text)](https://yanstd888.github.io/awesome-free-ai/s/pollinations-text/): Open-source generative API with free text generation.
+- [Portkey AI Gateway](https://yanstd888.github.io/awesome-free-ai/s/portkey-gateway/): Open-source routing and guardrails gateway.
+- [Qdrant Cloud](https://yanstd888.github.io/awesome-free-ai/s/qdrant-cloud/): Free managed vector database cluster.
+- [Qoder](https://yanstd888.github.io/awesome-free-ai/s/qoder/): AI IDE with free completions and limited chat.
+- [Qwen Chat](https://yanstd888.github.io/awesome-free-ai/s/qwen-chat/): Free chat with Qwen models, including image and video tools.
+- [Qwen Code](https://yanstd888.github.io/awesome-free-ai/s/qwen-code/): Open-source terminal coding agent with free Qwen access via Qwen OAuth.
+- [Qwen3-TTS](https://yanstd888.github.io/awesome-free-ai/s/qwen3-tts/): Open TTS with voice cloning and design across 10 languages.
+- [Roo Code](https://yanstd888.github.io/awesome-free-ai/s/roo-code/): Open-source VS Code agent with modes; bring your own key.
+- [Runcrate](https://yanstd888.github.io/awesome-free-ai/s/runcrate/): Free usage on five open models with a GitHub sign-in.
+- [Runway](https://yanstd888.github.io/awesome-free-ai/s/runway/): One-time credit balance to test the workspace; not renewable. (125 one-time credits)
+- [SambaNova Cloud](https://yanstd888.github.io/awesome-free-ai/s/sambanova/): Signup credit for fast inference on Llama, Qwen and DeepSeek models. ($5 credit, 3 months)
+- [Saturn Cloud Hosted Free](https://yanstd888.github.io/awesome-free-ai/s/saturn-cloud/): Hosted free notebook tier.
+- [Scaleway Generative APIs](https://yanstd888.github.io/awesome-free-ai/s/scaleway-generative-apis/): Free token allowance on hosted open models in Europe. (1M tokens)
+- [SiliconFlow](https://yanstd888.github.io/awesome-free-ai/s/siliconflow/): Permanently free models inside a mostly paid catalog of 100+ models.
+- [Streamlit Community Cloud](https://yanstd888.github.io/awesome-free-ai/s/streamlit-cloud/): Free hosting for public Streamlit apps.
+- [Suno](https://yanstd888.github.io/awesome-free-ai/s/suno/): Daily free credits for full songs with vocals; downloads are capped and non-commercial. (50 credits/day, 7 lifetime downloads)
+- [Supabase (pgvector)](https://yanstd888.github.io/awesome-free-ai/s/supabase-pgvector/): Free Postgres project with the pgvector extension.
+- [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/): AI token marketplace with a set of free models.
+- [Tabby](https://yanstd888.github.io/awesome-free-ai/s/tabby/): Self-hosted open-source coding assistant.
+- [Together AI](https://yanstd888.github.io/awesome-free-ai/s/together-ai/): Free-variant models at tight rate limits; the free lineup rotates.
+- [Trae](https://yanstd888.github.io/awesome-free-ai/s/trae/): AI IDE with a free plan; available models depend on region.
+- [TTSMaker](https://yanstd888.github.io/awesome-free-ai/s/ttsmaker/): Free online text-to-speech tool.
+- [Upstage Console](https://yanstd888.github.io/awesome-free-ai/s/upstage/): Trial credit for Solar Pro and Solar Mini. ($10 credit, 3 months)
+- [v0 by Vercel](https://yanstd888.github.io/awesome-free-ai/s/v0/): AI UI and app generator with monthly free credits.
+- [Vaaya](https://yanstd888.github.io/awesome-free-ai/s/vaaya/): Daily free token allowance on open-weight models. (200,000 tokens/day, 30 RPM)
+- [Vercel AI Gateway](https://yanstd888.github.io/awesome-free-ai/s/vercel-ai-gateway/): Monthly credit for Vercel accounts, usable across many model providers. ($5 credit/month)
+- [Vercel Hobby](https://yanstd888.github.io/awesome-free-ai/s/vercel-hobby/): Free plan for personal, non-commercial projects.
+- [Vidu](https://yanstd888.github.io/awesome-free-ai/s/vidu/): Free credits for short AI video clips.
+- [vLLM](https://yanstd888.github.io/awesome-free-ai/s/vllm/): High-throughput serving engine for open models.
+- [Voyage AI](https://yanstd888.github.io/awesome-free-ai/s/voyage-ai/): Free token allowance on embedding and rerank models.
+- [Wan 2.2](https://yanstd888.github.io/awesome-free-ai/s/wan-video/): Open-weight video model with no credit cap if you have a capable GPU.
+- [Warp](https://yanstd888.github.io/awesome-free-ai/s/warp/): Agentic terminal with monthly free AI credits.
+- [Whisper](https://yanstd888.github.io/awesome-free-ai/s/whisper/): Open-source speech recognition model to run locally.
+- [Windsurf Free](https://yanstd888.github.io/awesome-free-ai/s/windsurf-free/): Free plan with a light quota on premium models.
+- [Xiaomi MiMo Platform](https://yanstd888.github.io/awesome-free-ai/s/xiaomi-mimo/): Free API credits for Xiaomi MiMo models.
+- [Z-Image](https://yanstd888.github.io/awesome-free-ai/s/z-image/): Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant.
+- [Z.AI / Zhipu Open Platform](https://yanstd888.github.io/awesome-free-ai/s/zhipu-bigmodel/): Permanent free GLM Flash models on the open platform.
+- [Z.ai Chat](https://yanstd888.github.io/awesome-free-ai/s/z-ai-chat/): Free chat with GLM models.
+- [Zilliz Cloud](https://yanstd888.github.io/awesome-free-ai/s/zilliz-cloud/): Free managed Milvus tier.
+
+Full list: https://yanstd888.github.io/awesome-free-ai/ · https://github.com/yanstd888/awesome-free-ai

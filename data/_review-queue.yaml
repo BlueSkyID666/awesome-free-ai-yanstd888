@@ -1,0 +1,40 @@
+# Leads that are NOT listed yet. Each needs a curation decision (see CURATION.md).
+# Most are third-party gateways or resellers that offer proprietary models for
+# free; list one only if its terms are public and it is not reselling access it
+# has no right to resell.
+- name: FreeAIapikey
+  url: https://freeaiapikey.com
+  reason: Claims free access to proprietary frontier models; check rights and terms.
+- name: Bazaarlink
+  url: null
+  reason: Third-party gateway found in the 9RouterX catalog; quota unpublished.
+- name: Bluesminds
+  url: null
+  reason: Third-party gateway; quota unpublished.
+- name: API Airforce
+  url: null
+  reason: Third-party gateway; quota unpublished.
+- name: FreePI
+  url: https://freepi.ai
+  reason: Ad-supported credits; confirm terms.
+- name: Kios API
+  url: null
+  reason: 50 shared free requests/day; confirm operator and terms.
+- name: Silvr
+  url: null
+  reason: Shared daily dollar budget; no key validation.
+- name: Plugsky
+  url: null
+  reason: Free aliases; confirm operator and terms.
+- name: PowerTokens
+  url: null
+  reason: Free GLM Flash route; confirm operator and terms.
+- name: IteraCompute
+  url: null
+  reason: 30M tokens/month claim; confirm operator and terms.
+- name: Blackbox AI (keyless)
+  url: https://www.blackbox.ai
+  reason: Keyless endpoint used by gateways; confirm it is an official, documented API.
+- name: Movoa, Kavel, Veida
+  url: null
+  reason: Added to other lists by the same contributor with promotional copy; verify independently.

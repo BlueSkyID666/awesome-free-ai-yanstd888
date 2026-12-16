@@ -1,0 +1,16 @@
+id: ttsmaker
+name: TTSMaker
+category: audio
+url: https://ttsmaker.com
+summary: Free online text-to-speech tool.
+free_type: permanent
+access:
+- web
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://www.datacamp.com/blog/best-free-ai-voice-generator
+  note: DataCamp free AI voice generators, 2026-09-25

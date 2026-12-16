@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/yanstd888/awesome-free-ai/schema/provider.schema.json",
+  "title": "awesome-free-ai service entry",
+  "description": "One free AI service. One YAML file per service, stored at data/<category>/<id>.yaml.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "category", "url", "summary", "free_type", "tos", "affiliation", "status", "last_verified", "added", "evidence"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 48,
+      "description": "Stable kebab-case id. Must equal the file name without .yaml. Never change it after publishing: URLs and the JSON API use it."
+    },
+    "name": { "type": "string", "minLength": 2, "maxLength": 80 },
+    "category": {
+      "enum": ["llm-api", "chat", "coding", "image", "video", "audio", "embeddings-rag", "gpu-notebooks", "credits", "local", "agents", "hosting", "gateways"],
+      "description": "Must equal the folder name."
+    },
+    "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+    "signup_url": { "type": "string", "format": "uri", "pattern": "^https://" },
+    "summary": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 160,
+      "description": "One factual sentence in English: what is free. No marketing words."
+    },
+    "summary_i18n": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "maxLength": 200 },
+        "zh-CN": { "type": "string", "maxLength": 120 }
+      }
+    },
+    "free_type": {
+      "enum": ["permanent", "credits", "trial", "open-source"],
+      "description": "permanent = a free tier that renews (daily/monthly) with no end date; credits = a recurring credit grant that draws down; trial = one-time credit or time-limited access; open-source = free to self-host."
+    },
+    "limits": {
+      "type": ["string", "null"],
+      "maxLength": 140,
+      "description": "Published free limits, copied from evidence. null when the provider publishes no number."
+    },
+    "access": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "enum": ["api", "web", "app", "cli", "ide", "self-host"] }
+    },
+    "requires": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "account": { "type": ["boolean", "null"] },
+        "credit_card": { "type": ["boolean", "null"] },
+        "phone": { "type": ["boolean", "null"] },
+        "other": { "type": "string", "maxLength": 140 }
+      }
+    },
+    "api": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["openai_compatible"],
+      "properties": {
+        "openai_compatible": { "type": "boolean" },
+        "base_url": { "type": ["string", "null"], "format": "uri" },
+        "keyless": { "type": "boolean", "default": false },
+        "models_endpoint_public": {
+          "type": "boolean",
+          "default": false,
+          "description": "true if GET {base_url}/models answers without a key. The health check uses it."
+        },
+        "prefix": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]{2,24}$",
+          "description": "Prefix used when exporting this provider to a 9RouterX share file. Defaults to the id."
+        }
+      }
+    },
+    "models": { "type": "array", "items": { "type": "string" }, "maxItems": 40 },
+    "commercial_use": { "type": ["boolean", "null"] },
+    "regions": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "not_available": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^[A-Z]{2}$" },
+          "description": "ISO 3166-1 alpha-2 codes where the free tier is not available."
+        },
+        "notes": { "type": "string", "maxLength": 200 }
+      }
+    },
+    "tos": {
+      "enum": ["ok", "caution", "avoid"],
+      "description": "ok = official free tier with clear terms; caution = data may be used for training, terms are unclear, or access may end without notice; avoid = never listed (used only in the review queue)."
+    },
+    "data_use": { "type": ["string", "null"], "maxLength": 200 },
+    "ninerouterx_id": {
+      "type": ["string", "null"],
+      "description": "Provider id in the 9RouterX built-in registry, if the provider is already built in."
+    },
+    "open_source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["license"],
+      "properties": {
+        "license": { "type": "string" },
+        "repo": { "type": "string", "format": "uri" }
+      }
+    },
+    "tags": { "type": "array", "uniqueItems": true, "items": { "type": "string", "pattern": "^[a-z0-9-]+$" } },
+    "affiliation": {
+      "enum": ["none", "maintainer", "sponsor"],
+      "description": "maintainer = run by the maintainers of this list (9RouterX, SuperToken). sponsor = paid placement. Both are labelled in every output."
+    },
+    "notes": { "type": "string", "maxLength": 300 },
+    "watch": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url"],
+      "description": "Optional pricing or limits page the health check fingerprints to detect changes.",
+      "properties": {
+        "url": { "type": "string", "format": "uri" },
+        "contains": { "type": "array", "items": { "type": "string" }, "description": "Phrases that must stay on the page, such as 'Free'." }
+      }
+    },
+    "status": {
+      "enum": ["unverified", "active", "changed", "dead"],
+      "description": "Set by a human after reading the evidence. The bot never changes this field; it opens an issue instead."
+    },
+    "status_since": { "type": "string", "format": "date" },
+    "last_verified": {
+      "type": ["string", "null"],
+      "format": "date",
+      "description": "Date a human last confirmed the free terms on the provider's own page."
+    },
+    "added": { "type": "string", "format": "date" },
+    "evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["url"],
+        "properties": {
+          "url": { "type": "string", "format": "uri" },
+          "note": { "type": "string", "maxLength": 200 },
+          "quote": { "type": "string", "maxLength": 300, "description": "Short exact text from the page that supports the limits." },
+          "checked": { "type": "string", "format": "date" }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "free_type": { "const": "open-source" } } },
+      "then": { "required": ["open_source"] }
+    },
+    {
+      "if": { "properties": { "status": { "const": "active" } } },
+      "then": { "properties": { "last_verified": { "type": "string" } } }
+    }
+  ]
+}

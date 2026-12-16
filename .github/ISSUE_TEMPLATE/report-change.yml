@@ -1,0 +1,21 @@
+name: Report a change
+description: A limit changed, a service is no longer free, or something is wrong.
+title: "[change] "
+labels: [change, needs-verification]
+body:
+  - type: input
+    id: entry
+    attributes: { label: Which service?, placeholder: groq }
+    validations: { required: true }
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What happened?
+      options: [Limits changed, No longer free, Site or API down, Wrong information, Other]
+    validations: { required: true }
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What it says now, and a link to where it says so.
+    validations: { required: true }

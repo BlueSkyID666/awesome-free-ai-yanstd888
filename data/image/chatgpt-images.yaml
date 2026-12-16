@@ -1,0 +1,16 @@
+id: chatgpt-images
+name: ChatGPT images
+category: image
+url: https://chatgpt.com
+summary: Small daily image allowance on the free ChatGPT plan.
+free_type: permanent
+access:
+- web
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://www.masaischool.com/resources/tools/free-ai-image-generators
+  note: Masai free AI image generators, 2026-11-04

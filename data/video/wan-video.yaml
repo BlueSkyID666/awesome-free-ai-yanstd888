@@ -1,0 +1,19 @@
+id: wan-video
+name: Wan 2.2
+category: video
+url: https://github.com/Wan-Video/Wan2.2
+summary: Open-weight video model with no credit cap if you have a capable GPU.
+free_type: open-source
+access:
+- self-host
+open_source:
+  license: Apache-2.0
+  repo: https://github.com/Wan-Video/Wan2.2
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/Wan-Video/Wan2.2
+  note: Maintainer lead; read the provider's own page before setting status

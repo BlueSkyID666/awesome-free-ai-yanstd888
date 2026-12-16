@@ -1,0 +1,24 @@
+id: pollinations-image
+name: Pollinations (image)
+category: image
+url: https://pollinations.ai
+summary: Open-source image generation API that works without an API key.
+free_type: permanent
+access:
+- web
+requires:
+  account: false
+  credit_card: null
+  phone: null
+api:
+  openai_compatible: false
+  base_url: null
+  keyless: true
+tos: caution
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/12britz/awesome-free-models
+  note: awesome-free-models (CC0), last checked 2026-12-02

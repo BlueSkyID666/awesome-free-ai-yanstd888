@@ -1,0 +1,19 @@
+id: omniroute
+name: OmniRoute
+category: gateways
+url: https://github.com/diegosouzapw/OmniRoute
+summary: Full-stack AI gateway with a large provider catalog, many of them free.
+free_type: open-source
+access:
+- self-host
+open_source:
+  license: check repository
+  repo: https://github.com/diegosouzapw/OmniRoute
+affiliation: none
+tos: ok
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/12britz/awesome-free-models
+  note: awesome-free-models (CC0), last checked 2026-12-02

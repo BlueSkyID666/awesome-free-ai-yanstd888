@@ -1,0 +1,19 @@
+id: aider
+name: Aider
+category: coding
+url: https://aider.chat
+summary: Open-source AI pair programming in the terminal; works with free APIs and local models.
+free_type: open-source
+access:
+- cli
+open_source:
+  license: Apache-2.0
+  repo: https://github.com/Aider-AI/aider
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/12britz/awesome-free-models
+  note: awesome-free-models (CC0), last checked 2026-12-02

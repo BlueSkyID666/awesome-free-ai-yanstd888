@@ -1,0 +1,39 @@
+# Copy this file to data/<category>/<id>.yaml and fill it in.
+# Rules (see CURATION.md):
+#  - Write what is free in one plain sentence. No "best", no "unlimited" unless the provider says so in writing.
+#  - Numbers go in `limits`, copied from the provider's own pricing or rate-limit page, which you link in `evidence`.
+#  - Unknown is null. Never guess a number.
+#  - Leave status: unverified. A maintainer sets active after checking the evidence.
+id: example-ai                      # kebab-case, equals the file name
+name: Example AI
+category: llm-api                   # equals the folder: llm-api chat coding image video audio embeddings-rag gpu-notebooks credits local agents hosting gateways
+url: https://example.ai
+signup_url: https://example.ai/signup
+summary: Free API key for open-weight models with daily request limits.
+free_type: permanent                # permanent | credits | trial | open-source
+limits: 30 RPM, 1,000 requests/day  # or null if the provider publishes no number
+access: [api]                       # api web app cli ide self-host
+requires:
+  account: true
+  credit_card: false                # true / false / null (not stated)
+  phone: null
+api:                                # only for things you can call over HTTP
+  openai_compatible: true
+  base_url: https://api.example.ai/v1
+  keyless: false
+  models_endpoint_public: false     # true if GET {base_url}/models works without a key
+commercial_use: null
+tos: ok                             # ok | caution (data used for training, unclear terms, may end without notice)
+data_use: null                      # e.g. "Free-tier prompts may be used for training."
+ninerouterx_id: null                # 9RouterX built-in provider id, if any
+affiliation: none                   # none | maintainer | sponsor
+watch:                              # optional: page the bot fingerprints daily
+  url: https://example.ai/pricing
+  contains: [Free]
+status: unverified
+last_verified: null
+added: 2026-12-16
+evidence:
+  - url: https://example.ai/docs/rate-limits
+    quote: "Free tier: 30 requests per minute, 1,000 requests per day"
+    checked: 2026-12-16

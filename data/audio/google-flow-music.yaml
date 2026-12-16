@@ -1,0 +1,16 @@
+id: google-flow-music
+name: Google Flow Music
+category: audio
+url: https://labs.google
+summary: Free music generation with downloads and stems.
+free_type: permanent
+access:
+- web
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://www.datacamp.com/blog/best-free-ai-music-generators
+  note: DataCamp free AI music generators, 2026

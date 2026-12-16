@@ -1,0 +1,27 @@
+id: mistral-experiment
+name: Mistral La Plateforme (Experiment plan)
+category: llm-api
+url: https://console.mistral.ai
+summary: Free Experiment plan with access to Mistral models at low rate limits.
+free_type: permanent
+limits: 1B tokens/month at 4 RPM
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://api.mistral.ai/v1
+  keyless: false
+tos: caution
+data_use: Free tier may train on your data unless you opt out.
+ninerouterx_id: mistral
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md
+  note: 9RouterX free-tier catalog, curated 2026-11-30

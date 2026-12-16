@@ -1,0 +1,20 @@
+id: perchance
+name: Perchance AI image generator
+category: image
+url: https://perchance.org/ai-image-generator
+summary: No-signup image generator built on Stable Diffusion variants.
+free_type: permanent
+access:
+- web
+requires:
+  account: false
+  credit_card: null
+  phone: null
+tos: caution
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://axeetech.com/15-best-free-ai-bot-image-generators/
+  note: AxeeTech free AI image generators 2026

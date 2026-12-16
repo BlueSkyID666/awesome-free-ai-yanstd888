@@ -1,0 +1,27 @@
+id: groq
+name: Groq
+category: llm-api
+url: https://groq.com
+summary: Fast LPU inference with a free tier on open models.
+free_type: permanent
+signup_url: https://console.groq.com/keys
+limits: About 1,000 requests/day on 70B-class, about 14,400 on 8B-class
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://api.groq.com/openai/v1
+  keyless: false
+ninerouterx_id: groq
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md
+  note: 9RouterX free-tier catalog, curated 2026-11-30

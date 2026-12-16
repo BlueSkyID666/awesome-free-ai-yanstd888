@@ -1,0 +1,21 @@
+id: microsoft-copilot
+name: Microsoft Copilot
+category: chat
+url: https://copilot.microsoft.com
+summary: Free assistant with chat, voice and image generation.
+free_type: permanent
+access:
+- web
+- app
+requires:
+  account: true
+  credit_card: null
+  phone: null
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://www.masaischool.com/resources/tools/free-ai-image-generators
+  note: Masai free AI image generators, 2026-11-04

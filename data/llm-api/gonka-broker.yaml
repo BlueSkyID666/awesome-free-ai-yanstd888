@@ -1,0 +1,26 @@
+id: gonka-broker
+name: Gonka Broker
+category: llm-api
+url: https://gonkabroker.com
+summary: Monthly free token allowance on a rotating set of open models.
+free_type: permanent
+signup_url: https://app.gonkabroker.com/signup
+limits: About 1M tokens/month, shared
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: true
+api:
+  openai_compatible: true
+  base_url: https://proxy.gonkabroker.com/v1
+  keyless: false
+tos: caution
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/mnfst/awesome-free-llm-apis
+  note: awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15

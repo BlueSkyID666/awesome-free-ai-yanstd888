@@ -1,0 +1,35 @@
+name: weekly-digest
+on:
+  schedule:
+    - cron: '7 2 * * 1'    # Monday 02:07 UTC (09:07 WIB)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Build digest and send to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: '${{ secrets.TELEGRAM_BOT_TOKEN }}'
+          TELEGRAM_CHAT_ID: '${{ secrets.TELEGRAM_CHAT_ID }}'
+        run: |
+          if [ -n "$TELEGRAM_BOT_TOKEN" ] && [ -n "$TELEGRAM_CHAT_ID" ]; then
+            node scripts/digest.mjs --telegram
+          else
+            node scripts/digest.mjs
+            echo "::notice::Telegram secrets are not set; the digest was written but not sent."
+          fi
+      - name: Publish as a GitHub release
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          if grep -q '^### ' status/digest.en.md; then
+            tag="digest-$(date -u +%F)"
+            gh release create "$tag" --title "Free AI this week ($(date -u +%F))" --notes-file status/digest.en.md --latest
+          else
+            echo "No changes this week; no release."
+          fi

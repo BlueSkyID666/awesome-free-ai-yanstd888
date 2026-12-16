@@ -1,0 +1,22 @@
+id: upstage
+name: Upstage Console
+category: llm-api
+url: https://console.upstage.ai
+summary: Trial credit for Solar Pro and Solar Mini.
+free_type: trial
+limits: $10 credit, 3 months
+access:
+- api
+api:
+  openai_compatible: true
+  base_url: https://api.upstage.ai/v1
+  keyless: false
+ninerouterx_id: upstage
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://github.com/ShaikhWarsi/free-ai-tools
+  note: free-ai-tools (MIT), 2026 edition
