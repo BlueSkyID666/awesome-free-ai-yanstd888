@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "id": "chatgpt",
+    "title": "[change] ChatGPT pricing page changed",
+    "labels": [
+      "change",
+      "needs-verification"
+    ],
+    "body": "The watched page https://openai.com/chatgpt/pricing/ changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/chat/chatgpt.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
+  },
+  {
+    "id": "inpherio",
+    "title": "[change] Inpherio pricing page changed",
+    "labels": [
+      "change",
+      "needs-verification"
+    ],
+    "body": "The watched page https://inpherio.co.uk/ changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/inpherio.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
+  },
+  {
+    "id": "kilo-gateway",
+    "title": "[change] Kilo Gateway pricing page changed",
+    "labels": [
+      "change",
+      "needs-verification"
+    ],
+    "body": "The watched page https://kilo.ai/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/kilo-gateway.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
+  },
+  {
+    "id": "openrouter-free",
+    "title": "[change] OpenRouter (:free models) pricing page changed",
+    "labels": [
+      "change",
+      "needs-verification"
+    ],
+    "body": "The watched page https://openrouter.ai/docs/api_reference/limits changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/openrouter-free.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
+  },
+  {
+    "id": "ovhcloud-ai-endpoints",
+    "title": "[change] OVHcloud AI Endpoints pricing page changed",
+    "labels": [
+      "change",
+      "needs-verification"
+    ],
+    "body": "The watched page https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-capabilities changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/ovhcloud-ai-endpoints.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
+  },
+  {
+    "id": "scaleway-generative-apis",
+    "title": "[change] Scaleway Generative APIs pricing page changed",
+    "labels": [
+      "change",
+      "needs-verification"
+    ],
+    "body": "The watched page https://www.scaleway.com/en/generative-apis/ changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/scaleway-generative-apis.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
+  },
+  {
+    "id": "siliconflow",
+    "title": "[change] SiliconFlow pricing page changed",
+    "labels": [
+      "change",
+      "needs-verification"
+    ],
+    "body": "The watched page https://siliconflow.cn/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/siliconflow.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
+  },
+  {
+    "id": "supertoken",
+    "title": "[change] SuperToken pricing page changed",
+    "labels": [
+      "change",
+      "needs-verification"
+    ],
+    "body": "The watched page https://std.ai.id/free changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/supertoken.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
+  }
+]
