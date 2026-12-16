@@ -3,6 +3,9 @@ name: Qwen Chat
 category: chat
 url: https://chat.qwen.ai
 summary: Free Qwen assistant with chat, search, image and video generation.
+summary_i18n:
+  id: "Asisten Qwen gratis dengan chat, pencarian, pembuatan gambar dan video."
+  zh-CN: "免费 Qwen 助手，支持对话、搜索、图像和视频生成。"
 free_type: permanent
 access:
 - web

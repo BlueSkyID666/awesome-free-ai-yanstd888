@@ -3,6 +3,9 @@ name: Nebius Token Factory
 category: llm-api
 url: https://tokenfactory.nebius.com
 summary: Nebius Token Factory serves open models; AI Cloud credits are available via the AI Builder Program.
+summary_i18n:
+  id: "Nebius Token Factory melayani model terbuka; kredit AI Cloud tersedia lewat AI Builder Program."
+  zh-CN: "Nebius Token Factory 提供开源模型；AI Cloud 额度可通过 AI Builder Program 获取。"
 free_type: trial
 limits: $25 in AI Cloud credits via the AI Builder Program
 access:

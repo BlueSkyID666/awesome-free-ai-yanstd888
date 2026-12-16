@@ -10,6 +10,9 @@ access:
 open_source:
   license: Sustainable Use License
   repo: https://github.com/n8n-io/n8n
+watch:
+  url: "https://raw.githubusercontent.com/n8n-io/n8n/master/LICENSE.md"
+  contains: ["Content outside of the above mentioned files"]
 tos: ok
 affiliation: none
 status: active

@@ -3,6 +3,9 @@ name: OrcaRouter
 category: llm-api
 url: https://www.orcarouter.ai
 summary: OpenAI-compatible router with always-free open-weight models.
+summary_i18n:
+  id: "Router kompatibel OpenAI dengan model terbuka yang selalu gratis."
+  zh-CN: "兼容 OpenAI 的路由器，提供永久免费的开源权重模型。"
 free_type: permanent
 limits: "Free models: 10 RPM, 50 requests/day (20 RPM, 800/day after $20 paid)"
 requires:

@@ -3,6 +3,9 @@ name: OpenCode Zen
 category: llm-api
 url: https://opencode.ai/docs/zen/
 summary: Coding-model API with a rotating free tier, usable only through the OpenCode client.
+summary_i18n:
+  id: "API model coding dengan paket gratis bergilir, hanya bisa dipakai lewat klien OpenCode."
+  zh-CN: "编程模型 API，提供轮换的免费套餐，仅能通过 OpenCode 客户端使用。"
 free_type: permanent
 access:
 - api
@@ -16,6 +19,9 @@ api:
   base_url: https://opencode.ai/inference/openai/v1
   keyless: false
 ninerouterx_id: opencode-zen
+watch:
+  url: "https://opencode.ai/docs/console/models/"
+  contains: ["Free-tier chat models"]
 tos: caution
 affiliation: none
 notes: Free models are limited-time and require the OpenCode client; paid models or Go are for other clients.

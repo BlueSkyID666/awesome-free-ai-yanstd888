@@ -3,6 +3,9 @@ name: AnyAPI
 category: llm-api
 url: https://anyapi.ai
 summary: Unified API gateway with a free plan of 100K tokens a day.
+summary_i18n:
+  id: "Gateway API terpadu dengan paket gratis 100K token per hari."
+  zh-CN: "统一 API 网关，免费套餐每天 100K token。"
 free_type: permanent
 limits: "Free: 100K AnyTokens/day; all free models"
 requires:
@@ -13,6 +16,9 @@ api:
   openai_compatible: true
   base_url: https://api.anyapi.ai/v1
   keyless: false
+watch:
+  url: "https://anyapi.ai/pricing"
+  contains: ["100K / day"]
 tos: ok
 affiliation: none
 status: active

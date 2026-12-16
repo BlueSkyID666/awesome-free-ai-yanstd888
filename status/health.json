@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-12-16T08:18:02.754Z",
+  "checked_at": "2026-12-16T11:33:49.256Z",
   "results": {
     "activepieces": {
-      "checked_at": "2026-12-16T08:17:46.407Z",
+      "checked_at": "2026-12-16T11:33:28.742Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "92d849dad5906e9e",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
@@ -26,10 +31,15 @@
       "consecutive_failures": 0
     },
     "dify": {
-      "checked_at": "2026-12-16T08:17:46.439Z",
+      "checked_at": "2026-12-16T11:33:28.776Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "14fd7a2fab4889dd",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
@@ -50,10 +60,15 @@
       "consecutive_failures": 0
     },
     "n8n": {
-      "checked_at": "2026-12-16T08:17:46.443Z",
+      "checked_at": "2026-12-16T11:33:28.778Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "5967f0c6933d5981",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
@@ -66,10 +81,15 @@
       "consecutive_failures": 0
     },
     "elevenlabs": {
-      "checked_at": "2026-12-16T08:17:46.545Z",
+      "checked_at": "2026-12-16T11:33:28.779Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "ffdbfcdd6d954251",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
@@ -122,10 +142,15 @@
       "consecutive_failures": 0
     },
     "suno": {
-      "checked_at": "2026-12-16T08:17:46.785Z",
+      "checked_at": "2026-12-16T11:33:28.780Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "3d77aaec8e4d479c",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
@@ -146,18 +171,28 @@
       "consecutive_failures": 0
     },
     "chatgpt": {
-      "checked_at": "2026-12-16T08:17:46.907Z",
+      "checked_at": "2026-12-16T11:33:28.781Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
+      "watch": {
+        "hash": "3c090e505255b8b3",
+        "changed": false,
+        "missing": []
+      },
       "consecutive_failures": 0
     },
     "claude": {
-      "checked_at": "2026-12-16T08:17:47.039Z",
+      "checked_at": "2026-12-16T11:31:44.967Z",
       "url": {
-        "code": 403,
-        "kind": "blocked"
+        "code": 200,
+        "kind": "ok"
+      },
+      "watch": {
+        "hash": "3047a74e47683fd1",
+        "changed": true,
+        "missing": []
       },
       "consecutive_failures": 0
     },
@@ -178,13 +213,17 @@
       "consecutive_failures": 0
     },
     "gemini-app": {
-      "checked_at": "2026-12-16T08:17:47.061Z",
+      "checked_at": "2026-12-16T11:31:44.968Z",
       "url": {
-        "code": 0,
-        "kind": "error",
-        "error": "UND_ERR_HEADERS_OVERFLOW"
+        "code": 200,
+        "kind": "ok"
       },
-      "consecutive_failures": 1
+      "watch": {
+        "hash": "a78961d479b005ca",
+        "changed": true,
+        "missing": []
+      },
+      "consecutive_failures": 0
     },
     "grok": {
       "checked_at": "2026-12-16T08:17:47.094Z",
@@ -203,10 +242,15 @@
       "consecutive_failures": 0
     },
     "le-chat": {
-      "checked_at": "2026-12-16T08:17:47.161Z",
+      "checked_at": "2026-12-16T11:33:28.781Z",
       "url": {
         "code": 403,
         "kind": "blocked"
+      },
+      "watch": {
+        "hash": "cc3a9003a917190f",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
@@ -227,18 +271,30 @@
       "consecutive_failures": 0
     },
     "microsoft-copilot": {
-      "checked_at": "2026-12-16T08:17:47.386Z",
+      "checked_at": "2026-12-16T11:31:45.713Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
+      "watch": {
+        "hash": "1fc70a0a0123de91",
+        "changed": true,
+        "missing": []
+      },
       "consecutive_failures": 0
     },
     "perplexity": {
-      "checked_at": "2026-12-16T08:17:47.415Z",
+      "checked_at": "2026-12-16T11:23:04.063Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "d7a507c5919d7ea8",
+        "changed": false,
+        "missing": [
+          "Login or sign up for free"
+        ]
       },
       "consecutive_failures": 0
     },
@@ -251,10 +307,17 @@
       "consecutive_failures": 0
     },
     "qwen-chat": {
-      "checked_at": "2026-12-16T08:17:47.444Z",
+      "checked_at": "2026-12-16T11:23:04.063Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "28a5651e858aeea9",
+        "changed": false,
+        "missing": [
+          "AI assistant for everyone"
+        ]
       },
       "consecutive_failures": 0
     },
@@ -435,10 +498,15 @@
       "consecutive_failures": 0
     },
     "v0": {
-      "checked_at": "2026-12-16T08:17:48.689Z",
+      "checked_at": "2026-12-16T11:33:28.782Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "9a371f20d2d2cbb3",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
@@ -451,10 +519,15 @@
       "consecutive_failures": 0
     },
     "windsurf-free": {
-      "checked_at": "2026-12-16T08:17:48.832Z",
+      "checked_at": "2026-12-16T11:33:29.426Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "97136988b489e15d",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
@@ -619,10 +692,15 @@
       "consecutive_failures": 0
     },
     "omniroute": {
-      "checked_at": "2026-12-16T08:17:50.032Z",
+      "checked_at": "2026-12-16T11:33:29.530Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "e63f91c487b8e019",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
@@ -660,10 +738,17 @@
       "consecutive_failures": 1
     },
     "kaggle-notebooks": {
-      "checked_at": "2026-12-16T08:17:50.453Z",
+      "checked_at": "2026-12-16T11:23:04.858Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "ca3f79aab453f639",
+        "changed": false,
+        "missing": [
+          "quota limit per week of GPU"
+        ]
       },
       "consecutive_failures": 0
     },
@@ -676,10 +761,15 @@
       "consecutive_failures": 0
     },
     "modal": {
-      "checked_at": "2026-12-16T08:17:50.509Z",
+      "checked_at": "2026-12-16T11:33:29.572Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "efaf00850d9e6c18",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
@@ -796,13 +886,17 @@
       "consecutive_failures": 0
     },
     "gemini-image": {
-      "checked_at": "2026-12-16T08:17:51.032Z",
+      "checked_at": "2026-12-16T11:31:46.547Z",
       "url": {
-        "code": 0,
-        "kind": "error",
-        "error": "UND_ERR_HEADERS_OVERFLOW"
+        "code": 200,
+        "kind": "ok"
       },
-      "consecutive_failures": 1
+      "watch": {
+        "hash": "5dbb34f1db289741",
+        "changed": true,
+        "missing": []
+      },
+      "consecutive_failures": 0
     },
     "ideogram": {
       "checked_at": "2026-12-16T08:17:51.124Z",
@@ -861,50 +955,80 @@
       "consecutive_failures": 0
     },
     "ai21": {
-      "checked_at": "2026-12-16T08:17:51.375Z",
+      "checked_at": "2026-12-16T11:33:29.763Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "63d22fc257cf92df",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
     "aion-labs": {
-      "checked_at": "2026-12-16T08:17:51.425Z",
+      "checked_at": "2026-12-16T11:33:30.227Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "f9f854249e30fbd9",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
     "alibaba-model-studio": {
-      "checked_at": "2026-12-16T08:17:51.513Z",
+      "checked_at": "2026-12-16T11:33:30.236Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "1ce72c222f8c56f7",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
     "axforge": {
-      "checked_at": "2026-12-16T08:17:51.514Z",
+      "checked_at": "2026-12-16T11:33:30.617Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "3cd699ce388fb9f0",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
     "baseten": {
-      "checked_at": "2026-12-16T08:17:51.714Z",
+      "checked_at": "2026-12-16T11:33:30.699Z",
       "url": {
         "code": 202,
         "kind": "ok"
       },
+      "watch": {
+        "hash": "157002e2ae206a6d",
+        "changed": false,
+        "missing": []
+      },
       "consecutive_failures": 0
     },
     "cerebras": {
-      "checked_at": "2026-12-16T08:17:51.730Z",
+      "checked_at": "2026-12-16T11:33:30.788Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "69a116d5db1b11dd",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
@@ -917,18 +1041,28 @@
       "consecutive_failures": 0
     },
     "cloudflare-workers-ai": {
-      "checked_at": "2026-12-16T08:17:51.884Z",
+      "checked_at": "2026-12-16T11:33:31.029Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
+      "watch": {
+        "hash": "4f7d6311d29bc2db",
+        "changed": false,
+        "missing": []
+      },
       "consecutive_failures": 0
     },
     "cohere": {
-      "checked_at": "2026-12-16T08:17:52.077Z",
+      "checked_at": "2026-12-16T11:33:31.089Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "c5d73edf3b62acec",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
@@ -965,26 +1099,45 @@
       "consecutive_failures": 1
     },
     "gonka-broker": {
-      "checked_at": "2026-12-16T08:17:52.323Z",
+      "checked_at": "2026-12-16T11:33:31.641Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "api": {
+        "code": 200,
+        "kind": "ok"
+      },
+      "watch": {
+        "hash": "1f154c855823fc07",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
     "google-ai-studio": {
-      "checked_at": "2026-12-16T08:17:52.334Z",
+      "checked_at": "2026-12-16T11:33:31.970Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
+      "watch": {
+        "hash": "ac503af7e4e687ef",
+        "changed": false,
+        "missing": []
+      },
       "consecutive_failures": 0
     },
     "groq": {
-      "checked_at": "2026-12-16T08:17:52.434Z",
+      "checked_at": "2026-12-16T11:33:32.082Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "0a7f4cbb615cf542",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
@@ -1013,15 +1166,7 @@
       "consecutive_failures": 0
     },
     "inpherio": {
-      "checked_at": "2026-12-16T08:17:52.577Z",
-      "url": {
-        "code": 200,
-        "kind": "ok"
-      },
-      "consecutive_failures": 0
-    },
-    "kilo-gateway": {
-      "checked_at": "2026-12-16T08:17:52.612Z",
+      "checked_at": "2026-12-16T11:33:32.151Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1029,6 +1174,28 @@
       "api": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "3733c120c783687d",
+        "changed": false,
+        "missing": []
+      },
+      "consecutive_failures": 0
+    },
+    "kilo-gateway": {
+      "checked_at": "2026-12-16T11:33:32.400Z",
+      "url": {
+        "code": 200,
+        "kind": "ok"
+      },
+      "api": {
+        "code": 200,
+        "kind": "ok"
+      },
+      "watch": {
+        "hash": "86623e1a4475400a",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
@@ -1061,18 +1228,32 @@
       "consecutive_failures": 0
     },
     "modelscope": {
-      "checked_at": "2026-12-16T08:17:53.235Z",
+      "checked_at": "2026-12-16T11:23:07.836Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
+      "watch": {
+        "hash": "a5d35a08673df719",
+        "changed": false,
+        "missing": [
+          "provided free of charge"
+        ]
+      },
       "consecutive_failures": 0
     },
     "nebius": {
-      "checked_at": "2026-12-16T08:17:53.367Z",
+      "checked_at": "2026-12-16T11:23:08.131Z",
       "url": {
         "code": 403,
         "kind": "blocked"
+      },
+      "watch": {
+        "hash": "9e9e42061f589f89",
+        "changed": false,
+        "missing": [
+          "$25 in AI Cloud credits"
+        ]
       },
       "consecutive_failures": 0
     },
@@ -1085,31 +1266,46 @@
       "consecutive_failures": 0
     },
     "nvidia-nim": {
-      "checked_at": "2026-12-16T08:17:53.390Z",
+      "checked_at": "2026-12-16T11:33:32.538Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "e379f34382f7e5df",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
     "opencode-zen": {
-      "checked_at": "2026-12-16T08:17:53.427Z",
+      "checked_at": "2026-12-16T11:33:32.881Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "68ec6d09f8b5fe95",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
     "openrouter-free": {
-      "checked_at": "2026-12-16T08:17:53.489Z",
+      "checked_at": "2026-12-16T11:33:32.994Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
+      "watch": {
+        "hash": "b377943b925b8b2f",
+        "changed": false,
+        "missing": []
+      },
       "consecutive_failures": 0
     },
     "ovhcloud-ai-endpoints": {
-      "checked_at": "2026-12-16T08:17:53.623Z",
+      "checked_at": "2026-12-16T11:33:33.134Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1117,6 +1313,11 @@
       "api": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "71e27d75dc2014d2",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
@@ -1137,42 +1338,67 @@
       "consecutive_failures": 0
     },
     "sambanova": {
-      "checked_at": "2026-12-16T08:17:53.720Z",
+      "checked_at": "2026-12-16T11:33:33.523Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "da5a320d6ca65fb6",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
     "scaleway-generative-apis": {
-      "checked_at": "2026-12-16T08:17:53.918Z",
+      "checked_at": "2026-12-16T11:33:33.608Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "e134177e6d0a8e7a",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
     "siliconflow": {
-      "checked_at": "2026-12-16T08:17:53.938Z",
+      "checked_at": "2026-12-16T11:33:33.977Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "7ad37da0cee2b441",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
     "supertoken": {
-      "checked_at": "2026-12-16T08:17:54.019Z",
+      "checked_at": "2026-12-16T11:33:34.023Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
+      "watch": {
+        "hash": "9d9a8d172ec5d1fa",
+        "changed": false,
+        "missing": []
+      },
       "consecutive_failures": 0
     },
     "together-ai": {
-      "checked_at": "2026-12-16T08:17:54.361Z",
+      "checked_at": "2026-12-16T11:33:34.440Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "1d0bcea96b926e0c",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
@@ -1185,18 +1411,28 @@
       "consecutive_failures": 0
     },
     "vaaya": {
-      "checked_at": "2026-12-16T08:17:54.445Z",
+      "checked_at": "2026-12-16T11:33:34.583Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
+      "watch": {
+        "hash": "548eadf100c855ca",
+        "changed": false,
+        "missing": []
+      },
       "consecutive_failures": 0
     },
     "vercel-ai-gateway": {
-      "checked_at": "2026-12-16T08:17:54.483Z",
+      "checked_at": "2026-12-16T11:33:34.968Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "99cb24025489b876",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
@@ -1209,10 +1445,17 @@
       "consecutive_failures": 0
     },
     "zhipu-bigmodel": {
-      "checked_at": "2026-12-16T08:17:54.711Z",
+      "checked_at": "2026-12-16T11:23:11.816Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "429c969546e1c3d9",
+        "changed": false,
+        "missing": [
+          "GLM-4.7-Flash"
+        ]
       },
       "consecutive_failures": 0
     },
@@ -1225,10 +1468,15 @@
       "consecutive_failures": 0
     },
     "jan": {
-      "checked_at": "2026-12-16T08:17:54.978Z",
+      "checked_at": "2026-12-16T11:33:34.980Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "43b56225d2e85911",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
@@ -1257,10 +1505,15 @@
       "consecutive_failures": 0
     },
     "llamafile": {
-      "checked_at": "2026-12-16T08:17:55.582Z",
+      "checked_at": "2026-12-16T11:33:35.530Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "980d194ea7e1f360",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
@@ -1281,10 +1534,15 @@
       "consecutive_failures": 0
     },
     "open-webui": {
-      "checked_at": "2026-12-16T08:17:55.950Z",
+      "checked_at": "2026-12-16T11:33:35.574Z",
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "watch": {
+        "hash": "8b88bf9d5391c062",
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
@@ -1389,6 +1647,45 @@
       "url": {
         "code": 200,
         "kind": "ok"
+      },
+      "consecutive_failures": 0
+    },
+    "anyapi": {
+      "checked_at": "2026-12-16T11:33:30.574Z",
+      "url": {
+        "code": 200,
+        "kind": "ok"
+      },
+      "watch": {
+        "hash": "290f1cde80541ea8",
+        "changed": false,
+        "missing": []
+      },
+      "consecutive_failures": 0
+    },
+    "free-ai": {
+      "checked_at": "2026-12-16T11:33:31.460Z",
+      "url": {
+        "code": 200,
+        "kind": "ok"
+      },
+      "watch": {
+        "hash": "b6bd47e345b49bb7",
+        "changed": false,
+        "missing": []
+      },
+      "consecutive_failures": 0
+    },
+    "orcarouter": {
+      "checked_at": "2026-12-16T11:31:50.266Z",
+      "url": {
+        "code": 200,
+        "kind": "ok"
+      },
+      "watch": {
+        "hash": "dbbac7feb0f47f6e",
+        "changed": true,
+        "missing": []
       },
       "consecutive_failures": 0
     }

@@ -11,6 +11,9 @@ access:
 requires:
   account: true
   credit_card: null
+watch:
+  url: "https://windsurf.com/pricing"
+  contains: ["The Free plan includes a light quota"]
 tos: ok
 affiliation: none
 status: active

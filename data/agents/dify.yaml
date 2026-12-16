@@ -10,6 +10,9 @@ access:
 open_source:
   license: Dify Open Source License
   repo: https://github.com/langgenius/dify
+watch:
+  url: "https://raw.githubusercontent.com/langgenius/dify/main/LICENSE"
+  contains: ["modified version of the Apache License"]
 tos: ok
 affiliation: none
 status: active

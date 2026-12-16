@@ -3,6 +3,9 @@ name: Free.ai
 category: llm-api
 url: https://free.ai
 summary: OpenAI-compatible API with a free daily token pool on self-hosted models.
+summary_i18n:
+  id: "API kompatibel OpenAI dengan kumpulan token gratis harian untuk model yang di-host sendiri."
+  zh-CN: "兼容 OpenAI 的 API，自托管模型每天提供免费 token 池。"
 free_type: permanent
 limits: "Free: 30K tokens/day; monthly request cap depends on plan"
 requires:
@@ -13,6 +16,9 @@ api:
   openai_compatible: true
   base_url: https://api.free.ai/v1
   keyless: false
+watch:
+  url: "https://free.ai/pricing/"
+  contains: ["30K/day"]
 tos: ok
 affiliation: none
 status: active

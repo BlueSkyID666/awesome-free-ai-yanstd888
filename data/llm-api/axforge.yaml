@@ -3,6 +3,9 @@ name: AxForge
 category: llm-api
 url: https://axforge.ai
 summary: Free monthly token allowance on open chat models hosted in the EU.
+summary_i18n:
+  id: "Jatah token gratis bulanan untuk model chat terbuka yang di-host di UE."
+  zh-CN: "每月免费 token 额度，适用于托管在欧盟的开源对话模型。"
 free_type: permanent
 signup_url: https://console.axforge.ai/
 limits: 3M free tokens every 30 days, shared across 10 models
@@ -17,6 +20,9 @@ api:
   openai_compatible: true
   base_url: https://api.axforge.ai/v1
   keyless: false
+watch:
+  url: "https://axforge.ai/free-llm-api/"
+  contains: ["3M free tokens"]
 tos: ok
 affiliation: none
 status: active

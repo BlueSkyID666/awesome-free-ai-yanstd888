@@ -3,6 +3,9 @@ name: Z.AI / Zhipu Open Platform
 category: llm-api
 url: https://open.bigmodel.cn
 summary: GLM-4.7-Flash and GLM-4.6V-Flash are free on the open platform, cache included.
+summary_i18n:
+  id: "GLM-4.7-Flash dan GLM-4.6V-Flash gratis di platform terbuka, termasuk cache."
+  zh-CN: "GLM-4.7-Flash 和 GLM-4.6V-Flash 在开放平台免费，包含缓存。"
 free_type: permanent
 signup_url: https://open.bigmodel.cn/usercenter/apikeys
 limits: GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache

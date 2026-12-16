@@ -3,6 +3,9 @@ name: Inpherio
 category: llm-api
 url: https://inpherio.co.uk
 summary: UK marketplace with free calls on marketplace models badged Free, under hourly and daily caps.
+summary_i18n:
+  id: "Marketplace Inggris dengan panggilan gratis untuk model berlabel Free, dibatasi per jam dan per hari."
+  zh-CN: "英国模型市场，标注 Free 的模型可免费调用，但有每小时和每日上限。"
 free_type: permanent
 signup_url: https://inpherio.co.uk/register
 limits: 25 free calls/day total; up to 20 calls/hour per free model
@@ -17,6 +20,9 @@ api:
   base_url: https://inpherio.co.uk/v1
   keyless: false
   models_endpoint_public: true
+watch:
+  url: "https://inpherio.co.uk/"
+  contains: ["free model has its own hourly limit"]
 tos: ok
 affiliation: none
 status: active

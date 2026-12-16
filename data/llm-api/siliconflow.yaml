@@ -3,6 +3,9 @@ name: SiliconFlow
 category: llm-api
 url: https://siliconflow.cn
 summary: Permanently free models inside a mostly paid catalog of 100+ models.
+summary_i18n:
+  id: "Model gratis permanen di dalam katalog 100+ model yang sebagian besar berbayar."
+  zh-CN: "在 100 多个模型、以付费为主的目录中提供永久免费模型。"
 free_type: permanent
 limits: Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token
 signup_url: https://cloud.siliconflow.cn/account/ak
@@ -18,6 +21,9 @@ api:
   base_url: https://api.siliconflow.cn/v1
   keyless: false
 ninerouterx_id: siliconflow
+watch:
+  url: "https://siliconflow.cn/pricing"
+  contains: ["免费"]
 tos: ok
 affiliation: none
 notes: Pricing page lists selected models at no charge (checked 2026-12-16).

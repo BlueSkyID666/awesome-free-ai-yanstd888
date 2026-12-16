@@ -10,6 +10,9 @@ open_source:
   license: MIT
   repo: https://github.com/diegosouzapw/OmniRoute
 notes: Repository now redirects to github.com/cheaper-inference/OmniRoute.
+watch:
+  url: "https://raw.githubusercontent.com/cheaper-inference/OmniRoute/release/v3.8.56/LICENSE"
+  contains: ["MIT License"]
 tos: ok
 affiliation: none
 status: active

@@ -3,6 +3,9 @@ name: Microsoft Copilot
 category: chat
 url: https://copilot.microsoft.com
 summary: Free Copilot assistant with a Microsoft account; some capabilities subject to usage limits.
+summary_i18n:
+  id: "Asisten Copilot gratis dengan akun Microsoft; sebagian kemampuan dibatasi kuota."
+  zh-CN: "使用 Microsoft 账户即可免费使用 Copilot 助手；部分功能有使用限制。"
 free_type: permanent
 signup_url: https://copilot.com/login
 access:

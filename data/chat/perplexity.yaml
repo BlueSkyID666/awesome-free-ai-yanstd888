@@ -3,6 +3,9 @@ name: Perplexity
 category: chat
 url: https://www.perplexity.ai
 summary: Free AI search with cited answers; Pro and Max plans add more models and usage.
+summary_i18n:
+  id: "Pencarian AI gratis dengan jawaban bersumber; paket Pro dan Max menambah model dan kuota."
+  zh-CN: "免费 AI 搜索，回答附带来源；Pro 和 Max 套餐提供更多模型与额度。"
 free_type: permanent
 access:
 - web

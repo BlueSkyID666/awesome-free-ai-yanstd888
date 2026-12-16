@@ -3,6 +3,9 @@ name: Gemini app
 category: chat
 url: https://gemini.google.com
 summary: Free Gemini assistant with access to Gemini, limited features and 15 GB of cloud storage.
+summary_i18n:
+  id: "Asisten Gemini gratis dengan akses ke Gemini, fitur terbatas, dan penyimpanan cloud 15 GB."
+  zh-CN: "免费 Gemini 助手，可使用 Gemini、部分功能及 15 GB 云存储。"
 free_type: permanent
 access:
 - web

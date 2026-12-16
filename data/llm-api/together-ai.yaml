@@ -3,6 +3,9 @@ name: Together AI
 category: llm-api
 url: https://www.together.ai
 summary: One model, Ternary Bonsai 27B, is listed free on the pricing page; limits not published.
+summary_i18n:
+  id: "Satu model, Ternary Bonsai 27B, tercantum gratis di halaman harga; batasnya tidak dipublikasikan."
+  zh-CN: "Ternary Bonsai 27B 一个模型在价格页标为免费；未公布限额。"
 free_type: permanent
 limits: null
 access:
@@ -15,6 +18,9 @@ api:
   openai_compatible: true
   base_url: https://api.together.xyz/v1
   keyless: false
+watch:
+  url: "https://www.together.ai/pricing"
+  contains: ["Ternary Bonsai 27B"]
 tos: caution
 ninerouterx_id: together
 affiliation: none

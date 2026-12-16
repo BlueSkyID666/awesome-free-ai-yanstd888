@@ -3,6 +3,9 @@ name: OpenRouter (:free models)
 category: llm-api
 url: https://openrouter.ai
 summary: Free variants of many models, marked with the :free suffix.
+summary_i18n:
+  id: "Varian gratis dari banyak model, ditandai akhiran :free."
+  zh-CN: "许多模型的免费版本，以 :free 后缀标识。"
 free_type: permanent
 signup_url: https://openrouter.ai/keys
 limits: 20 requests/min; 50/day below 10 credits purchased, 1,000/day at 10+
@@ -16,6 +19,9 @@ api:
   openai_compatible: true
   base_url: https://openrouter.ai/api/v1
   keyless: false
+watch:
+  url: "https://openrouter.ai/docs/api_reference/limits"
+  contains: ["Requests per day"]
 tos: caution
 data_use: null
 ninerouterx_id: openrouter

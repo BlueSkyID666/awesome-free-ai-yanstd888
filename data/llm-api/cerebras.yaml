@@ -3,6 +3,9 @@ name: Cerebras Inference
 category: llm-api
 url: https://cloud.cerebras.ai
 summary: Inference API with a $5 free trial credit and token-based rate limits.
+summary_i18n:
+  id: "API inferensi dengan kredit uji coba gratis $5 dan batas laju berbasis token."
+  zh-CN: "推理 API，提供 5 美元试用额度，并按 token 限速。"
 free_type: trial
 limits: Free Trial, 1M tokens/day per model; 5-15 RPM, 30K TPM
 access:
@@ -16,6 +19,9 @@ api:
   base_url: https://api.cerebras.ai/v1
   keyless: false
 ninerouterx_id: cerebras
+watch:
+  url: "https://inference-docs.cerebras.ai/support/rate-limits"
+  contains: ["$5 in Free Trial credits"]
 tos: ok
 affiliation: none
 status: active

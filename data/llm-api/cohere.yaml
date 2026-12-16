@@ -3,6 +3,9 @@ name: Cohere
 category: llm-api
 url: https://cohere.com
 summary: Trial API key for Command, Embed and Rerank models.
+summary_i18n:
+  id: "API key uji coba untuk model Command, Embed, dan Rerank."
+  zh-CN: "Command、Embed 和 Rerank 模型提供试用 API 密钥。"
 free_type: trial
 signup_url: https://dashboard.cohere.com/api-keys
 limits: 1,000 API calls/month
@@ -17,6 +20,9 @@ api:
   base_url: https://api.cohere.com/v2
   keyless: false
 commercial_use: false
+watch:
+  url: "https://docs.cohere.com/docs/rate-limits"
+  contains: ["Trial keys"]
 tos: ok
 ninerouterx_id: cohere
 affiliation: none

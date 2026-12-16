@@ -3,6 +3,9 @@ name: Alibaba Cloud Model Studio
 category: llm-api
 url: https://bailian.console.alibabacloud.com
 summary: Free token quota per Qwen model for new accounts.
+summary_i18n:
+  id: "Kuota token gratis per model Qwen untuk akun baru."
+  zh-CN: "新账户可获得每个 Qwen 模型的免费 token 配额。"
 free_type: trial
 limits: 1M tokens per model, valid 90 days
 access:
@@ -17,6 +20,9 @@ api:
   keyless: false
 notes: Singapore region only; replace WORKSPACE_ID with your workspace id.
 ninerouterx_id: alibaba
+watch:
+  url: "https://www.alibabacloud.com/help/en/model-studio/new-free-quota"
+  contains: ["free quota is valid"]
 tos: ok
 affiliation: none
 status: active

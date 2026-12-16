@@ -3,6 +3,9 @@ name: ModelScope API-Inference
 category: llm-api
 url: https://modelscope.cn
 summary: Free API inference for registered users on selected open models.
+summary_i18n:
+  id: "Inferensi API gratis untuk pengguna terdaftar pada model terbuka pilihan."
+  zh-CN: "注册用户可在部分开源模型上免费使用 API 推理。"
 free_type: permanent
 limits: null
 signup_url: https://modelscope.cn/my/myaccesstoken

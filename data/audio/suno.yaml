@@ -8,6 +8,9 @@ limits: 50 song credits/day
 access:
 - web
 commercial_use: false
+watch:
+  url: "https://suno.com/pricing"
+  contains: ["50 song credits per day"]
 tos: ok
 affiliation: none
 status: active

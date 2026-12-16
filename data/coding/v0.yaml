@@ -11,6 +11,9 @@ access:
 requires:
   account: true
   credit_card: null
+watch:
+  url: "https://v0.app/pricing"
+  contains: ["7 message/day limit"]
 tos: ok
 affiliation: none
 status: active

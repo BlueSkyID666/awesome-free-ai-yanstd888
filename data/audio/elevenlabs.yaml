@@ -3,11 +3,17 @@ name: ElevenLabs
 category: audio
 url: https://elevenlabs.io
 summary: Monthly free credits for TTS, STT, sound effects, voice design and music; personal use only.
+summary_i18n:
+  id: "Kredit gratis bulanan untuk TTS, STT, efek suara, desain suara, dan musik; hanya untuk penggunaan pribadi."
+  zh-CN: "每月免费额度，用于 TTS、STT、音效、声音设计和音乐；仅限个人使用。"
 free_type: credits
 limits: 10k credits/month
 access:
 - web
 commercial_use: false
+watch:
+  url: "https://elevenlabs.io/pricing"
+  contains: ["10k credits"]
 tos: ok
 affiliation: none
 status: active

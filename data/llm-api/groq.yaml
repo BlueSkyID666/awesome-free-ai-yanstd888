@@ -3,6 +3,9 @@ name: Groq
 category: llm-api
 url: https://groq.com
 summary: Fast LPU inference with a free tier on open models.
+summary_i18n:
+  id: "Inferensi LPU cepat dengan paket gratis untuk model terbuka."
+  zh-CN: "面向开源模型的免费套餐，提供高速 LPU 推理。"
 free_type: permanent
 signup_url: https://console.groq.com/keys
 limits: Per-model RPM/RPD/TPM/TPD caps; see the Free Plan Limits table
@@ -17,6 +20,9 @@ api:
   base_url: https://api.groq.com/openai/v1
   keyless: false
 ninerouterx_id: groq
+watch:
+  url: "https://console.groq.com/docs/rate-limits"
+  contains: ["Free Plan Limits"]
 tos: ok
 affiliation: none
 status: active

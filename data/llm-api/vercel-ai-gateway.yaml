@@ -3,6 +3,9 @@ name: Vercel AI Gateway
 category: llm-api
 url: https://vercel.com/docs/ai-gateway
 summary: Every Vercel team gets $5/month in AI Gateway credits for free-tier models.
+summary_i18n:
+  id: "Setiap tim Vercel mendapat kredit AI Gateway $5/bulan untuk model paket gratis."
+  zh-CN: "每个 Vercel 团队每月获得 5 美元 AI Gateway 额度，用于免费套餐模型。"
 free_type: credits
 limits: $5/month credit, free-tier models only
 requires:
@@ -16,6 +19,9 @@ api:
   base_url: https://ai-gateway.vercel.sh/v1
   keyless: false
 ninerouterx_id: vercel-ai-gateway
+watch:
+  url: "https://vercel.com/docs/ai-gateway/pricing"
+  contains: ["Free and paid tiers"]
 tos: ok
 affiliation: none
 status: active

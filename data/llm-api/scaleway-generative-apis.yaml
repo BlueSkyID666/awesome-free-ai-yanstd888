@@ -3,6 +3,9 @@ name: Scaleway Generative APIs
 category: llm-api
 url: https://www.scaleway.com/en/generative-apis/
 summary: Free token allowance on hosted open models in Europe.
+summary_i18n:
+  id: "Jatah token gratis untuk model terbuka ter-host di Eropa."
+  zh-CN: "欧洲托管的开源模型提供免费 token 额度。"
 free_type: trial
 limits: 1,000,000 tokens for new customers
 access:
@@ -12,6 +15,9 @@ api:
   base_url: https://api.scaleway.ai/v1
   keyless: false
 ninerouterx_id: scaleway
+watch:
+  url: "https://www.scaleway.com/en/generative-apis/"
+  contains: ["1,000,000 tokens"]
 tos: ok
 affiliation: none
 notes: 1,000,000 free tokens for every new customer, then pay-as-you-go (checked 2026-12-16).

@@ -9,6 +9,9 @@ access:
 - web
 requires:
   account: true
+watch:
+  url: "https://modal.com/pricing"
+  contains: ["$30 / month free credits"]
 tos: ok
 affiliation: none
 status: active

@@ -3,6 +3,9 @@ name: Gemini image generation
 category: image
 url: https://gemini.google.com
 summary: Image generation and editing in the free Gemini app.
+summary_i18n:
+  id: "Pembuatan dan pengeditan gambar di aplikasi Gemini gratis."
+  zh-CN: "在免费 Gemini 应用中生成和编辑图像。"
 free_type: permanent
 limits: Up to four images with a single prompt
 access:

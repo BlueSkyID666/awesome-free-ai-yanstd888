@@ -3,6 +3,9 @@ name: OVHcloud AI Endpoints
 category: llm-api
 url: https://www.ovhcloud.com/en/public-cloud/ai-endpoints/
 summary: Anonymous free access to open-weight models hosted in the EU, with no API key.
+summary_i18n:
+  id: "Akses gratis anonim ke model terbuka yang di-host di UE, tanpa API key."
+  zh-CN: "匿名免费访问托管在欧盟的开源权重模型，无需 API 密钥。"
 free_type: permanent
 limits: 2 requests/minute per IP per model anonymously; 400/minute per project with a key
 access:
@@ -16,6 +19,9 @@ api:
   base_url: https://oai.endpoints.kepler.ai.cloud.ovh.net/v1
   keyless: true
 ninerouterx_id: ovh
+watch:
+  url: "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-capabilities"
+  contains: ["Anonymous : 2 requests per minute"]
 tos: ok
 affiliation: none
 status: active

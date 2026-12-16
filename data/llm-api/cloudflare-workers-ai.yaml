@@ -3,6 +3,9 @@ name: Cloudflare Workers AI
 category: llm-api
 url: https://developers.cloudflare.com/workers-ai/
 summary: Daily free neuron allowance for text, image and speech models on Workers AI.
+summary_i18n:
+  id: "Jatah neuron gratis harian untuk model teks, gambar, dan suara di Workers AI."
+  zh-CN: "Workers AI 每天提供免费 neuron 额度，用于文本、图像和语音模型。"
 free_type: permanent
 signup_url: https://dash.cloudflare.com/profile/api-tokens
 limits: 10,000 Neurons/day
@@ -18,6 +21,9 @@ api:
   keyless: false
 ninerouterx_id: cloudflare-ai
 notes: 'OpenAI-compatible base URL includes your account id: https://api.cloudflare.com/client/v4/accounts/ACCOUNT_ID/ai/v1'
+watch:
+  url: "https://developers.cloudflare.com/workers-ai/platform/pricing/"
+  contains: ["10,000 Neurons"]
 tos: ok
 affiliation: none
 status: active

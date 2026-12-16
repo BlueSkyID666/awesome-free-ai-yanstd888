@@ -14,6 +14,9 @@ requires:
 open_source:
   license: Open WebUI License
   repo: https://github.com/open-webui/open-webui
+watch:
+  url: "https://raw.githubusercontent.com/open-webui/open-webui/main/LICENSE"
+  contains: ["Open WebUI License"]
 tos: ok
 affiliation: none
 status: active

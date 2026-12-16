@@ -3,6 +3,9 @@ name: Google AI Studio (Gemini API)
 category: llm-api
 url: https://aistudio.google.com
 summary: Free tier for many Gemini models; input and output tokens are free of charge with per-model rate limits.
+summary_i18n:
+  id: "Paket gratis untuk banyak model Gemini; token input dan output gratis dengan batas laju per model."
+  zh-CN: "多个 Gemini 模型提供免费套餐；输入和输出 token 免费，但有按模型的速度限制。"
 free_type: permanent
 signup_url: https://aistudio.google.com/app/apikey
 limits: null
@@ -19,6 +22,9 @@ api:
   keyless: false
 data_use: Free-tier prompts may be used to improve Google products.
 ninerouterx_id: gemini
+watch:
+  url: "https://aistudio.google.com/docs/pricing"
+  contains: ["Start building free of charge"]
 tos: caution
 affiliation: none
 status: active

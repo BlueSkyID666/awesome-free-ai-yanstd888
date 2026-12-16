@@ -3,6 +3,9 @@ name: Kaggle Notebooks
 category: gpu-notebooks
 url: https://www.kaggle.com/code
 summary: Weekly free GPU quota for notebooks; a Kaggle account is required.
+summary_i18n:
+  id: "Kuota GPU gratis mingguan untuk notebook; akun Kaggle diperlukan."
+  zh-CN: "笔记本每周免费 GPU 配额；需要 Kaggle 账户。"
 free_type: permanent
 limits: 30 GPU hours/week (quota resets weekly); 12 hours per session
 access:

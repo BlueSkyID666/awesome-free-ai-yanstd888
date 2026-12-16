@@ -3,6 +3,9 @@ name: Kilo Gateway
 category: llm-api
 url: https://kilo.ai
 summary: Free model pool through Kilo Gateway, with an Auto Free router across free models.
+summary_i18n:
+  id: "Kumpulan model gratis lewat Kilo Gateway, dengan router Auto Free antar model gratis."
+  zh-CN: "通过 Kilo Gateway 提供免费模型池，并用 Auto Free 路由在免费模型间切换。"
 free_type: permanent
 signup_url: https://app.kilo.ai/profile
 limits: null
@@ -18,6 +21,9 @@ api:
   keyless: false
   models_endpoint_public: true
 ninerouterx_id: kilo-gateway
+watch:
+  url: "https://kilo.ai/pricing"
+  contains: ["Auto Free routes to free models"]
 tos: ok
 affiliation: none
 status: active

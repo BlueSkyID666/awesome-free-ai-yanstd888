@@ -14,6 +14,9 @@ requires:
 open_source:
   license: Apache-2.0
   repo: https://github.com/janhq/jan
+watch:
+  url: "https://raw.githubusercontent.com/janhq/jan/main/LICENSE"
+  contains: ["Licensed under the Apache License, Version 2.0"]
 tos: ok
 affiliation: none
 status: active

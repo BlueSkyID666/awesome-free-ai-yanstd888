@@ -3,6 +3,9 @@ name: Gonka Broker
 category: llm-api
 url: https://gonkabroker.com
 summary: Monthly free tier of at least 1M tokens across open models, renewed each calendar month.
+summary_i18n:
+  id: "Paket gratis bulanan minimal 1 juta token untuk berbagai model terbuka, diperbarui tiap bulan kalender."
+  zh-CN: "每月免费套餐，跨开源模型至少 100 万 token，按自然月更新。"
 free_type: permanent
 signup_url: https://app.gonkabroker.com/signup
 limits: At least 1M tokens/month, renewed monthly
@@ -17,6 +20,9 @@ api:
   base_url: https://proxy.gonkabroker.com/v1
   keyless: false
   models_endpoint_public: true
+watch:
+  url: "https://gonkabroker.com/"
+  contains: ["free tier of at least 1M tokens"]
 tos: caution
 affiliation: none
 status: active

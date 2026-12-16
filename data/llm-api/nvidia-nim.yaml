@@ -3,6 +3,9 @@ name: NVIDIA NIM
 category: llm-api
 url: https://build.nvidia.com
 summary: Free serverless API endpoints for hosted models, intended for development.
+summary_i18n:
+  id: "Endpoint API serverless gratis untuk model ter-host, ditujukan untuk pengembangan."
+  zh-CN: "托管模型提供免费无服务器 API 端点，面向开发用途。"
 free_type: trial
 signup_url: https://build.nvidia.com/explore/discover
 limits: null
@@ -17,6 +20,9 @@ api:
   base_url: https://integrate.api.nvidia.com/v1
   keyless: false
 ninerouterx_id: nvidia
+watch:
+  url: "https://build.nvidia.com/explore/discover"
+  contains: ["Free serverless APIs"]
 tos: ok
 affiliation: none
 status: active

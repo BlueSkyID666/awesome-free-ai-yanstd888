@@ -3,6 +3,9 @@ name: Baseten
 category: llm-api
 url: https://app.baseten.co
 summary: New workspaces receive testing and deployment credits; no perpetual free plan.
+summary_i18n:
+  id: "Workspace baru mendapat kredit uji dan deployment; tidak ada paket gratis permanen."
+  zh-CN: "新工作区可获得测试和部署额度；没有永久免费套餐。"
 free_type: trial
 limits: null
 access:
@@ -12,6 +15,9 @@ requires:
   credit_card: null
   phone: null
 ninerouterx_id: baseten
+watch:
+  url: "https://docs.baseten.co/organization/billing"
+  contains: ["New workspaces receive credits"]
 tos: ok
 affiliation: none
 status: active

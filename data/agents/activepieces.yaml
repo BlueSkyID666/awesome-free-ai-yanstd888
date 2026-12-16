@@ -10,6 +10,9 @@ access:
 open_source:
   license: MIT (community edition)
   repo: https://github.com/activepieces/activepieces
+watch:
+  url: "https://raw.githubusercontent.com/activepieces/activepieces/main/LICENSE"
+  contains: ["Content outside of the above mentioned directories"]
 tos: ok
 affiliation: none
 status: active

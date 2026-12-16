@@ -3,6 +3,9 @@ name: Mistral Le Chat
 category: chat
 url: https://chat.mistral.ai
 summary: Free Mistral plan with limited messages, web searches and coding sessions.
+summary_i18n:
+  id: "Paket Mistral gratis dengan pesan, pencarian web, dan sesi coding terbatas."
+  zh-CN: "免费 Mistral 套餐，消息、网页搜索和编程会话有额度限制。"
 free_type: permanent
 access:
 - web
@@ -12,6 +15,9 @@ requires:
   credit_card: null
   phone: null
 limits: Limited messages and web searches; limited coding sessions
+watch:
+  url: "https://mistral.ai/pricing"
+  contains: ["Limited messages and web searches"]
 tos: ok
 affiliation: none
 status: active

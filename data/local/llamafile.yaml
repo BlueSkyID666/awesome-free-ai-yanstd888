@@ -14,6 +14,9 @@ requires:
 open_source:
   license: Apache-2.0
   repo: https://github.com/mozilla-ai/llamafile
+watch:
+  url: "https://raw.githubusercontent.com/mozilla-ai/llamafile/main/LICENSE"
+  contains: ["The Apache 2.0 License"]
 tos: ok
 affiliation: none
 status: active

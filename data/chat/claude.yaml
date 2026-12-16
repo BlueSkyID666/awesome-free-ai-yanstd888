@@ -3,6 +3,9 @@ name: Claude
 category: chat
 url: https://claude.com
 summary: Free plan with limited usage every 5 hours and every week on Claude.
+summary_i18n:
+  id: "Paket gratis dengan pemakaian terbatas setiap 5 jam dan setiap minggu di Claude."
+  zh-CN: "免费套餐：Claude 每 5 小时及每周的使用额度有限。"
 free_type: permanent
 signup_url: https://claude.ai/login?plan=free
 access:

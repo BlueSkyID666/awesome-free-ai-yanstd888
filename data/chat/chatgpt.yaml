@@ -3,6 +3,9 @@ name: ChatGPT
 category: chat
 url: https://chatgpt.com
 summary: Free plan with unlimited text chats on GPT-6 and limited uploads, image creation, voice and deep research.
+summary_i18n:
+  id: "Paket gratis dengan chat teks tanpa batas di GPT-6 dan batas untuk unggahan, pembuatan gambar, suara, dan riset mendalam."
+  zh-CN: "免费套餐：GPT-6 文本对话不限量，上传、图像生成、语音和深度研究有额度限制。"
 free_type: permanent
 access:
 - web
@@ -12,6 +15,9 @@ requires:
   credit_card: null
   phone: null
 limits: Unlimited text chats with GPT-6; limited uploads, image creation, voice and deep research
+watch:
+  url: "https://openai.com/chatgpt/pricing/"
+  contains: ["The free version of ChatGPT is available to everyone."]
 tos: ok
 affiliation: none
 status: active

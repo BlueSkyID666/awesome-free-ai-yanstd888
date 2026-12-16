@@ -3,6 +3,9 @@ name: Aion Labs
 category: llm-api
 url: https://www.aionlabs.ai
 summary: Free tier with a daily credit allowance for the API, agent jobs and browser chat.
+summary_i18n:
+  id: "Paket gratis dengan jatah kredit harian untuk API, tugas agent, dan chat browser."
+  zh-CN: "免费套餐每日提供额度，可用于 API、Agent 任务和浏览器对话。"
 free_type: permanent
 signup_url: https://www.aionlabs.ai/app/api-keys/
 limits: 15 RPM, 20K tokens/minute, 20K tokens/day
@@ -18,6 +21,9 @@ api:
   base_url: https://api.aionlabs.ai/v1
   keyless: false
 ninerouterx_id: aion
+watch:
+  url: "https://www.aionlabs.ai/docs/rate-limits/"
+  contains: ["Free 20,000"]
 tos: ok
 affiliation: none
 status: active

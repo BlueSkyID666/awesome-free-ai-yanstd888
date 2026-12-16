@@ -3,6 +3,9 @@ name: SambaNova Cloud
 category: llm-api
 url: https://cloud.sambanova.ai
 summary: Free-tier API access to open models with daily rate limits.
+summary_i18n:
+  id: "Akses API paket gratis ke model terbuka dengan batas laju harian."
+  zh-CN: "免费套餐 API 访问开源模型，有每日速度限制。"
 free_type: permanent
 limits: 20 RPM, 20 RPD, 200K TPD per model (Free Tier)
 access:
@@ -16,6 +19,9 @@ api:
   base_url: https://api.sambanova.ai/v1
   keyless: false
 ninerouterx_id: sambanova
+watch:
+  url: "https://docs.sambanova.ai/docs/en/api-reference/using-the-api/rate-limits"
+  contains: ["Free Tier"]
 tos: ok
 affiliation: none
 notes: Free Tier applies when no payment method is linked; limits are per model. No $5 signup credit is stated.

@@ -4,7 +4,7 @@
   "repo": "https://github.com/yanstd888/awesome-free-ai",
   "site": "https://yanstd888.github.io/awesome-free-ai",
   "updated": "2026-12-16",
-  "bot_checked_at": "2026-12-16T08:18:02.754Z",
+  "bot_checked_at": "2026-12-16T11:33:49.256Z",
   "counts": {
     "total": 163,
     "verified": 137,
@@ -111,6 +111,10 @@
       "category": "llm-api",
       "url": "https://studio.ai21.com",
       "summary": "Free trial credit for AI21 foundation models, with no credit card required.",
+      "summary_i18n": {
+        "id": "Kredit uji coba gratis untuk model dasar AI21, tanpa kartu kredit.",
+        "zh-CN": "AI21 基础模型提供免费试用额度，无需信用卡。"
+      },
       "free_type": "trial",
       "limits": "$10 credit, valid for 7 days",
       "access": [
@@ -122,6 +126,12 @@
         "phone": null
       },
       "ninerouterx_id": "ai21",
+      "watch": {
+        "url": "https://www.ai21.com/pricing/",
+        "contains": [
+          "$10 credits"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -139,7 +149,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:51.375Z",
+      "bot_checked_at": "2026-12-16T11:33:29.763Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ai21/"
     },
     {
@@ -148,6 +158,10 @@
       "category": "llm-api",
       "url": "https://www.aionlabs.ai",
       "summary": "Free tier with a daily credit allowance for the API, agent jobs and browser chat.",
+      "summary_i18n": {
+        "id": "Paket gratis dengan jatah kredit harian untuk API, tugas agent, dan chat browser.",
+        "zh-CN": "免费套餐每日提供额度，可用于 API、Agent 任务和浏览器对话。"
+      },
       "free_type": "permanent",
       "signup_url": "https://www.aionlabs.ai/app/api-keys/",
       "limits": "15 RPM, 20K tokens/minute, 20K tokens/day",
@@ -166,6 +180,12 @@
         "keyless": false
       },
       "ninerouterx_id": "aion",
+      "watch": {
+        "url": "https://www.aionlabs.ai/docs/rate-limits/",
+        "contains": [
+          "Free 20,000"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -183,7 +203,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:51.425Z",
+      "bot_checked_at": "2026-12-16T11:33:30.227Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/aion-labs/"
     },
     {
@@ -192,6 +212,10 @@
       "category": "llm-api",
       "url": "https://bailian.console.alibabacloud.com",
       "summary": "Free token quota per Qwen model for new accounts.",
+      "summary_i18n": {
+        "id": "Kuota token gratis per model Qwen untuk akun baru.",
+        "zh-CN": "新账户可获得每个 Qwen 模型的免费 token 配额。"
+      },
       "free_type": "trial",
       "limits": "1M tokens per model, valid 90 days",
       "access": [
@@ -209,6 +233,12 @@
       },
       "notes": "Singapore region only; replace WORKSPACE_ID with your workspace id.",
       "ninerouterx_id": "alibaba",
+      "watch": {
+        "url": "https://www.alibabacloud.com/help/en/model-studio/new-free-quota",
+        "contains": [
+          "free quota is valid"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -231,7 +261,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:51.513Z",
+      "bot_checked_at": "2026-12-16T11:33:30.236Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/alibaba-model-studio/"
     },
     {
@@ -240,6 +270,10 @@
       "category": "llm-api",
       "url": "https://anyapi.ai",
       "summary": "Unified API gateway with a free plan of 100K tokens a day.",
+      "summary_i18n": {
+        "id": "Gateway API terpadu dengan paket gratis 100K token per hari.",
+        "zh-CN": "统一 API 网关，免费套餐每天 100K token。"
+      },
       "free_type": "permanent",
       "limits": "Free: 100K AnyTokens/day; all free models",
       "requires": {
@@ -251,6 +285,12 @@
         "openai_compatible": true,
         "base_url": "https://api.anyapi.ai/v1",
         "keyless": false
+      },
+      "watch": {
+        "url": "https://anyapi.ai/pricing",
+        "contains": [
+          "100K / day"
+        ]
       },
       "tos": "ok",
       "affiliation": "none",
@@ -278,7 +318,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-16T11:33:30.574Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/anyapi/"
     },
     {
@@ -287,6 +327,10 @@
       "category": "llm-api",
       "url": "https://axforge.ai",
       "summary": "Free monthly token allowance on open chat models hosted in the EU.",
+      "summary_i18n": {
+        "id": "Jatah token gratis bulanan untuk model chat terbuka yang di-host di UE.",
+        "zh-CN": "每月免费 token 额度，适用于托管在欧盟的开源对话模型。"
+      },
       "free_type": "permanent",
       "signup_url": "https://console.axforge.ai/",
       "limits": "3M free tokens every 30 days, shared across 10 models",
@@ -303,6 +347,12 @@
         "openai_compatible": true,
         "base_url": "https://api.axforge.ai/v1",
         "keyless": false
+      },
+      "watch": {
+        "url": "https://axforge.ai/free-llm-api/",
+        "contains": [
+          "3M free tokens"
+        ]
       },
       "tos": "ok",
       "affiliation": "none",
@@ -321,7 +371,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:51.514Z",
+      "bot_checked_at": "2026-12-16T11:33:30.617Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/axforge/"
     },
     {
@@ -330,6 +380,10 @@
       "category": "llm-api",
       "url": "https://app.baseten.co",
       "summary": "New workspaces receive testing and deployment credits; no perpetual free plan.",
+      "summary_i18n": {
+        "id": "Workspace baru mendapat kredit uji dan deployment; tidak ada paket gratis permanen.",
+        "zh-CN": "新工作区可获得测试和部署额度；没有永久免费套餐。"
+      },
       "free_type": "trial",
       "limits": null,
       "access": [
@@ -341,6 +395,12 @@
         "phone": null
       },
       "ninerouterx_id": "baseten",
+      "watch": {
+        "url": "https://docs.baseten.co/organization/billing",
+        "contains": [
+          "New workspaces receive credits"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -358,7 +418,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:51.714Z",
+      "bot_checked_at": "2026-12-16T11:33:30.699Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/baseten/"
     },
     {
@@ -367,6 +427,10 @@
       "category": "llm-api",
       "url": "https://cloud.cerebras.ai",
       "summary": "Inference API with a $5 free trial credit and token-based rate limits.",
+      "summary_i18n": {
+        "id": "API inferensi dengan kredit uji coba gratis $5 dan batas laju berbasis token.",
+        "zh-CN": "推理 API，提供 5 美元试用额度，并按 token 限速。"
+      },
       "free_type": "trial",
       "limits": "Free Trial, 1M tokens/day per model; 5-15 RPM, 30K TPM",
       "access": [
@@ -383,6 +447,12 @@
         "keyless": false
       },
       "ninerouterx_id": "cerebras",
+      "watch": {
+        "url": "https://inference-docs.cerebras.ai/support/rate-limits",
+        "contains": [
+          "$5 in Free Trial credits"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -400,7 +470,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:51.730Z",
+      "bot_checked_at": "2026-12-16T11:33:30.788Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cerebras/"
     },
     {
@@ -409,6 +479,10 @@
       "category": "llm-api",
       "url": "https://developers.cloudflare.com/workers-ai/",
       "summary": "Daily free neuron allowance for text, image and speech models on Workers AI.",
+      "summary_i18n": {
+        "id": "Jatah neuron gratis harian untuk model teks, gambar, dan suara di Workers AI.",
+        "zh-CN": "Workers AI 每天提供免费 neuron 额度，用于文本、图像和语音模型。"
+      },
       "free_type": "permanent",
       "signup_url": "https://dash.cloudflare.com/profile/api-tokens",
       "limits": "10,000 Neurons/day",
@@ -427,6 +501,12 @@
       },
       "ninerouterx_id": "cloudflare-ai",
       "notes": "OpenAI-compatible base URL includes your account id: https://api.cloudflare.com/client/v4/accounts/ACCOUNT_ID/ai/v1",
+      "watch": {
+        "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+        "contains": [
+          "10,000 Neurons"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -444,7 +524,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:51.884Z",
+      "bot_checked_at": "2026-12-16T11:33:31.029Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cloudflare-workers-ai/"
     },
     {
@@ -453,6 +533,10 @@
       "category": "llm-api",
       "url": "https://cohere.com",
       "summary": "Trial API key for Command, Embed and Rerank models.",
+      "summary_i18n": {
+        "id": "API key uji coba untuk model Command, Embed, dan Rerank.",
+        "zh-CN": "Command、Embed 和 Rerank 模型提供试用 API 密钥。"
+      },
       "free_type": "trial",
       "signup_url": "https://dashboard.cohere.com/api-keys",
       "limits": "1,000 API calls/month",
@@ -470,6 +554,12 @@
         "keyless": false
       },
       "commercial_use": false,
+      "watch": {
+        "url": "https://docs.cohere.com/docs/rate-limits",
+        "contains": [
+          "Trial keys"
+        ]
+      },
       "tos": "ok",
       "ninerouterx_id": "cohere",
       "affiliation": "none",
@@ -488,7 +578,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:52.077Z",
+      "bot_checked_at": "2026-12-16T11:33:31.089Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cohere/"
     },
     {
@@ -497,6 +587,10 @@
       "category": "llm-api",
       "url": "https://free.ai",
       "summary": "OpenAI-compatible API with a free daily token pool on self-hosted models.",
+      "summary_i18n": {
+        "id": "API kompatibel OpenAI dengan kumpulan token gratis harian untuk model yang di-host sendiri.",
+        "zh-CN": "兼容 OpenAI 的 API，自托管模型每天提供免费 token 池。"
+      },
       "free_type": "permanent",
       "limits": "Free: 30K tokens/day; monthly request cap depends on plan",
       "requires": {
@@ -508,6 +602,12 @@
         "openai_compatible": true,
         "base_url": "https://api.free.ai/v1",
         "keyless": false
+      },
+      "watch": {
+        "url": "https://free.ai/pricing/",
+        "contains": [
+          "30K/day"
+        ]
       },
       "tos": "ok",
       "affiliation": "none",
@@ -534,7 +634,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-16T11:33:31.460Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/free-ai/"
     },
     {
@@ -543,6 +643,10 @@
       "category": "llm-api",
       "url": "https://gonkabroker.com",
       "summary": "Monthly free tier of at least 1M tokens across open models, renewed each calendar month.",
+      "summary_i18n": {
+        "id": "Paket gratis bulanan minimal 1 juta token untuk berbagai model terbuka, diperbarui tiap bulan kalender.",
+        "zh-CN": "每月免费套餐，跨开源模型至少 100 万 token，按自然月更新。"
+      },
       "free_type": "permanent",
       "signup_url": "https://app.gonkabroker.com/signup",
       "limits": "At least 1M tokens/month, renewed monthly",
@@ -559,6 +663,12 @@
         "base_url": "https://proxy.gonkabroker.com/v1",
         "keyless": false,
         "models_endpoint_public": true
+      },
+      "watch": {
+        "url": "https://gonkabroker.com/",
+        "contains": [
+          "free tier of at least 1M tokens"
+        ]
       },
       "tos": "caution",
       "affiliation": "none",
@@ -577,7 +687,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:52.323Z",
+      "bot_checked_at": "2026-12-16T11:33:31.641Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/gonka-broker/"
     },
     {
@@ -586,6 +696,10 @@
       "category": "llm-api",
       "url": "https://aistudio.google.com",
       "summary": "Free tier for many Gemini models; input and output tokens are free of charge with per-model rate limits.",
+      "summary_i18n": {
+        "id": "Paket gratis untuk banyak model Gemini; token input dan output gratis dengan batas laju per model.",
+        "zh-CN": "多个 Gemini 模型提供免费套餐；输入和输出 token 免费，但有按模型的速度限制。"
+      },
       "free_type": "permanent",
       "signup_url": "https://aistudio.google.com/app/apikey",
       "limits": null,
@@ -605,6 +719,12 @@
       },
       "data_use": "Free-tier prompts may be used to improve Google products.",
       "ninerouterx_id": "gemini",
+      "watch": {
+        "url": "https://aistudio.google.com/docs/pricing",
+        "contains": [
+          "Start building free of charge"
+        ]
+      },
       "tos": "caution",
       "affiliation": "none",
       "status": "active",
@@ -627,7 +747,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:52.334Z",
+      "bot_checked_at": "2026-12-16T11:33:31.970Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/google-ai-studio/"
     },
     {
@@ -636,6 +756,10 @@
       "category": "llm-api",
       "url": "https://groq.com",
       "summary": "Fast LPU inference with a free tier on open models.",
+      "summary_i18n": {
+        "id": "Inferensi LPU cepat dengan paket gratis untuk model terbuka.",
+        "zh-CN": "面向开源模型的免费套餐，提供高速 LPU 推理。"
+      },
       "free_type": "permanent",
       "signup_url": "https://console.groq.com/keys",
       "limits": "Per-model RPM/RPD/TPM/TPD caps; see the Free Plan Limits table",
@@ -653,6 +777,12 @@
         "keyless": false
       },
       "ninerouterx_id": "groq",
+      "watch": {
+        "url": "https://console.groq.com/docs/rate-limits",
+        "contains": [
+          "Free Plan Limits"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -670,7 +800,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:52.434Z",
+      "bot_checked_at": "2026-12-16T11:33:32.082Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/groq/"
     },
     {
@@ -679,6 +809,10 @@
       "category": "llm-api",
       "url": "https://inpherio.co.uk",
       "summary": "UK marketplace with free calls on marketplace models badged Free, under hourly and daily caps.",
+      "summary_i18n": {
+        "id": "Marketplace Inggris dengan panggilan gratis untuk model berlabel Free, dibatasi per jam dan per hari.",
+        "zh-CN": "英国模型市场，标注 Free 的模型可免费调用，但有每小时和每日上限。"
+      },
       "free_type": "permanent",
       "signup_url": "https://inpherio.co.uk/register",
       "limits": "25 free calls/day total; up to 20 calls/hour per free model",
@@ -695,6 +829,12 @@
         "base_url": "https://inpherio.co.uk/v1",
         "keyless": false,
         "models_endpoint_public": true
+      },
+      "watch": {
+        "url": "https://inpherio.co.uk/",
+        "contains": [
+          "free model has its own hourly limit"
+        ]
       },
       "tos": "ok",
       "affiliation": "none",
@@ -718,7 +858,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:52.577Z",
+      "bot_checked_at": "2026-12-16T11:33:32.151Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/inpherio/"
     },
     {
@@ -727,6 +867,10 @@
       "category": "llm-api",
       "url": "https://kilo.ai",
       "summary": "Free model pool through Kilo Gateway, with an Auto Free router across free models.",
+      "summary_i18n": {
+        "id": "Kumpulan model gratis lewat Kilo Gateway, dengan router Auto Free antar model gratis.",
+        "zh-CN": "通过 Kilo Gateway 提供免费模型池，并用 Auto Free 路由在免费模型间切换。"
+      },
       "free_type": "permanent",
       "signup_url": "https://app.kilo.ai/profile",
       "limits": null,
@@ -745,6 +889,12 @@
         "models_endpoint_public": true
       },
       "ninerouterx_id": "kilo-gateway",
+      "watch": {
+        "url": "https://kilo.ai/pricing",
+        "contains": [
+          "Auto Free routes to free models"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -767,7 +917,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:52.612Z",
+      "bot_checked_at": "2026-12-16T11:33:32.400Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kilo-gateway/"
     },
     {
@@ -776,6 +926,10 @@
       "category": "llm-api",
       "url": "https://modelscope.cn",
       "summary": "Free API inference for registered users on selected open models.",
+      "summary_i18n": {
+        "id": "Inferensi API gratis untuk pengguna terdaftar pada model terbuka pilihan.",
+        "zh-CN": "注册用户可在部分开源模型上免费使用 API 推理。"
+      },
       "free_type": "permanent",
       "limits": null,
       "signup_url": "https://modelscope.cn/my/myaccesstoken",
@@ -816,7 +970,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:53.235Z",
+      "bot_checked_at": "2026-12-16T11:23:07.836Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/modelscope/"
     },
     {
@@ -825,6 +979,10 @@
       "category": "llm-api",
       "url": "https://tokenfactory.nebius.com",
       "summary": "Nebius Token Factory serves open models; AI Cloud credits are available via the AI Builder Program.",
+      "summary_i18n": {
+        "id": "Nebius Token Factory melayani model terbuka; kredit AI Cloud tersedia lewat AI Builder Program.",
+        "zh-CN": "Nebius Token Factory 提供开源模型；AI Cloud 额度可通过 AI Builder Program 获取。"
+      },
       "free_type": "trial",
       "limits": "$25 in AI Cloud credits via the AI Builder Program",
       "access": [
@@ -865,7 +1023,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:53.367Z",
+      "bot_checked_at": "2026-12-16T11:23:08.131Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/nebius/"
     },
     {
@@ -874,6 +1032,10 @@
       "category": "llm-api",
       "url": "https://build.nvidia.com",
       "summary": "Free serverless API endpoints for hosted models, intended for development.",
+      "summary_i18n": {
+        "id": "Endpoint API serverless gratis untuk model ter-host, ditujukan untuk pengembangan.",
+        "zh-CN": "托管模型提供免费无服务器 API 端点，面向开发用途。"
+      },
       "free_type": "trial",
       "signup_url": "https://build.nvidia.com/explore/discover",
       "limits": null,
@@ -891,6 +1053,12 @@
         "keyless": false
       },
       "ninerouterx_id": "nvidia",
+      "watch": {
+        "url": "https://build.nvidia.com/explore/discover",
+        "contains": [
+          "Free serverless APIs"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -908,7 +1076,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:53.390Z",
+      "bot_checked_at": "2026-12-16T11:33:32.538Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/nvidia-nim/"
     },
     {
@@ -917,6 +1085,10 @@
       "category": "llm-api",
       "url": "https://opencode.ai/docs/zen/",
       "summary": "Coding-model API with a rotating free tier, usable only through the OpenCode client.",
+      "summary_i18n": {
+        "id": "API model coding dengan paket gratis bergilir, hanya bisa dipakai lewat klien OpenCode.",
+        "zh-CN": "编程模型 API，提供轮换的免费套餐，仅能通过 OpenCode 客户端使用。"
+      },
       "free_type": "permanent",
       "access": [
         "api",
@@ -933,6 +1105,12 @@
         "keyless": false
       },
       "ninerouterx_id": "opencode-zen",
+      "watch": {
+        "url": "https://opencode.ai/docs/console/models/",
+        "contains": [
+          "Free-tier chat models"
+        ]
+      },
       "tos": "caution",
       "affiliation": "none",
       "notes": "Free models are limited-time and require the OpenCode client; paid models or Go are for other clients.",
@@ -951,7 +1129,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:53.427Z",
+      "bot_checked_at": "2026-12-16T11:33:32.881Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/opencode-zen/"
     },
     {
@@ -960,6 +1138,10 @@
       "category": "llm-api",
       "url": "https://openrouter.ai",
       "summary": "Free variants of many models, marked with the :free suffix.",
+      "summary_i18n": {
+        "id": "Varian gratis dari banyak model, ditandai akhiran :free.",
+        "zh-CN": "许多模型的免费版本，以 :free 后缀标识。"
+      },
       "free_type": "permanent",
       "signup_url": "https://openrouter.ai/keys",
       "limits": "20 requests/min; 50/day below 10 credits purchased, 1,000/day at 10+",
@@ -975,6 +1157,12 @@
         "openai_compatible": true,
         "base_url": "https://openrouter.ai/api/v1",
         "keyless": false
+      },
+      "watch": {
+        "url": "https://openrouter.ai/docs/api_reference/limits",
+        "contains": [
+          "Requests per day"
+        ]
       },
       "tos": "caution",
       "data_use": null,
@@ -996,7 +1184,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:53.489Z",
+      "bot_checked_at": "2026-12-16T11:33:32.994Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/openrouter-free/"
     },
     {
@@ -1005,6 +1193,10 @@
       "category": "llm-api",
       "url": "https://www.orcarouter.ai",
       "summary": "OpenAI-compatible router with always-free open-weight models.",
+      "summary_i18n": {
+        "id": "Router kompatibel OpenAI dengan model terbuka yang selalu gratis.",
+        "zh-CN": "兼容 OpenAI 的路由器，提供永久免费的开源权重模型。"
+      },
       "free_type": "permanent",
       "limits": "Free models: 10 RPM, 50 requests/day (20 RPM, 800/day after $20 paid)",
       "requires": {
@@ -1043,7 +1235,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-16T11:31:50.266Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/orcarouter/"
     },
     {
@@ -1052,6 +1244,10 @@
       "category": "llm-api",
       "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",
       "summary": "Anonymous free access to open-weight models hosted in the EU, with no API key.",
+      "summary_i18n": {
+        "id": "Akses gratis anonim ke model terbuka yang di-host di UE, tanpa API key.",
+        "zh-CN": "匿名免费访问托管在欧盟的开源权重模型，无需 API 密钥。"
+      },
       "free_type": "permanent",
       "limits": "2 requests/minute per IP per model anonymously; 400/minute per project with a key",
       "access": [
@@ -1068,6 +1264,12 @@
         "keyless": true
       },
       "ninerouterx_id": "ovh",
+      "watch": {
+        "url": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-capabilities",
+        "contains": [
+          "Anonymous : 2 requests per minute"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -1085,7 +1287,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:53.623Z",
+      "bot_checked_at": "2026-12-16T11:33:33.134Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ovhcloud-ai-endpoints/"
     },
     {
@@ -1094,6 +1296,10 @@
       "category": "llm-api",
       "url": "https://cloud.sambanova.ai",
       "summary": "Free-tier API access to open models with daily rate limits.",
+      "summary_i18n": {
+        "id": "Akses API paket gratis ke model terbuka dengan batas laju harian.",
+        "zh-CN": "免费套餐 API 访问开源模型，有每日速度限制。"
+      },
       "free_type": "permanent",
       "limits": "20 RPM, 20 RPD, 200K TPD per model (Free Tier)",
       "access": [
@@ -1110,6 +1316,12 @@
         "keyless": false
       },
       "ninerouterx_id": "sambanova",
+      "watch": {
+        "url": "https://docs.sambanova.ai/docs/en/api-reference/using-the-api/rate-limits",
+        "contains": [
+          "Free Tier"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "notes": "Free Tier applies when no payment method is linked; limits are per model. No $5 signup credit is stated.",
@@ -1130,7 +1342,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:53.720Z",
+      "bot_checked_at": "2026-12-16T11:33:33.523Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/sambanova/"
     },
     {
@@ -1139,6 +1351,10 @@
       "category": "llm-api",
       "url": "https://www.scaleway.com/en/generative-apis/",
       "summary": "Free token allowance on hosted open models in Europe.",
+      "summary_i18n": {
+        "id": "Jatah token gratis untuk model terbuka ter-host di Eropa.",
+        "zh-CN": "欧洲托管的开源模型提供免费 token 额度。"
+      },
       "free_type": "trial",
       "limits": "1,000,000 tokens for new customers",
       "access": [
@@ -1150,6 +1366,12 @@
         "keyless": false
       },
       "ninerouterx_id": "scaleway",
+      "watch": {
+        "url": "https://www.scaleway.com/en/generative-apis/",
+        "contains": [
+          "1,000,000 tokens"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "notes": "1,000,000 free tokens for every new customer, then pay-as-you-go (checked 2026-12-16).",
@@ -1164,7 +1386,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:53.918Z",
+      "bot_checked_at": "2026-12-16T11:33:33.608Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/scaleway-generative-apis/"
     },
     {
@@ -1173,6 +1395,10 @@
       "category": "llm-api",
       "url": "https://siliconflow.cn",
       "summary": "Permanently free models inside a mostly paid catalog of 100+ models.",
+      "summary_i18n": {
+        "id": "Model gratis permanen di dalam katalog 100+ model yang sebagian besar berbayar.",
+        "zh-CN": "在 100 多个模型、以付费为主的目录中提供永久免费模型。"
+      },
       "free_type": "permanent",
       "limits": "Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token",
       "signup_url": "https://cloud.siliconflow.cn/account/ak",
@@ -1191,6 +1417,12 @@
         "keyless": false
       },
       "ninerouterx_id": "siliconflow",
+      "watch": {
+        "url": "https://siliconflow.cn/pricing",
+        "contains": [
+          "免费"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "notes": "Pricing page lists selected models at no charge (checked 2026-12-16).",
@@ -1212,7 +1444,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:53.938Z",
+      "bot_checked_at": "2026-12-16T11:33:33.977Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/siliconflow/"
     },
     {
@@ -1221,6 +1453,10 @@
       "category": "llm-api",
       "url": "https://std.ai.id",
       "summary": "AI token marketplace with a free tier of shared daily tokens and a public API key.",
+      "summary_i18n": {
+        "id": "Marketplace token AI dengan paket gratis token harian bersama dan API key publik.",
+        "zh-CN": "AI token 市场，免费套餐提供共享每日 token 和公开 API 密钥。"
+      },
       "free_type": "permanent",
       "limits": "1B tokens/day shared across all users",
       "access": [
@@ -1240,6 +1476,12 @@
       },
       "affiliation": "maintainer",
       "notes": "Free tier needs no signup and uses one shared public API key; 1B tokens/day shared across all users, reset 00:00 UTC.",
+      "watch": {
+        "url": "https://std.ai.id/free",
+        "contains": [
+          "1 miliar token per hari"
+        ]
+      },
       "tos": "ok",
       "status": "active",
       "last_verified": "2026-12-16",
@@ -1257,7 +1499,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:54.019Z",
+      "bot_checked_at": "2026-12-16T11:33:34.023Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/supertoken/"
     },
     {
@@ -1266,6 +1508,10 @@
       "category": "llm-api",
       "url": "https://www.together.ai",
       "summary": "One model, Ternary Bonsai 27B, is listed free on the pricing page; limits not published.",
+      "summary_i18n": {
+        "id": "Satu model, Ternary Bonsai 27B, tercantum gratis di halaman harga; batasnya tidak dipublikasikan.",
+        "zh-CN": "Ternary Bonsai 27B 一个模型在价格页标为免费；未公布限额。"
+      },
       "free_type": "permanent",
       "limits": null,
       "access": [
@@ -1280,6 +1526,12 @@
         "openai_compatible": true,
         "base_url": "https://api.together.xyz/v1",
         "keyless": false
+      },
+      "watch": {
+        "url": "https://www.together.ai/pricing",
+        "contains": [
+          "Ternary Bonsai 27B"
+        ]
       },
       "tos": "caution",
       "ninerouterx_id": "together",
@@ -1299,7 +1551,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:54.361Z",
+      "bot_checked_at": "2026-12-16T11:33:34.440Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/together-ai/"
     },
     {
@@ -1308,6 +1560,10 @@
       "category": "llm-api",
       "url": "https://vaaya.ai",
       "summary": "Free OpenAI-compatible API for four open models, 200,000 tokens a day, no card.",
+      "summary_i18n": {
+        "id": "API kompatibel OpenAI gratis untuk empat model terbuka, 200.000 token per hari, tanpa kartu.",
+        "zh-CN": "四种开源模型提供免费 OpenAI 兼容 API，每天 200,000 token，无需信用卡。"
+      },
       "free_type": "permanent",
       "signup_url": "https://vaaya.ai/free-llm-api/key",
       "limits": "200,000 tokens/day, 30 requests/minute",
@@ -1324,6 +1580,12 @@
         "openai_compatible": true,
         "base_url": "https://vaaya.ai/api/llm/v1",
         "keyless": false
+      },
+      "watch": {
+        "url": "https://vaaya.ai/free-llm-api",
+        "contains": [
+          "200,000 tokens a day"
+        ]
       },
       "tos": "ok",
       "data_use": "Free-tier prompts are not used for training.",
@@ -1343,7 +1605,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:54.445Z",
+      "bot_checked_at": "2026-12-16T11:33:34.583Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/vaaya/"
     },
     {
@@ -1352,6 +1614,10 @@
       "category": "llm-api",
       "url": "https://vercel.com/docs/ai-gateway",
       "summary": "Every Vercel team gets $5/month in AI Gateway credits for free-tier models.",
+      "summary_i18n": {
+        "id": "Setiap tim Vercel mendapat kredit AI Gateway $5/bulan untuk model paket gratis.",
+        "zh-CN": "每个 Vercel 团队每月获得 5 美元 AI Gateway 额度，用于免费套餐模型。"
+      },
       "free_type": "credits",
       "limits": "$5/month credit, free-tier models only",
       "requires": {
@@ -1368,6 +1634,12 @@
         "keyless": false
       },
       "ninerouterx_id": "vercel-ai-gateway",
+      "watch": {
+        "url": "https://vercel.com/docs/ai-gateway/pricing",
+        "contains": [
+          "Free and paid tiers"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -1385,7 +1657,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:54.483Z",
+      "bot_checked_at": "2026-12-16T11:33:34.968Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/vercel-ai-gateway/"
     },
     {
@@ -1394,6 +1666,10 @@
       "category": "llm-api",
       "url": "https://open.bigmodel.cn",
       "summary": "GLM-4.7-Flash and GLM-4.6V-Flash are free on the open platform, cache included.",
+      "summary_i18n": {
+        "id": "GLM-4.7-Flash dan GLM-4.6V-Flash gratis di platform terbuka, termasuk cache.",
+        "zh-CN": "GLM-4.7-Flash 和 GLM-4.6V-Flash 在开放平台免费，包含缓存。"
+      },
       "free_type": "permanent",
       "signup_url": "https://open.bigmodel.cn/usercenter/apikeys",
       "limits": "GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache",
@@ -1428,7 +1704,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:54.711Z",
+      "bot_checked_at": "2026-12-16T11:23:11.816Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/zhipu-bigmodel/"
     },
     {
@@ -1866,6 +2142,10 @@
       "category": "chat",
       "url": "https://chatgpt.com",
       "summary": "Free plan with unlimited text chats on GPT-6 and limited uploads, image creation, voice and deep research.",
+      "summary_i18n": {
+        "id": "Paket gratis dengan chat teks tanpa batas di GPT-6 dan batas untuk unggahan, pembuatan gambar, suara, dan riset mendalam.",
+        "zh-CN": "免费套餐：GPT-6 文本对话不限量，上传、图像生成、语音和深度研究有额度限制。"
+      },
       "free_type": "permanent",
       "access": [
         "web",
@@ -1877,6 +2157,12 @@
         "phone": null
       },
       "limits": "Unlimited text chats with GPT-6; limited uploads, image creation, voice and deep research",
+      "watch": {
+        "url": "https://openai.com/chatgpt/pricing/",
+        "contains": [
+          "The free version of ChatGPT is available to everyone."
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -1901,7 +2187,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:46.907Z",
+      "bot_checked_at": "2026-12-16T11:33:28.781Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/chatgpt/"
     },
     {
@@ -1910,6 +2196,10 @@
       "category": "chat",
       "url": "https://claude.com",
       "summary": "Free plan with limited usage every 5 hours and every week on Claude.",
+      "summary_i18n": {
+        "id": "Paket gratis dengan pemakaian terbatas setiap 5 jam dan setiap minggu di Claude.",
+        "zh-CN": "免费套餐：Claude 每 5 小时及每周的使用额度有限。"
+      },
       "free_type": "permanent",
       "signup_url": "https://claude.ai/login?plan=free",
       "access": [
@@ -1941,7 +2231,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:47.039Z",
+      "bot_checked_at": "2026-12-16T11:31:44.967Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/claude/"
     },
     {
@@ -1989,6 +2279,10 @@
       "category": "chat",
       "url": "https://gemini.google.com",
       "summary": "Free Gemini assistant with access to Gemini, limited features and 15 GB of cloud storage.",
+      "summary_i18n": {
+        "id": "Asisten Gemini gratis dengan akses ke Gemini, fitur terbatas, dan penyimpanan cloud 15 GB.",
+        "zh-CN": "免费 Gemini 助手，可使用 Gemini、部分功能及 15 GB 云存储。"
+      },
       "free_type": "permanent",
       "access": [
         "web",
@@ -2019,7 +2313,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:47.061Z",
+      "bot_checked_at": "2026-12-16T11:31:44.968Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/gemini-app/"
     },
     {
@@ -2107,6 +2401,10 @@
       "category": "chat",
       "url": "https://copilot.microsoft.com",
       "summary": "Free Copilot assistant with a Microsoft account; some capabilities subject to usage limits.",
+      "summary_i18n": {
+        "id": "Asisten Copilot gratis dengan akun Microsoft; sebagian kemampuan dibatasi kuota.",
+        "zh-CN": "使用 Microsoft 账户即可免费使用 Copilot 助手；部分功能有使用限制。"
+      },
       "free_type": "permanent",
       "signup_url": "https://copilot.com/login",
       "access": [
@@ -2133,7 +2431,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:47.386Z",
+      "bot_checked_at": "2026-12-16T11:31:45.713Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/microsoft-copilot/"
     },
     {
@@ -2142,6 +2440,10 @@
       "category": "chat",
       "url": "https://chat.mistral.ai",
       "summary": "Free Mistral plan with limited messages, web searches and coding sessions.",
+      "summary_i18n": {
+        "id": "Paket Mistral gratis dengan pesan, pencarian web, dan sesi coding terbatas.",
+        "zh-CN": "免费 Mistral 套餐，消息、网页搜索和编程会话有额度限制。"
+      },
       "free_type": "permanent",
       "access": [
         "web",
@@ -2153,6 +2455,12 @@
         "phone": null
       },
       "limits": "Limited messages and web searches; limited coding sessions",
+      "watch": {
+        "url": "https://mistral.ai/pricing",
+        "contains": [
+          "Limited messages and web searches"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -2167,7 +2475,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:47.161Z",
+      "bot_checked_at": "2026-12-16T11:33:28.781Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/le-chat/"
     },
     {
@@ -2176,6 +2484,10 @@
       "category": "chat",
       "url": "https://www.perplexity.ai",
       "summary": "Free AI search with cited answers; Pro and Max plans add more models and usage.",
+      "summary_i18n": {
+        "id": "Pencarian AI gratis dengan jawaban bersumber; paket Pro dan Max menambah model dan kuota.",
+        "zh-CN": "免费 AI 搜索，回答附带来源；Pro 和 Max 套餐提供更多模型与额度。"
+      },
       "free_type": "permanent",
       "access": [
         "web",
@@ -2206,7 +2518,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:47.415Z",
+      "bot_checked_at": "2026-12-16T11:23:04.063Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/perplexity/"
     },
     {
@@ -2249,6 +2561,10 @@
       "category": "chat",
       "url": "https://chat.qwen.ai",
       "summary": "Free Qwen assistant with chat, search, image and video generation.",
+      "summary_i18n": {
+        "id": "Asisten Qwen gratis dengan chat, pencarian, pembuatan gambar dan video.",
+        "zh-CN": "免费 Qwen 助手，支持对话、搜索、图像和视频生成。"
+      },
       "free_type": "permanent",
       "access": [
         "web",
@@ -2274,7 +2590,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:47.444Z",
+      "bot_checked_at": "2026-12-16T11:23:04.063Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/qwen-chat/"
     },
     {
@@ -3083,6 +3399,12 @@
         "account": true,
         "credit_card": null
       },
+      "watch": {
+        "url": "https://v0.app/pricing",
+        "contains": [
+          "7 message/day limit"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -3098,7 +3420,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:48.689Z",
+      "bot_checked_at": "2026-12-16T11:33:28.782Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/v0/"
     },
     {
@@ -3155,6 +3477,12 @@
         "account": true,
         "credit_card": null
       },
+      "watch": {
+        "url": "https://windsurf.com/pricing",
+        "contains": [
+          "The Free plan includes a light quota"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -3170,7 +3498,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:48.832Z",
+      "bot_checked_at": "2026-12-16T11:33:29.426Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/windsurf-free/"
     },
     {
@@ -3345,6 +3673,10 @@
       "category": "image",
       "url": "https://gemini.google.com",
       "summary": "Image generation and editing in the free Gemini app.",
+      "summary_i18n": {
+        "id": "Pembuatan dan pengeditan gambar di aplikasi Gemini gratis.",
+        "zh-CN": "在免费 Gemini 应用中生成和编辑图像。"
+      },
       "free_type": "permanent",
       "limits": "Up to four images with a single prompt",
       "access": [
@@ -3374,7 +3706,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:51.032Z",
+      "bot_checked_at": "2026-12-16T11:31:46.547Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/gemini-image/"
     },
     {
@@ -4037,12 +4369,22 @@
       "category": "audio",
       "url": "https://elevenlabs.io",
       "summary": "Monthly free credits for TTS, STT, sound effects, voice design and music; personal use only.",
+      "summary_i18n": {
+        "id": "Kredit gratis bulanan untuk TTS, STT, efek suara, desain suara, dan musik; hanya untuk penggunaan pribadi.",
+        "zh-CN": "每月免费额度，用于 TTS、STT、音效、声音设计和音乐；仅限个人使用。"
+      },
       "free_type": "credits",
       "limits": "10k credits/month",
       "access": [
         "web"
       ],
       "commercial_use": false,
+      "watch": {
+        "url": "https://elevenlabs.io/pricing",
+        "contains": [
+          "10k credits"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -4057,7 +4399,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:46.545Z",
+      "bot_checked_at": "2026-12-16T11:33:28.779Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/elevenlabs/"
     },
     {
@@ -4261,6 +4603,12 @@
         "web"
       ],
       "commercial_use": false,
+      "watch": {
+        "url": "https://suno.com/pricing",
+        "contains": [
+          "50 song credits per day"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -4275,7 +4623,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:46.785Z",
+      "bot_checked_at": "2026-12-16T11:33:28.780Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/suno/"
     },
     {
@@ -4696,6 +5044,10 @@
       "category": "gpu-notebooks",
       "url": "https://www.kaggle.com/code",
       "summary": "Weekly free GPU quota for notebooks; a Kaggle account is required.",
+      "summary_i18n": {
+        "id": "Kuota GPU gratis mingguan untuk notebook; akun Kaggle diperlukan.",
+        "zh-CN": "笔记本每周免费 GPU 配额；需要 Kaggle 账户。"
+      },
       "free_type": "permanent",
       "limits": "30 GPU hours/week (quota resets weekly); 12 hours per session",
       "access": [
@@ -4725,7 +5077,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:50.453Z",
+      "bot_checked_at": "2026-12-16T11:23:04.858Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kaggle-notebooks/"
     },
     {
@@ -4775,6 +5127,12 @@
       "requires": {
         "account": true
       },
+      "watch": {
+        "url": "https://modal.com/pricing",
+        "contains": [
+          "$30 / month free credits"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -4789,7 +5147,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:50.509Z",
+      "bot_checked_at": "2026-12-16T11:33:29.572Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/modal/"
     },
     {
@@ -5112,6 +5470,12 @@
         "license": "Apache-2.0",
         "repo": "https://github.com/janhq/jan"
       },
+      "watch": {
+        "url": "https://raw.githubusercontent.com/janhq/jan/main/LICENSE",
+        "contains": [
+          "Licensed under the Apache License, Version 2.0"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -5125,7 +5489,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:54.978Z",
+      "bot_checked_at": "2026-12-16T11:33:34.980Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/jan/"
     },
     {
@@ -5256,6 +5620,12 @@
         "license": "Apache-2.0",
         "repo": "https://github.com/mozilla-ai/llamafile"
       },
+      "watch": {
+        "url": "https://raw.githubusercontent.com/mozilla-ai/llamafile/main/LICENSE",
+        "contains": [
+          "The Apache 2.0 License"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -5269,7 +5639,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:55.582Z",
+      "bot_checked_at": "2026-12-16T11:33:35.530Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/llamafile/"
     },
     {
@@ -5334,6 +5704,12 @@
         "license": "Open WebUI License",
         "repo": "https://github.com/open-webui/open-webui"
       },
+      "watch": {
+        "url": "https://raw.githubusercontent.com/open-webui/open-webui/main/LICENSE",
+        "contains": [
+          "Open WebUI License"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -5347,7 +5723,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:55.950Z",
+      "bot_checked_at": "2026-12-16T11:33:35.574Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/open-webui/"
     },
     {
@@ -5436,6 +5812,12 @@
         "license": "MIT (community edition)",
         "repo": "https://github.com/activepieces/activepieces"
       },
+      "watch": {
+        "url": "https://raw.githubusercontent.com/activepieces/activepieces/main/LICENSE",
+        "contains": [
+          "Content outside of the above mentioned directories"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -5449,7 +5831,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:46.407Z",
+      "bot_checked_at": "2026-12-16T11:33:28.742Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/activepieces/"
     },
     {
@@ -5529,6 +5911,12 @@
         "license": "Dify Open Source License",
         "repo": "https://github.com/langgenius/dify"
       },
+      "watch": {
+        "url": "https://raw.githubusercontent.com/langgenius/dify/main/LICENSE",
+        "contains": [
+          "modified version of the Apache License"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -5542,7 +5930,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:46.439Z",
+      "bot_checked_at": "2026-12-16T11:33:28.776Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/dify/"
     },
     {
@@ -5591,6 +5979,12 @@
         "license": "Sustainable Use License",
         "repo": "https://github.com/n8n-io/n8n"
       },
+      "watch": {
+        "url": "https://raw.githubusercontent.com/n8n-io/n8n/master/LICENSE.md",
+        "contains": [
+          "Content outside of the above mentioned files"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -5604,7 +5998,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:46.443Z",
+      "bot_checked_at": "2026-12-16T11:33:28.778Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/n8n/"
     },
     {
@@ -5921,6 +6315,12 @@
         "repo": "https://github.com/diegosouzapw/OmniRoute"
       },
       "notes": "Repository now redirects to github.com/cheaper-inference/OmniRoute.",
+      "watch": {
+        "url": "https://raw.githubusercontent.com/cheaper-inference/OmniRoute/release/v3.8.56/LICENSE",
+        "contains": [
+          "MIT License"
+        ]
+      },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
@@ -5934,7 +6334,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-16T08:17:50.032Z",
+      "bot_checked_at": "2026-12-16T11:33:29.530Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/omniroute/"
     },
     {
