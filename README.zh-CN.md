@@ -281,7 +281,7 @@ npm install -g 9routerx && 9routerx
 | [Kaggle Notebooks](https://yanstd888.github.io/awesome-free-ai/s/kaggle-notebooks/) | 笔记本每周免费 GPU 配额；需要 Kaggle 账户。 | 30 GPU hours/week (quota resets weekly); 12 hours per session | 未说明 | 2026-12-16 |
 | [Lightning AI Studio](https://yanstd888.github.io/awesome-free-ai/s/lightning-ai/) | Free Studio with 4-hour restarts; GPUs are pay-as-you-go. | 1 free Studio with 4-hour restarts; 50GB storage; GPUs pay-as-you-go | 无需银行卡 | 2026-12-16 |
 | [Modal](https://yanstd888.github.io/awesome-free-ai/s/modal/) | Monthly free credits for serverless GPU compute. | $30/month free credits; 1 TiB/month free network egress | 未说明 | 2026-12-16 |
-| [Intel Tiber AI Cloud](https://yanstd888.github.io/awesome-free-ai/s/intel-tiber/) | Intel Tiber AI Cloud notebook service; availability could not be confirmed. | 未公布 | 未说明 | 尚未 |
+| [Intel Tiber AI Cloud](https://yanstd888.github.io/awesome-free-ai/s/intel-tiber/) | Intel Tiber AI Cloud notebook service; availability could not be confirmed. | 未公布 | 未说明 | 不可用 |
 
 <a id="credits"></a>
 

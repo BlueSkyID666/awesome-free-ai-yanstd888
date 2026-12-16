@@ -281,7 +281,7 @@ Free GPU time to run your own code. 6 services. 5 verified by a person. [Compare
 | [Kaggle Notebooks](https://yanstd888.github.io/awesome-free-ai/s/kaggle-notebooks/) | Weekly free GPU quota for notebooks; a Kaggle account is required. | 30 GPU hours/week (quota resets weekly); 12 hours per session | not stated | 2026-12-16 |
 | [Lightning AI Studio](https://yanstd888.github.io/awesome-free-ai/s/lightning-ai/) | Free Studio with 4-hour restarts; GPUs are pay-as-you-go. | 1 free Studio with 4-hour restarts; 50GB storage; GPUs pay-as-you-go | no card | 2026-12-16 |
 | [Modal](https://yanstd888.github.io/awesome-free-ai/s/modal/) | Monthly free credits for serverless GPU compute. | $30/month free credits; 1 TiB/month free network egress | not stated | 2026-12-16 |
-| [Intel Tiber AI Cloud](https://yanstd888.github.io/awesome-free-ai/s/intel-tiber/) | Intel Tiber AI Cloud notebook service; availability could not be confirmed. | not published | not stated | not yet |
+| [Intel Tiber AI Cloud](https://yanstd888.github.io/awesome-free-ai/s/intel-tiber/) | Intel Tiber AI Cloud notebook service; availability could not be confirmed. | not published | not stated | down |
 
 <a id="credits"></a>
 
