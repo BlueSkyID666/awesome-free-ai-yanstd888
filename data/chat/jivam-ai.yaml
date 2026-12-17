@@ -1,0 +1,34 @@
+id: jivam-ai
+name: Jivam AI
+category: chat
+url: https://jivamai.com
+signup_url: https://jivamai.com/download/
+summary: Free desktop chat app for Windows, macOS and Ubuntu; managed plan gives 50 messages/day, or bring your own Sarvam AI or Krutrim Cloud key.
+free_type: permanent
+access:
+- app
+requires:
+  account: true
+  credit_card: false
+  phone: null
+  other: Sarvam AI or Krutrim Cloud key for BYOK; Jivam account for managed plan
+limits: 50 messages/day on managed free plan; BYOK has no app limit (provider limits apply)
+tos: ok
+data_use: BYOK key stays on your computer and API calls go directly to the provider; managed-plan conversations are stored locally by default and not used for training without consent.
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-17'
+evidence:
+- url: https://jivamai.com/pricing/
+  quote: "Yes, completely free, no credit card required. You get 50 messages per day with Sarvam-105B in Conversation Mode. No trial period, no expiry. You can also use the app for free with no message limits by connecting your own Sarvam AI or Krutrim Cloud API key."
+  checked: '2026-12-17'
+- url: https://jivamai.com/download/
+  quote: "Jivam is an AI app that works with a Sarvam API key or a Krutrim Cloud key, and the full app is free: no subscription, no message limits, no credit card."
+  checked: '2026-12-17'
+- url: https://jivamai.com/download/
+  quote: "Prefer not to set up a key? The managed plans handle API access for you, starting free with 50 messages a day."
+  checked: '2026-12-17'
+- url: https://jivamai.com/pricing/
+  quote: "Conversations are stored locally on your device by default. For cloud sync across devices, you'll need to enable it in settings. We never train on your data without explicit consent."
+  checked: '2026-12-17'
