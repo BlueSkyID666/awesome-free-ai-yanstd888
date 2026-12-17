@@ -26,7 +26,7 @@ AWESOME FREE AI                           2026-12-17
 ----------------------------------------------------
  40  API LLM                                   $0.00
  18  Aplikasi chat                             $0.00
- 20  Agent coding dan IDE                      $0.00
+ 21  Agent coding dan IDE                      $0.00
  14  Pembuatan gambar                          $0.00
  13  Pembuatan video                           $0.00
  11  Audio                                     $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-17
   6  Hosting aplikasi AI                       $0.00
   6  Gateway dan router                        $0.00
 ----------------------------------------------------
-165  layanan, semuanya bersumber
+166  layanan, semuanya bersumber
 155  diverifikasi manusia
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://yanstd888.github.io/awesome-free-ai/) memuat semua 165 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://yanstd888.github.io/awesome-free-ai/) memuat semua 166 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://yanstd888.github.io/awesome-free-ai/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -165,7 +165,7 @@ Asisten AI gratis di browser atau ponsel. 18 layanan. 13 diverifikasi manusia. [
 
 ## Agent coding dan IDE
 
-Editor, agent terminal, dan app builder dengan paket gratis atau pakai key sendiri. 20 layanan. 20 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/coding/).
+Editor, agent terminal, dan app builder dengan paket gratis atau pakai key sendiri. 21 layanan. 20 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/coding/).
 
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
@@ -189,6 +189,7 @@ Editor, agent terminal, dan app builder dengan paket gratis atau pakai key sendi
 | [v0 by Vercel](https://yanstd888.github.io/awesome-free-ai/s/v0/) | AI UI and app generator with a free plan capped at 7 messages a day. | 7 messages/day on the Free plan | belum diketahui | 2026-12-16 |
 | [Warp](https://yanstd888.github.io/awesome-free-ai/s/warp/) | Agentic terminal with a free Start plan at $0/month plus pay-as-you-go usage. | tidak dipublikasikan | belum diketahui | 2026-12-16 |
 | [Windsurf Free](https://yanstd888.github.io/awesome-free-ai/s/windsurf-free/) | Free plan with a light quota to code with agents and unlimited Tab completions. | Light quota to code with agents; limited model availability; unlimited inline edits and Tab | belum diketahui | 2026-12-16 |
+| [Mel](https://yanstd888.github.io/awesome-free-ai/s/mel/) | Agentic terminal for Mac, Windows and Linux, free forever, with the AI agent on your own provider key. | 1 parallel agent, 3 images per message, 30-day cross-session memory | tanpa kartu | belum |
 
 <a id="image"></a>
 

@@ -26,7 +26,7 @@ AWESOME FREE AI                           2026-12-17
 ----------------------------------------------------
  40  LLM APIs                                  $0.00
  18  Chat apps                                 $0.00
- 20  Coding agents and IDEs                    $0.00
+ 21  Coding agents and IDEs                    $0.00
  14  Image generation                          $0.00
  13  Video generation                          $0.00
  11  Audio                                     $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-17
   6  Host AI apps                              $0.00
   6  Gateways and routers                      $0.00
 ----------------------------------------------------
-165  项服务，均有来源
+166  项服务，均有来源
 155  已人工核验
 合计                                             $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-17
 
 ## 在网站上搜索
 
-[网站](https://yanstd888.github.io/awesome-free-ai/)把全部 165 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://yanstd888.github.io/awesome-free-ai/)把全部 166 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
 <a href="https://yanstd888.github.io/awesome-free-ai/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
 
@@ -165,7 +165,7 @@ npm install -g 9routerx && 9routerx
 
 ## 编程智能体与 IDE
 
-提供免费套餐或可自带密钥的编辑器、终端智能体和应用生成器。 20 项服务，20 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/coding/).
+提供免费套餐或可自带密钥的编辑器、终端智能体和应用生成器。 21 项服务，20 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/coding/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
@@ -189,6 +189,7 @@ npm install -g 9routerx && 9routerx
 | [v0 by Vercel](https://yanstd888.github.io/awesome-free-ai/s/v0/) | AI UI and app generator with a free plan capped at 7 messages a day. | 7 messages/day on the Free plan | 未说明 | 2026-12-16 |
 | [Warp](https://yanstd888.github.io/awesome-free-ai/s/warp/) | Agentic terminal with a free Start plan at $0/month plus pay-as-you-go usage. | 未公布 | 未说明 | 2026-12-16 |
 | [Windsurf Free](https://yanstd888.github.io/awesome-free-ai/s/windsurf-free/) | Free plan with a light quota to code with agents and unlimited Tab completions. | Light quota to code with agents; limited model availability; unlimited inline edits and Tab | 未说明 | 2026-12-16 |
+| [Mel](https://yanstd888.github.io/awesome-free-ai/s/mel/) | Agentic terminal for Mac, Windows and Linux, free forever, with the AI agent on your own provider key. | 1 parallel agent, 3 images per message, 30-day cross-session memory | 无需银行卡 | 尚未 |
 
 <a id="image"></a>
 

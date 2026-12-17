@@ -26,7 +26,7 @@ AWESOME FREE AI                           2026-12-17
 ----------------------------------------------------
  40  LLM APIs                                  $0.00
  18  Chat apps                                 $0.00
- 20  Coding agents and IDEs                    $0.00
+ 21  Coding agents and IDEs                    $0.00
  14  Image generation                          $0.00
  13  Video generation                          $0.00
  11  Audio                                     $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-17
   6  Host AI apps                              $0.00
   6  Gateways and routers                      $0.00
 ----------------------------------------------------
-165  services, each with a source
+166  services, each with a source
 155  verified by a person
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Search it on the website
 
-The [website](https://yanstd888.github.io/awesome-free-ai/) has all 165 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
+The [website](https://yanstd888.github.io/awesome-free-ai/) has all 166 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
 
 <a href="https://yanstd888.github.io/awesome-free-ai/"><img src="assets/demo.gif" alt="Searching the Awesome Free AI website for video, then opening the coding agents category" width="100%"></a>
 
@@ -165,7 +165,7 @@ Free AI assistants you use in the browser or on your phone. 18 services. 13 veri
 
 ## Coding agents and IDEs
 
-Editors, terminal agents and app builders with a free plan or bring-your-own-key. 20 services. 20 verified by a person. [Compare them on the website](https://yanstd888.github.io/awesome-free-ai/c/coding/).
+Editors, terminal agents and app builders with a free plan or bring-your-own-key. 21 services. 20 verified by a person. [Compare them on the website](https://yanstd888.github.io/awesome-free-ai/c/coding/).
 
 | Service | What's free | Limits | Needs | Checked |
 | --- | --- | --- | --- | --- |
@@ -189,6 +189,7 @@ Editors, terminal agents and app builders with a free plan or bring-your-own-key
 | [v0 by Vercel](https://yanstd888.github.io/awesome-free-ai/s/v0/) | AI UI and app generator with a free plan capped at 7 messages a day. | 7 messages/day on the Free plan | not stated | 2026-12-16 |
 | [Warp](https://yanstd888.github.io/awesome-free-ai/s/warp/) | Agentic terminal with a free Start plan at $0/month plus pay-as-you-go usage. | not published | not stated | 2026-12-16 |
 | [Windsurf Free](https://yanstd888.github.io/awesome-free-ai/s/windsurf-free/) | Free plan with a light quota to code with agents and unlimited Tab completions. | Light quota to code with agents; limited model availability; unlimited inline edits and Tab | not stated | 2026-12-16 |
+| [Mel](https://yanstd888.github.io/awesome-free-ai/s/mel/) | Agentic terminal for Mac, Windows and Linux, free forever, with the AI agent on your own provider key. | 1 parallel agent, 3 images per message, 30-day cross-session memory | no card | not yet |
 
 <a id="image"></a>
 

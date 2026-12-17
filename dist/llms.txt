@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 165 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-17.
+> Curated, machine-readable list of free AI services: 166 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-17.
 
 - Full data (JSON): https://yanstd888.github.io/awesome-free-ai/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -92,6 +92,7 @@
 - [v0 by Vercel](https://yanstd888.github.io/awesome-free-ai/s/v0/): AI UI and app generator with a free plan capped at 7 messages a day. Limits: 7 messages/day on the Free plan. Verified 2026-12-16.
 - [Warp](https://yanstd888.github.io/awesome-free-ai/s/warp/): Agentic terminal with a free Start plan at $0/month plus pay-as-you-go usage. Verified 2026-12-16.
 - [Windsurf Free](https://yanstd888.github.io/awesome-free-ai/s/windsurf-free/): Free plan with a light quota to code with agents and unlimited Tab completions. Limits: Light quota to code with agents; limited model availability; unlimited inline edits and Tab. Verified 2026-12-16.
+- [Mel](https://yanstd888.github.io/awesome-free-ai/s/mel/): Agentic terminal for Mac, Windows and Linux, free forever, with the AI agent on your own provider key. Limits: 1 parallel agent, 3 images per message, 30-day cross-session memory. Not verified yet.
 
 ## Free AI image generators
 
