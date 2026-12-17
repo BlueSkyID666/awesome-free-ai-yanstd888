@@ -6,11 +6,11 @@
   "updated": "2026-12-17",
   "bot_checked_at": "2026-12-17T07:16:58.963Z",
   "counts": {
-    "total": 162,
+    "total": 163,
     "verified": 154,
     "by_category": {
       "llm-api": 40,
-      "chat": 15,
+      "chat": 16,
       "coding": 20,
       "image": 14,
       "video": 13,
@@ -2776,6 +2776,51 @@
       "display_status": "unverified",
       "bot_checked_at": "2026-12-17T07:16:32.964Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/deepseek-chat/"
+    },
+    {
+      "id": "lille",
+      "name": "Lille",
+      "category": "chat",
+      "url": "https://github.com/Townsvilledh/free-agent",
+      "summary": "Free open-source autonomous AI agent app for Android with persistent chats and a visible browser panel; no API key to buy.",
+      "free_type": "open-source",
+      "signup_url": "https://bitcoin-or-nothing.pages.dev/invite",
+      "access": [
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "limits": "Not published",
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/Townsvilledh/free-agent"
+      },
+      "tos": "caution",
+      "data_use": "Lille's brain runs on free public keyless model routes, so prompts are sent to those third-party endpoints and each route's own data terms apply; that is the reason for tos caution.",
+      "notes": "Sign-in with a Fluid username via WalletConnect. APK only from the invite page; no GitHub Releases. Broad agent surface includes microphone, calendar, notification listener, boot receiver, runtime-downloaded native engine. Contributor is Lille's developer.",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-17",
+      "evidence": [
+        {
+          "url": "https://bitcoin-or-nothing.pages.dev/invite",
+          "quote": "Download Lille for Android",
+          "checked": "2026-12-17"
+        },
+        {
+          "url": "https://github.com/Townsvilledh/free-agent",
+          "quote": "free, open-source autonomous AI agent for Android",
+          "note": "No numeric free limit is published, so limits uses the documented \"Not published\" form.",
+          "checked": "2026-12-17"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/lille/"
     },
     {
       "id": "meta-ai",
