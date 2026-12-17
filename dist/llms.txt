@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 163 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-17.
+> Curated, machine-readable list of free AI services: 164 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-17.
 
 - Full data (JSON): https://yanstd888.github.io/awesome-free-ai/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -64,6 +64,7 @@
 - [Qwen Chat](https://yanstd888.github.io/awesome-free-ai/s/qwen-chat/): Free Qwen assistant with chat, search, image and video generation. Verified 2026-12-16.
 - [Z.ai Chat](https://yanstd888.github.io/awesome-free-ai/s/z-ai-chat/): Chat with Z.ai's GLM models; guest mode works without an account. Limits: Not published. Verified 2026-12-16.
 - [DeepSeek Chat](https://yanstd888.github.io/awesome-free-ai/s/deepseek-chat/): Web and app chat with DeepSeek's latest models, including reasoning mode. Not verified yet.
+- [Jivam AI](https://yanstd888.github.io/awesome-free-ai/s/jivam-ai/): Free desktop chat app for Windows, macOS and Ubuntu; managed plan gives 50 messages/day, or bring your own Sarvam AI or Krutrim Cloud key. Limits: 50 messages/day on managed free plan; BYOK has no app limit (provider limits apply). Not verified yet.
 - [Lille](https://yanstd888.github.io/awesome-free-ai/s/lille/): Free open-source autonomous AI agent app for Android with persistent chats and a visible browser panel; no API key to buy. Limits: Not published. Not verified yet.
 - [Meta AI](https://yanstd888.github.io/awesome-free-ai/s/meta-ai/): Assistant on web and Meta apps, including image generation. Not verified yet.
 - [Gemini app](https://yanstd888.github.io/awesome-free-ai/s/gemini-app/): Free Gemini assistant with access to Gemini, limited features and 15 GB of cloud storage. Limits: Your limit refreshes every 5 hours until you reach your weekly limit.. Not verified yet.

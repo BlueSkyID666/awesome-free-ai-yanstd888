@@ -25,7 +25,7 @@ Every free AI service in one list: free LLM APIs, AI chat apps, coding agents, i
 AWESOME FREE AI                           2026-12-17
 ----------------------------------------------------
  40  LLM APIs                                  $0.00
- 16  Chat apps                                 $0.00
+ 17  Chat apps                                 $0.00
  20  Coding agents and IDEs                    $0.00
  14  Image generation                          $0.00
  13  Video generation                          $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-17
   6  Host AI apps                              $0.00
   6  Gateways and routers                      $0.00
 ----------------------------------------------------
-163  services, each with a source
+164  services, each with a source
 154  verified by a person
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Search it on the website
 
-The [website](https://yanstd888.github.io/awesome-free-ai/) has all 163 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
+The [website](https://yanstd888.github.io/awesome-free-ai/) has all 164 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
 
 <a href="https://yanstd888.github.io/awesome-free-ai/"><img src="assets/demo.gif" alt="Searching the Awesome Free AI website for video, then opening the coding agents category" width="100%"></a>
 
@@ -138,7 +138,7 @@ API keys with a free tier, free models or signup credit. Most are OpenAI-compati
 
 ## Chat apps
 
-Free AI assistants you use in the browser or on your phone. 16 services. 12 verified by a person. [Compare them on the website](https://yanstd888.github.io/awesome-free-ai/c/chat/).
+Free AI assistants you use in the browser or on your phone. 17 services. 12 verified by a person. [Compare them on the website](https://yanstd888.github.io/awesome-free-ai/c/chat/).
 
 | Service | What's free | Limits | Needs | Checked |
 | --- | --- | --- | --- | --- |
@@ -155,6 +155,7 @@ Free AI assistants you use in the browser or on your phone. 16 services. 12 veri
 | [Qwen Chat](https://yanstd888.github.io/awesome-free-ai/s/qwen-chat/) | Free Qwen assistant with chat, search, image and video generation. | not published | not stated | 2026-12-16 |
 | [Z.ai Chat](https://yanstd888.github.io/awesome-free-ai/s/z-ai-chat/) | Chat with Z.ai's GLM models; guest mode works without an account. | Not published | no signup | 2026-12-16 |
 | [DeepSeek Chat](https://yanstd888.github.io/awesome-free-ai/s/deepseek-chat/) | Web and app chat with DeepSeek's latest models, including reasoning mode. | not published | not stated | not yet |
+| [Jivam AI](https://yanstd888.github.io/awesome-free-ai/s/jivam-ai/) | Free desktop chat app for Windows, macOS and Ubuntu; managed plan gives 50 messages/day, or bring your own Sarvam AI or Krutrim Cloud key. | 50 messages/day on managed free plan; BYOK has no app limit (provider limits apply) | no card | not yet |
 | [Lille](https://yanstd888.github.io/awesome-free-ai/s/lille/) | Free open-source autonomous AI agent app for Android with persistent chats and a visible browser panel; no API key to buy. | Not published |  | not yet |
 | [Meta AI](https://yanstd888.github.io/awesome-free-ai/s/meta-ai/) | Assistant on web and Meta apps, including image generation. | not published | not stated | not yet |
 | [Gemini app](https://yanstd888.github.io/awesome-free-ai/s/gemini-app/) | Free Gemini assistant with access to Gemini, limited features and 15 GB of cloud storage. | Your limit refreshes every 5 hours until you reach your weekly limit. | not stated | down |

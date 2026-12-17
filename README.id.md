@@ -25,7 +25,7 @@ Semua layanan AI gratis dalam satu daftar: API LLM gratis, aplikasi chat AI, age
 AWESOME FREE AI                           2026-12-17
 ----------------------------------------------------
  40  API LLM                                   $0.00
- 16  Aplikasi chat                             $0.00
+ 17  Aplikasi chat                             $0.00
  20  Agent coding dan IDE                      $0.00
  14  Pembuatan gambar                          $0.00
  13  Pembuatan video                           $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-17
   6  Hosting aplikasi AI                       $0.00
   6  Gateway dan router                        $0.00
 ----------------------------------------------------
-163  layanan, semuanya bersumber
+164  layanan, semuanya bersumber
 154  diverifikasi manusia
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://yanstd888.github.io/awesome-free-ai/) memuat semua 163 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://yanstd888.github.io/awesome-free-ai/) memuat semua 164 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://yanstd888.github.io/awesome-free-ai/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -138,7 +138,7 @@ API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar 
 
 ## Aplikasi chat
 
-Asisten AI gratis di browser atau ponsel. 16 layanan. 12 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/chat/).
+Asisten AI gratis di browser atau ponsel. 17 layanan. 12 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/chat/).
 
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
@@ -155,6 +155,7 @@ Asisten AI gratis di browser atau ponsel. 16 layanan. 12 diverifikasi manusia. [
 | [Qwen Chat](https://yanstd888.github.io/awesome-free-ai/s/qwen-chat/) | Asisten Qwen gratis dengan chat, pencarian, pembuatan gambar dan video. | tidak dipublikasikan | belum diketahui | 2026-12-16 |
 | [Z.ai Chat](https://yanstd888.github.io/awesome-free-ai/s/z-ai-chat/) | Chat with Z.ai's GLM models; guest mode works without an account. | Not published | tanpa daftar | 2026-12-16 |
 | [DeepSeek Chat](https://yanstd888.github.io/awesome-free-ai/s/deepseek-chat/) | Web and app chat with DeepSeek's latest models, including reasoning mode. | tidak dipublikasikan | belum diketahui | belum |
+| [Jivam AI](https://yanstd888.github.io/awesome-free-ai/s/jivam-ai/) | Free desktop chat app for Windows, macOS and Ubuntu; managed plan gives 50 messages/day, or bring your own Sarvam AI or Krutrim Cloud key. | 50 messages/day on managed free plan; BYOK has no app limit (provider limits apply) | tanpa kartu | belum |
 | [Lille](https://yanstd888.github.io/awesome-free-ai/s/lille/) | Free open-source autonomous AI agent app for Android with persistent chats and a visible browser panel; no API key to buy. | Not published |  | belum |
 | [Meta AI](https://yanstd888.github.io/awesome-free-ai/s/meta-ai/) | Assistant on web and Meta apps, including image generation. | tidak dipublikasikan | belum diketahui | belum |
 | [Gemini app](https://yanstd888.github.io/awesome-free-ai/s/gemini-app/) | Asisten Gemini gratis dengan akses ke Gemini, fitur terbatas, dan penyimpanan cloud 15 GB. | Your limit refreshes every 5 hours until you reach your weekly limit. | belum diketahui | down |
