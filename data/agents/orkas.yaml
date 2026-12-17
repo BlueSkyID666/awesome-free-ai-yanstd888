@@ -1,0 +1,23 @@
+id: orkas
+name: Orkas
+category: agents
+url: https://orkas.ai/?source=gh_yanstd_free
+summary: MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider.
+free_type: open-source
+access: [app]
+open_source:
+  license: MIT
+  repo: https://github.com/Orkas-AI/Orkas
+tos: caution
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-18'
+evidence:
+  - url: https://github.com/Orkas-AI/Orkas
+    note: MIT-licensed desktop source and releases.
+    checked: '2026-12-18'
+  - url: https://orkas.ai/
+    note: Official documentation for project-based agent coordination and supported model setup.
+    checked: '2026-12-18'
+notes: The open-source desktop edition is free. Model access and usage charges depend on the configured provider.
