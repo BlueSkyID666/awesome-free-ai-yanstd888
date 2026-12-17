@@ -1,0 +1,31 @@
+id: mel
+name: Mel
+category: coding
+url: https://www.openmel.dev
+signup_url: https://www.openmel.dev/download
+summary: Agentic terminal for Mac, Windows and Linux, free forever, with the AI agent on your own provider key.
+free_type: permanent
+limits: 1 parallel agent, 3 images per message, 30-day cross-session memory
+access:
+  - app
+  - cli
+  - ide
+requires:
+  account: true
+  credit_card: false
+  phone: null
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+watch:
+  url: https://www.openmel.dev/pricing
+  contains: [free forever]
+status: unverified
+last_verified: null
+added: 2026-12-17
+evidence:
+  - url: https://www.openmel.dev/pricing
+    quote: "The full Mel terminal, free forever — and the AI agent on your own provider key, at your provider's price."
+    checked: 2026-12-17
